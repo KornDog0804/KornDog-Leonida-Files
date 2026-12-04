@@ -1,0 +1,198 @@
+[
+ {
+  "id": "loc-little-cuba",
+  "name": "Little Cuba",
+  "status": "community",
+  "sources": [
+   {
+    "title": "MetaForge Cherry Bomb Chino",
+    "url": "https://metaforge.app/gta-6/gta-6-dundreary-cherry-bomb-chino-location"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Vice City",
+  "type": "neighborhood"
+ },
+ {
+  "id": "loc-key-lento",
+  "name": "Key Lento",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Leonida Keys",
+  "type": "island town"
+ },
+ {
+  "id": "loc-belpoint",
+  "name": "Belpoint",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PlayStationTrophies luxury watches",
+    "url": "https://playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-luxury-watches-locations"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Capri",
+  "type": "island"
+ },
+ {
+  "id": "loc-hamlet",
+  "name": "Hamlet",
+  "status": "community",
+  "sources": [
+   {
+    "title": "SVG map guide",
+    "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Grassrivers",
+  "type": "town"
+ },
+ {
+  "id": "loc-lake-tallaloko",
+  "name": "Lake Tallaloko",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE TMNT guide",
+    "url": "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Mount Kalaga",
+  "type": "lake"
+ },
+ {
+  "id": "loc-cottonmouth-lake",
+  "name": "Cottonmouth Lake",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Grassrivers",
+  "type": "lake"
+ },
+ {
+  "id": "loc-draper-island",
+  "name": "Draper Island",
+  "status": "community",
+  "sources": [
+   {
+    "title": "SVG map guide",
+    "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Port Gellhorn",
+  "type": "island"
+ },
+ {
+  "id": "loc-wild-hog-point",
+  "name": "Wild Hog Point",
+  "status": "community",
+  "sources": [
+   {
+    "title": "SVG map guide",
+    "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Ambrosia",
+  "type": "point of interest"
+ },
+ {
+  "id": "loc-emerald-springs",
+  "name": "Emerald Springs",
+  "status": "community",
+  "sources": [
+   {
+    "title": "SVG map guide",
+    "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Mount Kalaga",
+  "type": "point of interest"
+ },
+ {
+  "id": "loc-millport",
+  "name": "Millport",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Dexerto TMNT",
+    "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Mount Kalaga",
+  "type": "town"
+ },
+ {
+  "id": "loc-ocean-beach",
+  "name": "Ocean Beach",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Vice City",
+  "type": "district"
+ },
+ {
+  "id": "loc-la-perle",
+  "name": "La Perle",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Vice City",
+  "type": "district"
+ },
+ {
+  "id": "loc-peacock-bay",
+  "name": "Peacock Bay",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Vice City",
+  "type": "district"
+ },
+ {
+  "id": "loc-rockridge",
+  "name": "Rockridge",
+  "status": "community",
+  "sources": [
+   {
+    "title": "MetaForge Cherry Bomb Chino",
+    "url": "https://metaforge.app/gta-6/gta-6-dundreary-cherry-bomb-chino-location"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Vice City",
+  "type": "district"
+ }
+]

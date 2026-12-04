@@ -1,0 +1,94 @@
+import * as L from './logic.js';
+const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NAMES={treasures:'Riches & codes',vehicles:'Garage',missions:'Missions',collectibles:'Missables',eastereggs:'Mysteries',activities:'Activities',trophies:'Trophies',radio:'Radio',tips:'Gameplay tips',locations:'Places',regions:'Regions'};
+let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='';
+// IndexedDB: one record holds the whole save, including compressed screenshots.
+const idb=()=>new Promise((ok,no)=>{const q=indexedDB.open('leonida',1);q.onupgradeneeded=()=>q.result.createObjectStore('save');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
+const dbRun=async(mode,fn)=>{const d=await idb();return new Promise((ok,no)=>{const t=d.transaction('save',mode),q=fn(t.objectStore('save'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})};
+const save=()=>dbRun('readwrite',o=>o.put(S,'state')).catch(()=>alert('Could not save. Phone storage may be full. Export a backup.'));
+const log=text=>{S.recent=[{text,at:new Date().toLocaleString()},...S.recent].slice(0,12)};
+const opts=(list,cur,all)=>(all?`<option value="">${all}</option>`:'')+list.map(([v,t])=>`<option value="${esc(v)}" ${String(cur??'')===String(v)?'selected':''}>${esc(t)}</option>`).join('');
+function card(r){const st=L.statusOf(r,S),track=L.TRACKED.includes(r.file),row=(k,v)=>v?`<p><span class="tag">${k}</span><br>${esc(v)}</p>`:'';
+ return `<details data-id="${r.id}" ${open.has(r.id)?'open':''}><summary>${S.done[r.id]?'✅ ':''}${esc(r.name)}<br><span class="tag ${st}">${L.STATES[st]}</span><span class="tag">${esc([r.region,r.chapter&&'Ch. '+r.chapter,r.grade,r.missable&&'Missable'].filter(Boolean).join(' · '))}</span></summary>
+ ${r.code?`<p class="code">${esc(r.code)}</p>`:''}${row('Where',r.location)}${row('How',r.directions)}${row('Requirement',r.prerequisite||r.description)}${row('Time',r.time)}${row('Deadline',r.deadline)}${row('Rewards',r.rewards)}${row('Genre',r.genre)}${row('Tracks',r.tracks)}${row('Note',r.notes)}
+ <p class="mute">Sources: ${r.sources.map(s=>s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)).join(' · ')}${r.verifiedOn?' · checked '+r.verifiedOn:''}</p>
+ <div class="row">${track?`<button data-act="done" class="${S.done[r.id]?'on':''}">${S.done[r.id]?'Completed':'Mark complete'}</button>`:''}<button data-act="fav" class="${S.fav[r.id]?'on':''}">★ Favorite</button>${r.file==='vehicles'?`<button data-act="owned" class="${S.owned[r.id]?'on':''}">I own it</button>`:''}
+ <button data-act="personal" class="${st==='personal'?'on':''}">I confirmed it</button><button data-act="disproven" class="${st==='disproven'?'on':''}">Disproven</button></div>
+ <label>My notes<textarea data-note>${esc(S.notes[r.id])}</textarea></label></details>`}
+const list=a=>a.map(card).join('')||'<p class="mute">Nothing here yet.</p>';
+const palms='<svg viewBox="0 0 400 70" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#0b0812" stroke="#0b0812"><path d="M0 70V62Q100 50 200 62T400 58V70Z"/><path d="M52 70Q60 40 54 20" fill="none" stroke-width="5"/><path d="M54 20Q30 8 18 26Q40 16 54 20Q42 0 22 4Q46 4 54 20Q62 0 84 6Q64 8 54 20Q78 12 90 30Q72 18 54 20Z"/><path d="M340 70Q330 48 338 34" fill="none" stroke-width="4"/><path d="M338 34Q320 24 310 38Q326 30 338 34Q332 18 316 20Q334 20 338 34Q348 18 364 24Q348 24 338 34Q356 28 366 42Q352 32 338 34Z"/></g></svg>';
+const stat=(n,t)=>`<div class="stat"><b>${n}</b>${t}</div>`;
+const views={
+home(){const p=L.progress(rs,S),m=L.missable(rs,S),fresh=rs.filter(r=>S.seen.length&&!S.seen.includes(r.id));
+ const rec=L.adventure(rs,S,'Completely random',60,()=>.5);
+ return `<div class="hero"><h1>The Leonida Files</h1><p>KornDog · Explore everything. Leave nothing behind.</p>${palms}</div>
+ <div class="card"><b>Chapter ${S.chapter}</b> · PS5<br><span class="mute">Last: ${esc(S.lastMission)}<br>Official game completion: ${S.official===''?'not entered':esc(S.official)+'%'}</span>
+ <p>Leonida Files progress: <b>${p.pct}%</b></p><progress max="${p.total}" value="${p.done}"></progress><span class="mute">This app's own count, not Rockstar's 100%.</span></div>
+ ${m.length?`<div class="card warn"><b>⚠ ${m.length} missable item(s) open in Chapter ${S.chapter}</b>${S.chapter===1?'<p>Do not start <b>Tourist Trap</b> until you have checked these. It is the point of no return.</p>':''}<button data-act="missables">Show them</button></div>`:''}
+ <div class="grid">${stat(p.done,'completed')}${stat(p.left,'remaining')}${stat(m.length,'missable now')}${stat(rs.filter(r=>r.file==='treasures'&&S.done[r.id]).length,'treasures collected')}${stat(rs.filter(r=>r.file==='vehicles'&&S.done[r.id]).length,'rare vehicles found')}${stat(Object.keys(S.owned).filter(k=>S.owned[k]).length,'vehicles owned')}</div>
+ <p class="row"><button class="on" data-act="explore">Continue exploring</button><button data-act="tonight">What are we doing tonight?</button></p>
+ <h2>Try next</h2>${list(rec)}
+ ${fresh.length?`<h2>Newly added (${fresh.length})</h2>${list(fresh.slice(0,10))}<button data-act="seen">Mark as seen</button>`:''}
+ <h2>Recent activity</h2><div class="card mute">${S.recent.map(r=>esc(r.text)+' · '+esc(r.at)).join('<br>')||'Nothing yet.'}</div>`},
+map(){return `<h1>Atlas</h1><p class="mute">Region directory. There is no picture map: I found no map image and coordinates that this app is clearly allowed to use. <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a></p>
+ <label>I am currently in<select data-set="region">${opts(db.regions.map(r=>[r.name,r.name]),S.region)}</select></label>
+ ${db.regions.map(g=>{const here=rs.filter(r=>r.region===g.name&&L.TRACKED.includes(r.file)&&L.statusOf(r,S)!=='disproven'),d=here.filter(r=>S.done[r.id]).length,places=db.locations.filter(l=>l.region===g.name).map(l=>l.name);
+ return `<div class="card"><b>${esc(g.name)}</b> ${g.name===S.region?'📍':''}<br><span class="mute">${d}/${here.length} done${places.length?' · '+esc(places.join(', ')):''}</span><progress max="${here.length||1}" value="${d}"></progress><button data-region="${esc(g.name)}">Explore</button></div>`}).join('')}`},
+discover(){return `<h1>Discover</h1><input id="q" type="search" placeholder="Search everything: codes, places, cars…" value="${esc(F.q)}">
+ <div class="grid">${[['file','All types',Object.entries(NAMES)],['region','All regions',db.regions.map(r=>[r.name,r.name])],['chapter','Any chapter',[1,2,3,4,5].map(n=>[n,'Chapter '+n])],['status','Any verification',Object.entries(L.STATES)],['done','Any completion',[['done','Completed'],['todo','Incomplete']]],['value','Any value',[['1','Known cash value']]],['fav','All entries',[['1','Favorites only']]]].map(([k,a,o])=>`<select aria-label="${a}" data-filter="${k}">${opts(o,F[k],a)}</select>`).join('')}<button data-act="clear">Clear filters</button></div><div id="results">${results()}</div>`},
+progress(){const p=L.progress(rs,S),n=f=>rs.filter(r=>f(r)&&S.done[r.id]).length;
+ const A=[['Leave No Stone Unturned',p.done,p.total],['King of the Keys',n(r=>r.region==='Leonida Keys'),10],['Swamp Thing',n(r=>r.region==='Grassrivers'),3],['Deep Sea Payday',n(r=>r.id==='lead-belpoint'),1],['Garage Goblin',n(r=>r.file==='vehicles'),5],['Vice City Night Owl',n(r=>r.id==='egg-tmnt'||r.id.startsWith('eas-elevator')),2],['Vinyl Tourist',Object.keys(S.fav).filter(k=>S.fav[k]&&k.startsWith('rad-')).length,5],['Millionaire in the Making',n(r=>r.file==='treasures'),25],['The Scenic Route',S.journal.filter(j=>j.kind==='Scenic spot').length,5],['Leonida Local',p.done,100]];
+ return `<h1>Progress</h1><label>Official game completion % (from the pause menu)<input type="number" min="0" max="100" data-set="official" value="${esc(S.official)}"></label>
+ ${L.TRACKED.map(f=>{const q=L.progress(rs.filter(r=>r.file===f),S);return `<div class="card">${NAMES[f]}: <b>${q.done}/${q.total}</b><progress max="${q.total||1}" value="${q.done}"></progress></div>`}).join('')}
+ <div class="card">Personal discoveries in journal: <b>${S.journal.length}</b></div><h2>KornDog badges (unofficial, not PlayStation trophies)</h2>${A.map(([t,v,g])=>`<div class="card">${v>=g?'🏆 ':''}${t} <span class="mute">${Math.min(v,g)}/${g}</span></div>`).join('')}`},
+more(){return `<h1>More</h1>
+ <div class="card" id="tonight"><b>What are we doing tonight?</b><label>Mood<select data-ui="mood">${opts(Object.keys(L.MOODS).map(m=>[m,m]),mood)}</select></label><label>Time<select data-ui="mins">${opts([[15,'15 minutes'],[30,'30 minutes'],[60,'1 hour'],[120,'2 hours'],[0,'No limit']],mins)}</select></label><p><button class="on" data-act="plan">${plan?'Shuffle adventure':'Make a plan'}</button></p><p class="mute">Uses incomplete entries, your chapter and region (${esc(S.region)}). If an entry shows no chapter, I don't know that you can reach it yet. Stop count is a rough guess at session length.</p>${plan?list(plan.map(id=>rs.find(r=>r.id===id))):''}</div>
+ <div class="card"><b>My save</b><label>Chapter<select data-set="chapter">${opts([1,2,3,4,5].map(n=>[n,'Chapter '+n]),S.chapter)}</select></label><label>Last mission<input data-set="lastMission" value="${esc(S.lastMission)}"></label></div>
+ <div class="card"><b>Field journal</b><form id="jform"><label>Title<input name="title" required></label><label>Type<select name="kind">${opts(['Discovery','Safe code','Custom location','NPC encounter','Scenic spot','Unusual event','Mystery to solve','Song heard'].map(x=>[x,x]),'Discovery')}</select></label><label>Notes<textarea name="text"></textarea></label><label>Screenshot (optional)<input type="file" name="shot" accept="image/*"></label><p><button class="on">Add entry</button></p></form>
+ ${S.journal.map(j=>`<div class="card"><span class="tag">${esc(j.kind)} ${esc(j.date)}</span><br><b>${esc(j.title)}</b><p>${esc(j.text)}</p>${/^data:image\//.test(j.img||'')?`<img src="${esc(j.img)}" alt="">`:''}<br><button data-del="${esc(j.id)}">Delete</button></div>`).join('')}</div>
+ <div class="card"><b>Backup</b><p class="mute">Your save lives only on this device. Export often. Importing replaces the current save, and old v1 backups work.</p><div class="row"><button data-act="export">Export everything</button><label class="btn">Import backup<input id="import" type="file" accept=".json,application/json" hidden></label></div><p>${esc(note)}</p></div>
+ <p class="mute">Unofficial fan companion. Not affiliated with Rockstar Games. Database ${esc(meta.version)}: ${rs.length} records. Safe code data includes the <a href="https://gta6safecode.com/" target="_blank" rel="noopener">GTA6SafeCode</a> dataset (CC BY 4.0), summarised and regrouped here.</p>`}
+};
+function results(){const a=L.filter(rs,S,F);return `<p class="mute">${a.length} results</p>${list(a.slice(0,limit))}${a.length>limit?'<button data-act="more">Show more</button>':''}`}
+function render(){$('#view').innerHTML=views[tab]();$('#nav').innerHTML=[['home','Home'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
+function go(t){tab=t;limit=30;render();scrollTo(0,0)}
+const shrink=async file=>{const b=await createImageBitmap(file),k=Math.min(1,1280/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.75)};
+document.addEventListener('click',e=>{const b=e.target.closest('button,summary');if(!b)return;
+ if(b.tagName==='SUMMARY'){const d=b.parentElement;d.open?open.delete(d.dataset.id):open.add(d.dataset.id);return}
+ const{tab:t,act,region,del}=b.dataset;
+ if(t)return go(t);
+ if(region){F={region};return go('discover')}
+ if(del){if(confirm('Delete this journal entry?')){S.journal=S.journal.filter(j=>j.id!==del);save();render()}return}
+ const id=b.closest('details')?.dataset.id,r=id&&rs.find(x=>x.id===id);
+ if(r&&['done','fav','owned','personal','disproven'].includes(act)){
+  if(act==='personal'||act==='disproven')S.verdict[id]=S.verdict[id]===act?undefined:act;else S[act][id]=!S[act][id];
+  log(`${r.name}: ${act} ${act==='personal'||act==='disproven'?(S.verdict[id]?'set':'cleared'):(S[act][id]?'on':'off')}`);save();const y=scrollY;render();scrollTo(0,y);return}
+ if(act==='missables'){F={};go('discover');$('#results').innerHTML=list(L.missable(rs,S))}
+ else if(act==='explore'){F={done:'todo',region:S.region};go('discover')}
+ else if(act==='tonight')go('more');
+ else if(act==='clear'){F={};go('discover')}
+ else if(act==='more'){limit+=50;$('#results').innerHTML=results()}
+ else if(act==='seen'){S.seen=rs.map(x=>x.id);save();render()}
+ else if(act==='plan'){plan=L.adventure(rs,S,mood,mins).map(x=>x.id);render()}
+ else if(act==='export'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='leonida-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='q'){F.q=t.value;limit=30;$('#results').innerHTML=results()}
+ else if('note'in t.dataset){S.notes[t.closest('details').dataset.id]=t.value;save()}});
+document.addEventListener('change',async e=>{const t=e.target,{filter,set,ui}=t.dataset;
+ if(filter){F[filter]=t.value;limit=30;$('#results').innerHTML=results()}
+ else if(set){S[set]=set==='chapter'?+t.value:set==='official'&&t.value!==''?Math.min(100,Math.max(0,+t.value)):t.value;plan=null;save();if(set!=='lastMission')render()}
+ else if(ui){if(ui==='mood')mood=t.value;else mins=+t.value;plan=null;render()}
+ else if(t.id==='import'&&t.files[0]){try{const next=L.restore(JSON.parse(await t.files[0].text()));if(!confirm('Replace your current save with this backup?'))return;next.seen=S.seen;S=next;await save();note='Backup restored.'}catch(err){note='Import failed: '+err.message}render()}});
+document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,v=new FormData(f),shot=v.get('shot');let img='';
+ try{if(shot?.size)img=await shrink(shot)}catch{alert('That image could not be read; entry saved without it.')}
+ S.journal.unshift({id:'j-'+Date.now(),title:v.get('title'),kind:v.get('kind'),text:v.get('text'),img,date:new Date().toLocaleDateString()});log('Journal: '+v.get('title'));await save();render()});
+try{
+ const get=async n=>(await fetch(`data/${n}.json`)).json();meta=await get('manifest');
+ db=Object.fromEntries(await Promise.all(meta.files.map(async f=>[f,await get(f)])));
+ rs=meta.files.flatMap(f=>db[f].map(r=>({...r,file:f})));
+ const old=await dbRun('readonly',o=>o.get('state'));S=old?{...L.fresh(),...old}:L.fresh();
+ if(!old){S.seen=rs.map(r=>r.id);await save()}
+ navigator.storage?.persist?.();render();
+}catch(err){$('#view').textContent='Could not load: '+err.message}
+if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').then(reg=>{const offer=w=>{$('#update').hidden=false;$('#reload').onclick=()=>w.postMessage('skip')};if(reg.waiting&&had)offer(reg.waiting);reg.onupdatefound=()=>{const w=reg.installing;w.onstatechange=()=>{if(w.state==='installed'&&had)offer(w)}}});let r=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!r){r=true;location.reload()}})}

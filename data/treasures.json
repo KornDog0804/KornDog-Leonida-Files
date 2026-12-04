@@ -1,0 +1,2203 @@
+[
+ {
+  "id": "tre-brooks-boatworks",
+  "name": "Brooks Boatworks",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "6823",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-la-cascara-motel",
+  "name": "La Cascara Motel",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "6969",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-kingpin-bowling",
+  "name": "Kingpin Bowling",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "0300",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-delights-cabaret-frankie-s-office",
+  "name": "Delights Cabaret (Frankie's office)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "2008",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-avery-pawn",
+  "name": "Avery Pawn",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "Random",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-port-gellhorn-trailer",
+  "name": "Port Gellhorn trailer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "5710",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-june-import-export",
+  "name": "June Import & Export",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-port-gellhorn-stash-house",
+  "name": "Port Gellhorn Stash House",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-backroom-weed-front-pearl-house-hair-salon",
+  "name": "Backroom Weed Front (Pearl House Hair Salon)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-casa-de-empe-o-pawn-shop",
+  "name": "Casa de Empeño (pawn shop)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "1680",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-richardson-jewelry-diamonds",
+  "name": "Richardson Jewelry & Diamonds",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "6815",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-donovan-banks-co",
+  "name": "Donovan Banks & Co.",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "0104",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-fleeca-bank-credit-check",
+  "name": "Fleeca bank (Credit Check)",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Other locations",
+  "code": "Random",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-kitty-litter-lab-balsero",
+  "name": "Kitty Litter lab, Balsero",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Vice City",
+  "code": "1999",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-leonida-carrier-warehouse",
+  "name": "Leonida Carrier Warehouse",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "9256",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-casa-guardia",
+  "name": "Casa Guardia",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "1965",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-saber-shipping-facility",
+  "name": "Saber Shipping Facility",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "1122",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-saber-shipping-yard-office",
+  "name": "Saber Shipping Yard (office)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "8046",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-black-eagle-warehouse-office-door",
+  "name": "Black Eagle warehouse (office door)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Vice City",
+  "code": "789987",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-black-eagle-warehouse-office-safe",
+  "name": "Black Eagle warehouse (office safe)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "031462",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-illegal-sneaker-trade-drip-drops",
+  "name": "Illegal Sneaker Trade (Drip Drops)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "4124",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-janjak-s-garage",
+  "name": "Janjak's Garage",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "4444",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-del-rio-boulevard-garage",
+  "name": "Del Rio Boulevard Garage",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Vice City",
+  "code": "92665",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-chapter-3-apartment-laptop",
+  "name": "Chapter 3 apartment laptop",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "password",
+  "region": "Vice City",
+  "code": "Muffins / Queen / 15",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-chatfield-storage-logistics",
+  "name": "Chatfield Storage & Logistics",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "5800",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-sound4sound-studio",
+  "name": "Sound4Sound Studio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-illegal-goods-store",
+  "name": "Illegal Goods Store",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-stormy-back-room",
+  "name": "Stormy (back room)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "7869",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-uncle-jack-s-liquor-bayside",
+  "name": "Uncle Jack's Liquor (Bayside)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "7869",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-covgari-jewelry-store-decor-district",
+  "name": "Covgari jewelry store (Decor District)",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Vice City",
+  "code": "5200",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-slum-house",
+  "name": "Slum House",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Vice City",
+  "code": "9790",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-ocean-beach-lab",
+  "name": "Ocean Beach Lab",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-parlor-apartments",
+  "name": "Parlor Apartments",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-abandoned-laundry-belville",
+  "name": "Abandoned laundry, Belville",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "62412",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-vespucci-mansion-armory-safes",
+  "name": "Vespucci Mansion (armory safes)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-marbelle-hotel-haunted-hotel",
+  "name": "Marbelle Hotel (haunted hotel)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "955214",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-first-impressions-loading-garage",
+  "name": "First Impressions loading garage",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Vice City",
+  "code": "2404",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-cigar-import-front-back-room-door",
+  "name": "Cigar Import Front (back-room door)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Vice City",
+  "code": "1426",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-mall-rats-jewelry-store-ocean-beach-mall",
+  "name": "Mall Rats jewelry store (Ocean Beach mall)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "4207",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-fast-cash-pawn-shop-little-cuba",
+  "name": "Fast Cash pawn shop (Little Cuba)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-payday-loans-stores",
+  "name": "Payday Loans stores",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-pawn-city-pawn-shop",
+  "name": "Pawn City pawn shop",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-white-sands-jewelry-pawn",
+  "name": "White Sands Jewelry Pawn",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-southside-storage-garage-1010-murals",
+  "name": "Southside Storage garage (1010 murals)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Vice City",
+  "code": "1010",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-slator-towing-inc",
+  "name": "Slator Towing Inc",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-brian-s-lockup",
+  "name": "Brian's Lockup",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Leonida Keys",
+  "code": "7700",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-moonstone-boutique-back-door",
+  "name": "Moonstone Boutique back door",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Leonida Keys",
+  "code": "0420",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-exotic-animals-front-three-sheets-liquor",
+  "name": "Exotic Animals Front (Three Sheets Liquor)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Leonida Keys",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-burg-facility-1-underwater-meteorite-safe",
+  "name": "BURG Facility #1 (underwater meteorite safe)",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Leonida Keys",
+  "code": "80085",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-watson-bay-safe-house",
+  "name": "Watson Bay Safe House",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Watson Bay",
+  "code": "1819",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-shorefront-bank-watson-bay",
+  "name": "Shorefront Bank (Watson Bay)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Watson Bay",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-biker-hideout-the-thirsty-wolf",
+  "name": "Biker Hideout (The Thirsty Wolf)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "1982",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-hog-stars-garage",
+  "name": "Hog Stars Garage",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-irons-building-supply",
+  "name": "Irons Building Supply",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-big-day-motel-room-115",
+  "name": "Big Day Motel, Room 115",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "4242",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-mount-hailes-country-club",
+  "name": "Mount Hailes Country Club",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "1818",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-farm-fix-meth-lab-mckittrick-farm",
+  "name": "Farm Fix Meth Lab (McKittrick Farm)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "2121",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-kowalski-jewelry-store",
+  "name": "Kowalski jewelry store",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "1282",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-skala-diamonds",
+  "name": "Skala Diamonds",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "2407",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-victoria-lee-jeweler",
+  "name": "Victoria Lee Jeweler",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Other locations",
+  "code": "Random",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-walker-farm",
+  "name": "Walker Farm",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-sunrise-rv-park-dock-warehouse",
+  "name": "Sunrise RV Park dock warehouse",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Grassrivers",
+  "code": "6769",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-industrial-weed-grow",
+  "name": "Industrial Weed Grow",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Grassrivers",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-mill-station-radar-base",
+  "name": "Mill Station Radar Base",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Grassrivers",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-nova-auto-junkyard",
+  "name": "Nova Auto Junkyard",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": "7777",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-pelican-valley-research-outpost",
+  "name": "Pelican Valley research outpost",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": "0072",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-pelican-valley-outpost-computer",
+  "name": "Pelican Valley outpost computer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "password",
+  "region": "Mount Kalaga",
+  "code": "CLEAVES",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-pelican-valley-boathouse-dock-door",
+  "name": "Pelican Valley boathouse (dock door)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Mount Kalaga",
+  "code": "0212",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-cottonmouth-lake-trailer",
+  "name": "Cottonmouth Lake trailer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": "44017",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-lake-tallaloko-ritual-room-cabin-door",
+  "name": "Lake Tallaloko ritual room (cabin door)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Mount Kalaga",
+  "code": "7304",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-m7-weed-grow-rv-and-warehouse-safes",
+  "name": "M7 Weed Grow (RV and warehouse safes)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-gas-station-meth-front-247-gas-station",
+  "name": "Gas Station Meth Front (247 Gas Station)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-deserted-home-emerald-springs",
+  "name": "Deserted Home (Emerald Springs)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": "23554",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-manatee-motel",
+  "name": "Manatee Motel",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Mount Kalaga",
+  "code": null,
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-mount-kalaga-firewatch-shed",
+  "name": "Mount Kalaga firewatch shed",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Mount Kalaga",
+  "code": "69185",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-father-scrumpy-s-red-apple-orchard-garage",
+  "name": "Father Scrumpy's Red Apple Orchard garage",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Mount Kalaga",
+  "code": "360782",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-sundown-private-airfield-hangar",
+  "name": "Sundown Private Airfield hangar",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Other locations",
+  "code": "3718",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-tiger-mansion-house-robbery",
+  "name": "Tiger Mansion (house robbery)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Other locations",
+  "code": "4377",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-catalan-key-guarded-house",
+  "name": "Catalan Key guarded house",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Varies",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-rococo-rich-yasmani-s-watch-job",
+  "name": "Rococo Rich (Yasmani's Watch Job)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "5853",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-carter-mining-boathouse",
+  "name": "Carter Mining Boathouse",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "safe",
+  "region": "Other locations",
+  "code": "Varies",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-south-point-airfield-bunker",
+  "name": "South Point Airfield bunker",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": null,
+  "category": "door",
+  "region": "Other locations",
+  "code": "Varies",
+  "notes": "Sources conflict."
+ },
+ {
+  "id": "tre-74-vamos-garage",
+  "name": "'74 Vamos garage",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Other locations",
+  "code": "2727",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-president-s-bunker-door-sharktooth-island",
+  "name": "President's Bunker door (Sharktooth Island)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Other locations",
+  "code": "010317",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-president-s-bunker-safe",
+  "name": "President's Bunker safe",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Other locations",
+  "code": "2975",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-iaa-black-site-hatch",
+  "name": "IAA Black Site hatch",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Other locations",
+  "code": "085355",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-roval-jewelry-decor-district",
+  "name": "Roval Jewelry (Decor District)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-legendary-custom-jewelry-ocean-beach-mall",
+  "name": "Legendary Custom Jewelry (Ocean Beach mall)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-ayoka-jewelers",
+  "name": "Ayoka Jewelers",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-plush-jewelry-tequesta",
+  "name": "Plush Jewelry (Tequesta)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": null,
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-akoya-jewelers-ocean-beach",
+  "name": "Akoya Jewelers (Ocean Beach)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-icegem-diamonds-watches-downtown",
+  "name": "Icegem Diamonds & Watches (Downtown)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "The dataset marks this verified. Not independently cross-checked."
+ },
+ {
+  "id": "tre-fleeca-bank-downtown",
+  "name": "Fleeca bank, Downtown",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-fleeca-bank-vice-city-international-airport",
+  "name": "Fleeca bank, Vice City International Airport",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-fleeca-bank-tequesta",
+  "name": "Fleeca bank, Tequesta",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-fleeca-bank-key-lento",
+  "name": "Fleeca bank, Key Lento",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Leonida Keys",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-fleeca-bank-peacock-bay",
+  "name": "Fleeca bank, Peacock Bay",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-lombank-downtown",
+  "name": "Lombank, Downtown",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-lombank-bayside",
+  "name": "Lombank, Bayside",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-gibson-brothers-bank-capri",
+  "name": "Gibson Brothers Bank (Capri)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Other locations",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-druthers-state-bank-belville",
+  "name": "Druthers State Bank (Belville)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Ambrosia",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-dorado-pawn-vice-city",
+  "name": "Dorado Pawn (Vice City)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-vice-city-gun-pawn",
+  "name": "Vice City Gun & Pawn",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Vice City",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "tre-buck-s-pawn-shop-port-gellhorn",
+  "name": "Buck's Pawn Shop (Port Gellhorn)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode",
+    "url": "https://gta6safecode.com/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Port Gellhorn",
+  "code": "Random",
+  "notes": "Dataset marks this reported only."
+ },
+ {
+  "id": "lead-lento",
+  "name": "Northern Key Lento garage (party house)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Raiddex safe codes",
+    "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+   },
+   {
+    "title": "MetaForge safe codes",
+    "url": "https://metaforge.app/gta-6/gta-6-safe-codes"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "door",
+  "region": "Leonida Keys",
+  "location": "Party house on Dolphin Drive, Key Lento. Guides place it in the south-east; your screenshot said north.",
+  "directions": "The code is on a picture near the kitchen. The keypad garage is behind or below the house.",
+  "code": "092319",
+  "rewards": "Spiderweb-livery Invetero Coquette. The card, watch, cash and $25,000 total from your screenshot are unconfirmed.",
+  "notes": "Code is corroborated; the screenshot's location and loot list are not."
+ },
+ {
+  "id": "lead-watson",
+  "name": "Watson Bay hidden payday (Palmer Fishing Warehouse)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Raiddex safe codes",
+    "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+   },
+   {
+    "title": "Power Up Gaming safe codes",
+    "url": "https://powerupgaming.co.uk/2026/11/28/gta-6-how-to-find-every-safe-code-location/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Watson Bay",
+  "location": "Palmer Fishing Warehouse, Bobcat Key. A gang hideout.",
+  "directions": "Read the computer on the ground floor; the safe is upstairs.",
+  "code": "1886",
+  "rewards": "Cash and a gang weapon reported; amount unknown.",
+  "notes": "Your screenshot said \"western beachfront near the bridge\". Matched to this site by code."
+ },
+ {
+  "id": "lead-belpoint",
+  "name": "Belpoint Island shipwreck",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "PlayStationTrophies luxury watches",
+    "url": "https://playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-luxury-watches-locations"
+   },
+   {
+    "title": "Raiddex safe codes",
+    "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+   },
+   {
+    "title": "MetaForge safe codes",
+    "url": "https://metaforge.app/gta-6/gta-6-safe-codes"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "safe",
+  "region": "Capri",
+  "location": "Capsized yacht in the bay on the south-east side of Belpoint island, off Capri.",
+  "directions": "Go by boat or plane, climb inside the yacht. The code is written on the wall by the painting.",
+  "code": "731997",
+  "rewards": "Luxury watch (B&G Ark Royal Ashore) reported; cash reported. The $1 million value is unconfirmed.",
+  "notes": "One dataset marks this code conflicting."
+ },
+ {
+  "id": "lead-saber",
+  "name": "Saber Shipping Yard",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge Cherry Bomb Chino",
+    "url": "https://metaforge.app/gta-6/gta-6-dundreary-cherry-bomb-chino-location"
+   },
+   {
+    "title": "Timesaver Cherry Bomb Chino",
+    "url": "https://timesaver.gg/tools/gta-6/cars/free/cherry-bomb-chino"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "category": "stash",
+  "region": "Vice City",
+  "location": "Little Cuba waterfront, off Northbrook Drive. Held by the Guardia Brothers.",
+  "directions": "Clear the yard. Office safe code 8046. The car is just inside the front gate.",
+  "code": "8046",
+  "rewards": "Cherry Bomb Chino; $9,846 in safe, KZ-59, body armor (one source).",
+  "value": 9846,
+  "notes": "Gang territory: expect a fight."
+ }
+]

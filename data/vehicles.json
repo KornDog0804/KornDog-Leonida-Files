@@ -1,0 +1,93 @@
+[
+ {
+  "id": "veh-chino",
+  "name": "Dundreary Cherry Bomb Chino",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge Cherry Bomb Chino",
+    "url": "https://metaforge.app/gta-6/gta-6-dundreary-cherry-bomb-chino-location"
+   },
+   {
+    "title": "Timesaver Cherry Bomb Chino",
+    "url": "https://timesaver.gg/tools/gta-6/cars/free/cherry-bomb-chino"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "muscle",
+  "region": "Vice City",
+  "location": "Saber Shipping Yard, Little Cuba",
+  "rewards": "Sells about $12,450; registration $5,300 (one source)",
+  "notes": "Unlocked, alarm off, no tracker."
+ },
+ {
+  "id": "veh-coquette",
+  "name": "Spiderweb Invetero Coquette",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Raiddex safe codes",
+    "url": "https://raiddex.com/en/gta-6/guides/safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "sports",
+  "region": "Leonida Keys",
+  "location": "Party house garage, Key Lento (code 092319)"
+ },
+ {
+  "id": "veh-mitsubishi-eclipse-movie-tribute",
+  "name": "Mitsubishi Eclipse movie tribute",
+  "status": "community",
+  "sources": [
+   {
+    "title": "KeenGamer",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-fast-and-furious-secret-car-location/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "sports",
+  "region": "Vice City",
+  "location": "Mansion garage. One-source report; see link."
+ },
+ {
+  "id": "veh-cuban-hermes",
+  "name": "Cuban Hermes",
+  "status": "community",
+  "sources": [
+   {
+    "title": "KeenGamer",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-cuban-hermes-location-and-how-to-get-it/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "muscle",
+  "region": "Port Gellhorn",
+  "location": "Yellow SCOOP container at Draper Island Docks. Needs the Cut-Off Tool (Chapter 3).",
+  "chapter": 3,
+  "notes": "Standard tracker."
+ },
+ {
+  "id": "veh-1995-grotti-cheetah-1010-murals",
+  "name": "1995 Grotti Cheetah (1010 murals)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Analytics Insight",
+    "url": "https://www.analyticsinsight.net/news/rockstar-has-hidden-a-special-1995-grotti-cheetah-check-how-to-unlock-the-free-vehicle"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "supercar",
+  "region": "Vice City",
+  "location": "Find five 1010 murals; claim at Southside Storage garage (code 1010)."
+ }
+]

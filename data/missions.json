@@ -1,0 +1,1786 @@
+[
+ {
+  "id": "mis-1-prologue",
+  "name": "Prologue",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 1,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-gone-fishing",
+  "name": "Gone Fishing",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 2,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-gear-up",
+  "name": "Gear Up",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 3,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-just-a-scratch",
+  "name": "Just a Scratch",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 4,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-lab-fees",
+  "name": "Lab Fees",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 5,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-unwanted-attention",
+  "name": "Unwanted Attention",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 6,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-pipework",
+  "name": "Pipework",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 7,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-hey-arnold",
+  "name": "Hey Arnold!",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 8,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-island-dreams",
+  "name": "Island Dreams",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 9,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-feng-shui",
+  "name": "Feng Shui",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 10,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-coming-home",
+  "name": "Coming Home",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 11,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-buck-me",
+  "name": "Buck Me",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 12,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-clean-up-after-donnie",
+  "name": "Clean Up After Donnie",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 13,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-down-to-earth",
+  "name": "Down to Earth",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 14,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-clear-skies",
+  "name": "Clear Skies",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 15,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-day-release",
+  "name": "Day Release",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 16,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-swamped",
+  "name": "Swamped",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 17,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-don-gone",
+  "name": "Don Gone",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 18,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-recalibration",
+  "name": "Recalibration",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 19,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-tourist-trap",
+  "name": "Tourist Trap",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 20,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-home-sweet-home",
+  "name": "Home Sweet Home",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 21,
+  "type": "story"
+ },
+ {
+  "id": "mis-1-discharge-time",
+  "name": "Discharge Time",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "order": 22,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-what-s-in-the-bag",
+  "name": "What's in the Bag?",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 1,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-ambulance-chaser",
+  "name": "Ambulance Chaser",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 2,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-just-moved-in",
+  "name": "Just Moved In",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 3,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-girls-trip",
+  "name": "Girls' Trip",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 4,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-moses",
+  "name": "Moses",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 5,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-daily-driver",
+  "name": "Daily Driver",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 6,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-slam-dunk",
+  "name": "Slam Dunk",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 7,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-breakfast-run",
+  "name": "Breakfast Run",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 8,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-coffee-break",
+  "name": "Coffee Break",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 9,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-afternoon-delight",
+  "name": "Afternoon Delight",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 10,
+  "type": "story"
+ },
+ {
+  "id": "mis-2-checking-out",
+  "name": "Checking Out",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Push Square missions",
+    "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 2,
+  "order": 11,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-welcome-to-vice-city",
+  "name": "Welcome to Vice City",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 1,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-dealer-s-choice",
+  "name": "Dealer's Choice",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 2,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-meet-the-heders",
+  "name": "Meet the Heders",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 3,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-dubious-provenance",
+  "name": "Dubious Provenance",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 4,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-mami-knows-best",
+  "name": "Mami Knows Best",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 5,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-south-leonida-real-estate",
+  "name": "South Leonida Real Estate",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 6,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-tyrone",
+  "name": "Tyrone",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 7,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-here-kitty-kitty",
+  "name": "Here, Kitty Kitty",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 8,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-kitty-litter-labs",
+  "name": "Kitty Litter Labs",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 9,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-car-service",
+  "name": "Car Service",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 10,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-top-billing",
+  "name": "Top Billing",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 11,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-boobie-time",
+  "name": "Boobie Time",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 12,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-first-impressions",
+  "name": "First Impressions",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 13,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-crosstown-traffic",
+  "name": "Crosstown Traffic",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 14,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-credit-check",
+  "name": "Credit Check",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 15,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-steal-the-zorrusso-for-randy",
+  "name": "Steal the Zorrusso for Randy",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 16,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-sinfrontera-national-bank",
+  "name": "Sinfrontera National Bank",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 17,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-security-expert",
+  "name": "Security Expert",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 18,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-ride-or-die",
+  "name": "Ride or Die",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 19,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-company-property",
+  "name": "Company Property",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 20,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-the-missing-link",
+  "name": "The Missing Link",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 21,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-safe-word",
+  "name": "Safe Word",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 22,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-cooties",
+  "name": "Cooties",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 23,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-bricked-up",
+  "name": "Bricked Up",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 24,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-hidden-charges",
+  "name": "Hidden Charges",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 25,
+  "type": "story"
+ },
+ {
+  "id": "mis-3-the-cartel-heist",
+  "name": "The Cartel Heist",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 3,
+  "order": 26,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-ocean-beach",
+  "name": "Ocean Beach",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 1,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-another-life",
+  "name": "Another Life",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 2,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-company-cars",
+  "name": "Company Cars",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 3,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-lawyer-up",
+  "name": "Lawyer Up",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 4,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-party-hard",
+  "name": "Party Hard",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 5,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-heavy-lifting",
+  "name": "Heavy Lifting",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 6,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-photo-shoot",
+  "name": "Photo/Shoot",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 7,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-making-gainz",
+  "name": "Making Gainz",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 8,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-watch-it",
+  "name": "Watch It",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 9,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-cash-injections",
+  "name": "Cash Injections",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 10,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-amateur-hour",
+  "name": "Amateur Hour",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 11,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-dirty-work",
+  "name": "Dirty Work",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 12,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-too-much-baggage",
+  "name": "Too Much Baggage",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 13,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-adventures-in-babysitting",
+  "name": "Adventures in Babysitting",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 14,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-fresh-evidence",
+  "name": "Fresh Evidence",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 15,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-power-play",
+  "name": "Power Play",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 16,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-child-s-play",
+  "name": "Child's Play",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 17,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-headliners",
+  "name": "Headliners",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 18,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-close-surveillance",
+  "name": "Close Surveillance",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 19,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-delivery-method",
+  "name": "Delivery Method",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 20,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-team-building",
+  "name": "Team Building",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 21,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-fully-catered",
+  "name": "Fully Catered",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 22,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-vcia-takedown",
+  "name": "VCIA Takedown",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 23,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-sunset",
+  "name": "Sunset",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 24,
+  "type": "story"
+ },
+ {
+  "id": "mis-4-starting-from-zero",
+  "name": "Starting from Zero",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 4,
+  "order": 25,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-bird-in-the-hand",
+  "name": "Bird in the Hand",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 1,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-taking-liberties",
+  "name": "Taking Liberties",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 2,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-vc-baby",
+  "name": "VC Baby",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 3,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-doggie-bag",
+  "name": "Doggie Bag",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 4,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-operation-savage-glory",
+  "name": "Operation Savage Glory",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 5,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-protective-custody",
+  "name": "Protective Custody",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 6,
+  "type": "story"
+ },
+ {
+  "id": "mis-5-the-end-of-the-road",
+  "name": "The End of the Road",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "PC Gamer mission list",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 5,
+  "order": 7,
+  "type": "story"
+ },
+ {
+  "id": "mis-get-shirley-s-rum",
+  "name": "Get Shirley's Rum",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "type": "side",
+  "missable": true,
+  "deadline": "Tourist Trap"
+ },
+ {
+  "id": "mis-steal-the-scooter",
+  "name": "Steal the Scooter",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Space4Games mission list",
+    "url": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+   },
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "type": "side",
+  "missable": true,
+  "deadline": "Tourist Trap"
+ },
+ {
+  "id": "mis-user-lost-drugs",
+  "name": "Find the Lost Drugs (delivered to Donnie)",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "type": "reported objective",
+  "notes": "You reported this done. It does not match a mission title in the lists checked."
+ }
+]

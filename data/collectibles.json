@@ -1,0 +1,316 @@
+[
+ {
+  "id": "col-revolver",
+  "name": "Donnie's H&L .38 revolver",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Beebom Ch.1 missables",
+    "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+   },
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "directions": "During Don Gone, after the fight, open Donnie's car trunk. Take it before the car is wrecked.",
+  "notes": "This is the \"Hall 38\" in your screenshot."
+ },
+ {
+  "id": "col-donnie-glasses",
+  "name": "Donnie's aviator sunglasses",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Beebom Ch.1 missables",
+    "url": "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+   },
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "directions": "During Don Gone, in the bathroom of Donnie's trailer."
+ },
+ {
+  "id": "col-lucia-glasses",
+  "name": "Lucia's aviator sunglasses",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "FandomWire missables",
+    "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+   },
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "directions": "During Day Release, talk to the couple at the middle-deck railing on the yacht."
+ },
+ {
+  "id": "col-jacket",
+  "name": "Andy's jacket for Lucia",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "directions": "During Home Sweet Home, call Andy for pickup, then reach her unseen."
+ },
+ {
+  "id": "col-ringbell",
+  "name": "Rusty Anchor T-shirt and cap (Ring the Bell!)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "Swamped",
+  "directions": "Cal texts after Day Release; meet at The Rusty Anchor."
+ },
+ {
+  "id": "col-readables",
+  "name": "Magazines, books and comics in Jason's house",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "directions": "Use Examine on each. One source counts 27."
+ },
+ {
+  "id": "col-meditate",
+  "name": "Balcony meditation with Lucia",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "Tourist Trap",
+  "directions": "After Down to Earth, talk to Lucia in the house until she plans to meditate, follow her to the balcony. Hold L2, then press X when timed.",
+  "notes": "Reported as needed for the Positive Mental Attitude trophy."
+ },
+ {
+  "id": "col-fence",
+  "name": "Donnie's fence bonus on lost-drug packages",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "Swamped",
+  "directions": "Sell the four packages to Donnie before this cutoff. Another source says before Clear Skies, so do it early."
+ },
+ {
+  "id": "col-money",
+  "name": "Secure your money before Tourist Trap",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "Tourist Trap",
+  "directions": "Reported: wallet cash, floor stash and the Ganado are lost. Checking account and up to $5,000 in Family Savings carry over. Deposit or spend first."
+ },
+ {
+  "id": "col-save",
+  "name": "Make a separate manual save",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Of Zen and Computing Ch.1 missables",
+    "url": "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "Tourist Trap",
+  "directions": "Missions cannot be replayed, so keep a save from before Tourist Trap."
+ },
+ {
+  "id": "col-publication-lunatic-gt-glory",
+  "name": "Publication: Lunatic GT Glory",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "notes": "Name and requirement not checked."
+ },
+ {
+  "id": "col-publication-crime-vice-chronicle",
+  "name": "Publication: Crime & Vice Chronicle",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "notes": "Name and requirement not checked."
+ },
+ {
+  "id": "col-publication-vice-city-times",
+  "name": "Publication: Vice City Times",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "notes": "Name and requirement not checked."
+ },
+ {
+  "id": "col-publication-north-shores-observer",
+  "name": "Publication: North Shores Observer",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "notes": "Name and requirement not checked."
+ },
+ {
+  "id": "col-publication-sandy-county",
+  "name": "Publication: Sandy County",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1",
+  "notes": "Name and requirement not checked."
+ },
+ {
+  "id": "col-complete-clock-out",
+  "name": "Complete \"Clock Out\"",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "notes": "No matching source found."
+ },
+ {
+  "id": "col-clear-out-jason-s-house",
+  "name": "Clear out Jason's house",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": null,
+  "chapter": 1,
+  "notes": "No matching source found."
+ }
+]

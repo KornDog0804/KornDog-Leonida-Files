@@ -1,0 +1,143 @@
+[
+ {
+  "id": "reg-vice-city",
+  "name": "Vice City",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "allthings.how regions",
+    "url": "https://allthings.how/gta-6-map-locations-every-confirmed-region-in-leonida/"
+   },
+   {
+    "title": "GFinity county guide",
+    "url": "https://www.gfinityesports.com/article/gta-6-full-map-guide-all-leonida-counties-pois-islands"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "city"
+ },
+ {
+  "id": "reg-leonida-keys",
+  "name": "Leonida Keys",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "allthings.how regions",
+    "url": "https://allthings.how/gta-6-map-locations-every-confirmed-region-in-leonida/"
+   },
+   {
+    "title": "GFinity county guide",
+    "url": "https://www.gfinityesports.com/article/gta-6-full-map-guide-all-leonida-counties-pois-islands"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "islands"
+ },
+ {
+  "id": "reg-watson-bay",
+  "name": "Watson Bay",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "area"
+ },
+ {
+  "id": "reg-grassrivers",
+  "name": "Grassrivers",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "allthings.how regions",
+    "url": "https://allthings.how/gta-6-map-locations-every-confirmed-region-in-leonida/"
+   },
+   {
+    "title": "GFinity county guide",
+    "url": "https://www.gfinityesports.com/article/gta-6-full-map-guide-all-leonida-counties-pois-islands"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "wetland"
+ },
+ {
+  "id": "reg-port-gellhorn",
+  "name": "Port Gellhorn",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "allthings.how regions",
+    "url": "https://allthings.how/gta-6-map-locations-every-confirmed-region-in-leonida/"
+   },
+   {
+    "title": "GFinity county guide",
+    "url": "https://www.gfinityesports.com/article/gta-6-full-map-guide-all-leonida-counties-pois-islands"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "town"
+ },
+ {
+  "id": "reg-ambrosia",
+  "name": "Ambrosia",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "allthings.how regions",
+    "url": "https://allthings.how/gta-6-map-locations-every-confirmed-region-in-leonida/"
+   },
+   {
+    "title": "GFinity county guide",
+    "url": "https://www.gfinityesports.com/article/gta-6-full-map-guide-all-leonida-counties-pois-islands"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "industrial / rural"
+ },
+ {
+  "id": "reg-mount-kalaga",
+  "name": "Mount Kalaga",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "allthings.how regions",
+    "url": "https://allthings.how/gta-6-map-locations-every-confirmed-region-in-leonida/"
+   },
+   {
+    "title": "GFinity county guide",
+    "url": "https://www.gfinityesports.com/article/gta-6-full-map-guide-all-leonida-counties-pois-islands"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "national park"
+ },
+ {
+  "id": "reg-capri",
+  "name": "Capri",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "area"
+ },
+ {
+  "id": "reg-other-locations",
+  "name": "Other locations",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6SafeCode open dataset (CC BY 4.0)",
+    "url": "https://github.com/mossepoch/gta6-safe-codes"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "type": "uncategorised"
+ }
+]

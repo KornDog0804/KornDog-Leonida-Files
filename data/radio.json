@@ -1,0 +1,340 @@
+[
+ {
+  "id": "rad-afrobank-fm",
+  "name": "AfroBank FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 31,
+  "genre": null
+ },
+ {
+  "id": "rad-back-country-radio",
+  "name": "Back Country Radio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   },
+   {
+    "title": "ConquestCapped soundtrack",
+    "url": "https://conquestcapped.com/guides/gta-6/soundtrack/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 24,
+  "genre": "Country"
+ },
+ {
+  "id": "rad-circoloco-records-radio",
+  "name": "CircoLoco Records Radio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   },
+   {
+    "title": "ConquestCapped soundtrack",
+    "url": "https://conquestcapped.com/guides/gta-6/soundtrack/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 27,
+  "genre": "House and techno"
+ },
+ {
+  "id": "rad-cocoteo-fm",
+  "name": "Cocoteo FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 30,
+  "genre": null
+ },
+ {
+  "id": "rad-dirty-south-classics",
+  "name": "Dirty South Classics",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   },
+   {
+    "title": "ConquestCapped soundtrack",
+    "url": "https://conquestcapped.com/guides/gta-6/soundtrack/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 39,
+  "genre": "Southern rap"
+ },
+ {
+  "id": "rad-emotion-98-3",
+  "name": "Emotion 98.3",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 35,
+  "genre": null
+ },
+ {
+  "id": "rad-flash-fm",
+  "name": "Flash FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   },
+   {
+    "title": "ConquestCapped soundtrack",
+    "url": "https://conquestcapped.com/guides/gta-6/soundtrack/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 80,
+  "genre": "Pop"
+ },
+ {
+  "id": "rad-gloriana-blues-radio",
+  "name": "Gloriana Blues Radio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 23,
+  "genre": null
+ },
+ {
+  "id": "rad-honey-fm",
+  "name": "Honey FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 52,
+  "genre": null
+ },
+ {
+  "id": "rad-kaleidoscope-fm",
+  "name": "Kaleidoscope FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 18,
+  "genre": null
+ },
+ {
+  "id": "rad-leonida-jazz-radio",
+  "name": "Leonida Jazz Radio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 36,
+  "genre": null
+ },
+ {
+  "id": "rad-radio-la-ola",
+  "name": "Radio La Ola",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 25,
+  "genre": null
+ },
+ {
+  "id": "rad-radio-on-u",
+  "name": "Radio On-U",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 16,
+  "genre": null
+ },
+ {
+  "id": "rad-stockyard-fm",
+  "name": "Stockyard FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 37,
+  "genre": null
+ },
+ {
+  "id": "rad-symphony-fm",
+  "name": "Symphony FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 16,
+  "genre": null
+ },
+ {
+  "id": "rad-the-chamber-106-6",
+  "name": "The Chamber 106.6",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 22,
+  "genre": null
+ },
+ {
+  "id": "rad-the-vault-radio",
+  "name": "The Vault Radio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 24,
+  "genre": null
+ },
+ {
+  "id": "rad-vice-city-fm",
+  "name": "Vice City FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 71,
+  "genre": null
+ },
+ {
+  "id": "rad-vice-city-rap-radio",
+  "name": "Vice City Rap Radio",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 25,
+  "genre": null
+ },
+ {
+  "id": "rad-v-rock",
+  "name": "V-Rock",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 70,
+  "genre": null
+ },
+ {
+  "id": "rad-worldwide-fm",
+  "name": "Worldwide FM",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": 41,
+  "genre": null
+ },
+ {
+  "id": "rad-the-wipe-talk",
+  "name": "The Wipe (talk)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": null,
+  "genre": null
+ },
+ {
+  "id": "rad-wktt-talk",
+  "name": "WKTT (talk)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "VICE radio list",
+    "url": "https://www.vice.com/en/article/gta-6-radio-songs-list/"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "tracks": null,
+  "genre": null
+ }
+]

@@ -1,0 +1,311 @@
+[
+ {
+  "id": "egg-tmnt",
+  "name": "Teenage Mutant Ninja Turtles",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "VICE TMNT guide",
+    "url": "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/"
+   },
+   {
+    "title": "Dexerto TMNT",
+    "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "region": "Mount Kalaga",
+  "location": "Sewer / drainage ditch near Lake Tallaloko, north of Millport. Sources differ on which side of the lake.",
+  "time": "After dark (about 10 PM)",
+  "rewards": "Cash and a Little Friend W-10 reported by one source."
+ },
+ {
+  "id": "eas-hell-is-real",
+  "name": "Hell is real",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Not stated",
+  "prerequisite": "Reach the gates of hell",
+  "rewards": null
+ },
+ {
+  "id": "eas-waste-plant-clone-mystery",
+  "name": "Waste plant clone mystery",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Waste-harvesting plant, drain, bunker",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-elevator-clown",
+  "name": "Elevator clown",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Haymarket Building, West Ocean Beach",
+  "prerequisite": "10pm to 2am; ride the Out of Order elevator",
+  "rewards": "Carnival ticket"
+ },
+ {
+  "id": "eas-serial-killer-apartment-dexter",
+  "name": "Serial killer apartment (Dexter)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": null,
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-saw-style-trap",
+  "name": "Saw-style trap",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": null,
+  "prerequisite": "Lift a sofa into a pickup truck",
+  "rewards": null
+ },
+ {
+  "id": "eas-jason-s-boat-gps",
+  "name": "Jason's boat GPS",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": null,
+  "prerequisite": "Look closely at the GPS display",
+  "rewards": null
+ },
+ {
+  "id": "eas-red-dead-book",
+  "name": "Red Dead book",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Brian's Marina",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-arthur-morgan-nods",
+  "name": "Arthur Morgan nods",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Adventure golf course and a yard sale",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-lighthouse-ghosts",
+  "name": "Lighthouse ghosts",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "A lighthouse",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-floating-question-block",
+  "name": "Floating question block",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Lennox County",
+  "prerequisite": "Hit it from below",
+  "rewards": "Hats"
+ },
+ {
+  "id": "eas-literal-easter-egg",
+  "name": "Literal Easter egg",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Top of a tall tower",
+  "prerequisite": "Throw it at a passing car",
+  "rewards": null
+ },
+ {
+  "id": "eas-jet-ski-dog",
+  "name": "Jet ski dog",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "At sea",
+  "prerequisite": "Float adrift long enough",
+  "rewards": "Ride to shore"
+ },
+ {
+  "id": "eas-capri-pentagram",
+  "name": "Capri pentagram",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "A Capri home",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-warehouse-robots",
+  "name": "Warehouse robots",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Abandoned warehouse",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-capri-jailbreak",
+  "name": "Capri jailbreak",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Capri",
+  "prerequisite": "Let police arrest you",
+  "rewards": null
+ },
+ {
+  "id": "eas-leviathan-skeleton",
+  "name": "Leviathan skeleton",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Seabed",
+  "prerequisite": null,
+  "rewards": null
+ },
+ {
+  "id": "eas-returning-character-podcast",
+  "name": "Returning-character podcast",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": null,
+  "prerequisite": "Listen to in-game podcasts",
+  "rewards": null
+ },
+ {
+  "id": "eas-lucia-s-discarded-pistol",
+  "name": "Lucia's discarded pistol",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Shop from the opening robbery",
+  "prerequisite": "Return to the shop",
+  "rewards": "Collectible"
+ },
+ {
+  "id": "eas-skunk-ape",
+  "name": "Skunk Ape",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Loadout Easter eggs",
+    "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   }
+  ],
+  "verifiedOn": "2026-12-03",
+  "location": "Cottonmouth Lake area",
+  "prerequisite": null,
+  "rewards": null
+ }
+]

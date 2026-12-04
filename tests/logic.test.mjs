@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import * as L from '../logic.js';
+const files=JSON.parse(fs.readFileSync('data/manifest.json')).files;
+const db=Object.fromEntries(files.map(f=>[f,JSON.parse(fs.readFileSync(`data/${f}.json`))]));
+const rs=files.flatMap(f=>db[f].map(r=>({...r,file:f})));
+test('database is valid',()=>assert.deepEqual(L.validate(db),[]));
+test('validator catches bad data',()=>{const e=L.validate({regions:[],x:[{id:'a',name:'A',status:'verified',sources:[],chapter:9,coordinates:[1]},{id:'a',name:'B',status:'community',sources:[{url:'https://x'}],region:'Nowhere'}]}).join();for(const w of['duplicate id','missing source','two links','invalid chapter','invalid coordinates','unknown region'])assert.match(e,new RegExp(w))});
+test('55 trophies, 91 story missions',()=>{assert.equal(db.trophies.length,55);assert.equal(db.missions.filter(m=>m.type==='story').length,91)});
+test('completion ignores disproven',()=>{const s=L.fresh(),a=L.progress(rs,s);assert.equal(a.done,1);s.verdict['lead-saber']='disproven';assert.equal(L.progress(rs,s).total,a.total-1)});
+test('search and filters',()=>{const s=L.fresh();assert.ok(L.filter(rs,s,{q:'092319'}).some(r=>r.id==='lead-lento'));assert.ok(L.filter(rs,s,{file:'treasures',region:'Watson Bay'}).every(r=>r.region==='Watson Bay'));assert.equal(L.filter(rs,s,{done:'done'}).length,1)});
+test('adventure skips done and later chapters',()=>{const s=L.fresh();s.done['veh-chino']=true;for(const m in L.MOODS)for(const r of L.adventure(rs,s,m,0))assert.ok(!s.done[r.id]&&!(r.chapter>1));assert.equal(L.adventure(rs,s,'Treasure hunting',15).length,1)});
+test('backup round trip',()=>{const s=L.fresh();s.done['lead-saber']=true;assert.deepEqual(L.restore(JSON.parse(JSON.stringify(s))),s);assert.throws(()=>L.restore({a:1}));assert.throws(()=>L.restore({schema:2}))});
+test('old prototype backup converts',()=>{const s=L.restore({done:[0,4,7,13,26],notes:'hi',mission:'x',custom:[['story','Mine','d']]});assert.ok(s.done['col-revolver']&&s.done['lead-saber']&&s.done['col-lucia-glasses']);assert.match(s.journal[0].text,/was ticked/);assert.equal(s.journal.length,2)});
+test('old backup IDs exist',()=>{for(const id of L.V1.filter(Boolean).flatMap(x=>x.split('+')))assert.ok(rs.some(r=>r.id===id),id)});
+test('offline cache lists every file',()=>{const sw=fs.readFileSync('sw.js','utf8');for(const f of[...files.map(f=>`data/${f}.json`),'data/manifest.json','app.js','logic.js','styles.css','index.html'])assert.ok(sw.includes(f),f)});
