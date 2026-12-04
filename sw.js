@@ -1,6 +1,6 @@
 // Change VERSION on every release so phones pick up the new files.
-const VERSION='leonida-2026.12.03';
-const FILES=['./','index.html','styles.css','app.js','logic.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','data/manifest.json','data/regions.json','data/locations.json','data/treasures.json','data/vehicles.json','data/missions.json','data/activities.json','data/eastereggs.json','data/collectibles.json','data/trophies.json','data/radio.json','data/tips.json'];
+const VERSION='leonida-2026.12.04';
+const FILES=['./','index.html','styles.css','app.js','logic.js','mapview.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','data/manifest.json','data/regions.json','data/locations.json','data/treasures.json','data/vehicles.json','data/missions.json','data/activities.json','data/eastereggs.json','data/collectibles.json','data/trophies.json','data/radio.json','data/tips.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});

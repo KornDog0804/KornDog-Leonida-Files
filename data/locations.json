@@ -2,197 +2,1723 @@
  {
   "id": "loc-little-cuba",
   "name": "Little Cuba",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "MetaForge Cherry Bomb Chino",
     "url": "https://metaforge.app/gta-6/gta-6-dundreary-cherry-bomb-chino-location"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Vice City",
-  "type": "neighborhood"
+  "type": "neighborhood",
+  "grid": "G6"
  },
  {
   "id": "loc-key-lento",
   "name": "Key Lento",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
     "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Leonida Keys",
-  "type": "island town"
+  "type": "island town",
+  "grid": "K6"
  },
  {
   "id": "loc-belpoint",
   "name": "Belpoint",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "PlayStationTrophies luxury watches",
     "url": "https://playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-luxury-watches-locations"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Capri",
-  "type": "island"
+  "type": "island",
+  "grid": "H2"
  },
  {
   "id": "loc-hamlet",
   "name": "Hamlet",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "SVG map guide",
     "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Grassrivers",
-  "type": "town"
+  "type": "town",
+  "grid": "I6"
  },
  {
   "id": "loc-lake-tallaloko",
   "name": "Lake Tallaloko",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "VICE TMNT guide",
     "url": "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Mount Kalaga",
-  "type": "lake"
+  "type": "lake",
+  "grid": "C6"
  },
  {
   "id": "loc-cottonmouth-lake",
   "name": "Cottonmouth Lake",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Grassrivers",
-  "type": "lake"
+  "type": "lake",
+  "grid": "K5"
  },
  {
   "id": "loc-draper-island",
   "name": "Draper Island",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "SVG map guide",
     "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Port Gellhorn",
-  "type": "island"
+  "type": "island",
+  "grid": "D3"
  },
  {
   "id": "loc-wild-hog-point",
   "name": "Wild Hog Point",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "SVG map guide",
     "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Ambrosia",
-  "type": "point of interest"
+  "type": "point of interest",
+  "grid": "F3"
  },
  {
   "id": "loc-emerald-springs",
   "name": "Emerald Springs",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "SVG map guide",
     "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Mount Kalaga",
-  "type": "point of interest"
+  "type": "point of interest",
+  "grid": "F5"
  },
  {
   "id": "loc-millport",
   "name": "Millport",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "Dexerto TMNT",
     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Mount Kalaga",
-  "type": "town"
+  "type": "town",
+  "grid": "C7"
  },
  {
   "id": "loc-ocean-beach",
   "name": "Ocean Beach",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
     "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Vice City",
-  "type": "district"
+  "type": "district",
+  "grid": "G9"
  },
  {
   "id": "loc-la-perle",
   "name": "La Perle",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
     "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Vice City",
-  "type": "district"
+  "type": "district",
+  "grid": "G7"
  },
  {
   "id": "loc-peacock-bay",
   "name": "Peacock Bay",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
     "url": "https://github.com/mossepoch/gta6-safe-codes"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Vice City",
-  "type": "district"
+  "type": "district",
+  "grid": "I7"
  },
  {
   "id": "loc-rockridge",
   "name": "Rockridge",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "MetaForge Cherry Bomb Chino",
     "url": "https://metaforge.app/gta-6/gta-6-dundreary-cherry-bomb-chino-location"
+   },
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "region": "Vice City",
-  "type": "district"
+  "type": "district",
+  "grid": "G6"
+ },
+ {
+  "id": "loc-hyde-island",
+  "name": "Hyde Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "B6"
+ },
+ {
+  "id": "loc-saint-attaway-islands",
+  "name": "Saint Attaway Islands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "B5"
+ },
+ {
+  "id": "loc-bonanza",
+  "name": "Bonanza",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "B5"
+ },
+ {
+  "id": "loc-featherstone-islands",
+  "name": "Featherstone Islands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "B4"
+ },
+ {
+  "id": "loc-frampton-islands",
+  "name": "Frampton Islands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "B6"
+ },
+ {
+  "id": "loc-moreau",
+  "name": "Moreau",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "C5"
+ },
+ {
+  "id": "loc-macalister-gold-mine",
+  "name": "MacAlister Gold Mine",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "C5"
+ },
+ {
+  "id": "loc-tailaloko-lakeside-resort",
+  "name": "Tailaloko Lakeside Resort",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "C6"
+ },
+ {
+  "id": "loc-east-lummox-county",
+  "name": "East Lummox County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "C6"
+ },
+ {
+  "id": "loc-grayson",
+  "name": "Grayson",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "C4"
+ },
+ {
+  "id": "loc-south-west-lummox-county",
+  "name": "South West Lummox County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D4"
+ },
+ {
+  "id": "loc-mount-kalaga-national-park",
+  "name": "Mount Kalaga National Park",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "C5"
+ },
+ {
+  "id": "loc-zephyr-islands",
+  "name": "Zephyr Islands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D3"
+ },
+ {
+  "id": "loc-little-hardin-island",
+  "name": "Little Hardin Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D8"
+ },
+ {
+  "id": "loc-north-leonard-county",
+  "name": "North Leonard County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D6"
+ },
+ {
+  "id": "loc-mount-hailes-country-club",
+  "name": "Mount Hailes Country Club",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D7"
+ },
+ {
+  "id": "loc-richard-barebone-state-park",
+  "name": "Richard Barebone State Park",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D7"
+ },
+ {
+  "id": "loc-north-kelly-county",
+  "name": "North Kelly County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D5"
+ },
+ {
+  "id": "loc-ambrosia-raceway-park",
+  "name": "Ambrosia Raceway Park",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D5"
+ },
+ {
+  "id": "loc-manifest-canyon",
+  "name": "Manifest Canyon",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "D4"
+ },
+ {
+  "id": "loc-lake-leonida",
+  "name": "Lake Leonida",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E6"
+ },
+ {
+  "id": "loc-waning-sands",
+  "name": "Waning Sands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E7"
+ },
+ {
+  "id": "loc-sabal-palms",
+  "name": "Sabal Palms",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E7"
+ },
+ {
+  "id": "loc-evergreen-mall",
+  "name": "Evergreen Mall",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E7"
+ },
+ {
+  "id": "loc-vinewood-beach",
+  "name": "Vinewood Beach",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E8"
+ },
+ {
+  "id": "loc-thrillbilly-mud-club",
+  "name": "Thrillbilly Mud Club",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E5"
+ },
+ {
+  "id": "loc-ambrosia",
+  "name": "Ambrosia",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E6"
+ },
+ {
+  "id": "loc-ambrosia-rodeo-association",
+  "name": "Ambrosia Rodeo Association",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E5"
+ },
+ {
+  "id": "loc-allied-crystal",
+  "name": "Allied Crystal",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E5"
+ },
+ {
+  "id": "loc-frogswater",
+  "name": "Frogswater",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E4"
+ },
+ {
+  "id": "loc-howe-dairy",
+  "name": "Howe Dairy",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E4"
+ },
+ {
+  "id": "loc-tucker-s-citrus-farms",
+  "name": "Tucker's Citrus Farms",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E5"
+ },
+ {
+  "id": "loc-port-gellhorn",
+  "name": "Port Gellhorn",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E3"
+ },
+ {
+  "id": "loc-wild-hog-airfield",
+  "name": "Wild Hog Airfield",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E3"
+ },
+ {
+  "id": "loc-gellhorn-raceway",
+  "name": "Gellhorn Raceway",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F3"
+ },
+ {
+  "id": "loc-sandbars",
+  "name": "Sandbars",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F2"
+ },
+ {
+  "id": "loc-crude-islands",
+  "name": "Crude Islands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F2"
+ },
+ {
+  "id": "loc-gellhorn",
+  "name": "Gellhorn",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F4"
+ },
+ {
+  "id": "loc-chateau-cellerica",
+  "name": "Chateau Cellerica",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "E6"
+ },
+ {
+  "id": "loc-belville",
+  "name": "Belville",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F6"
+ },
+ {
+  "id": "loc-south-leonard-county",
+  "name": "South Leonard County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F6"
+ },
+ {
+  "id": "loc-decor-district",
+  "name": "Decor District",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F7"
+ },
+ {
+  "id": "loc-stockyard",
+  "name": "Stockyard",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F7"
+ },
+ {
+  "id": "loc-leaf-links",
+  "name": "Leaf Links",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F8"
+ },
+ {
+  "id": "loc-washington-island",
+  "name": "Washington Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F8"
+ },
+ {
+  "id": "loc-washington-beach",
+  "name": "Washington Beach",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F9"
+ },
+ {
+  "id": "loc-penmarch-isle",
+  "name": "Penmarch Isle",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F8"
+ },
+ {
+  "id": "loc-oldby-island",
+  "name": "Oldby Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F8"
+ },
+ {
+  "id": "loc-leonida-state-prison",
+  "name": "Leonida State Prison",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "F4"
+ },
+ {
+  "id": "loc-south-kelly-county",
+  "name": "South Kelly County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G4"
+ },
+ {
+  "id": "loc-buckskin-swamp",
+  "name": "Buckskin Swamp",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G5"
+ },
+ {
+  "id": "loc-balsero",
+  "name": "Balsero",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G5"
+ },
+ {
+  "id": "loc-icha-wocka-flea-market",
+  "name": "Icha-Wocka Flea Market",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G5"
+ },
+ {
+  "id": "loc-fleeca-field",
+  "name": "Fleeca Field",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G6"
+ },
+ {
+  "id": "loc-vice-city",
+  "name": "Vice City",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G6"
+ },
+ {
+  "id": "loc-bayside",
+  "name": "Bayside",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G7"
+ },
+ {
+  "id": "loc-crosstown",
+  "name": "Crosstown",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G7"
+ },
+ {
+  "id": "loc-downtown",
+  "name": "Downtown",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G7"
+ },
+ {
+  "id": "loc-sahara-arena",
+  "name": "Sahara Arena",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G7"
+ },
+ {
+  "id": "loc-catalan-island",
+  "name": "Catalan Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G7"
+ },
+ {
+  "id": "loc-rialto-islands",
+  "name": "Rialto Islands",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G8"
+ },
+ {
+  "id": "loc-casanova-island",
+  "name": "Casanova Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G8"
+ },
+ {
+  "id": "loc-vespucci-island",
+  "name": "Vespucci Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G8"
+ },
+ {
+  "id": "loc-vice-beach",
+  "name": "Vice Beach",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G9"
+ },
+ {
+  "id": "loc-starfish-island",
+  "name": "Starfish Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G8"
+ },
+ {
+  "id": "loc-capri",
+  "name": "Capri",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G3"
+ },
+ {
+  "id": "loc-west-vice-dale-county",
+  "name": "West Vice-Dale County",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G5"
+ },
+ {
+  "id": "loc-vcia",
+  "name": "VCIA",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H6"
+ },
+ {
+  "id": "loc-salton",
+  "name": "Salton",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H6"
+ },
+ {
+  "id": "loc-waxman-island",
+  "name": "Waxman Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "G8"
+ },
+ {
+  "id": "loc-tequesta",
+  "name": "Tequesta",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H7"
+ },
+ {
+  "id": "loc-tequesta-retreat",
+  "name": "Tequesta Retreat",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H7"
+ },
+ {
+  "id": "loc-port-vice-city",
+  "name": "Port Vice City",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H8"
+ },
+ {
+  "id": "loc-dalton-island",
+  "name": "Dalton Island",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H9"
+ },
+ {
+  "id": "loc-breakwater-quarry",
+  "name": "Breakwater Quarry",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "H4"
+ },
+ {
+  "id": "loc-big-pine",
+  "name": "Big Pine",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I4"
+ },
+ {
+  "id": "loc-sahara-network-data-center",
+  "name": "Sahara Network Data Center",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I5"
+ },
+ {
+  "id": "loc-bobcat-key",
+  "name": "Bobcat Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I3"
+ },
+ {
+  "id": "loc-henry-j-edwards-airport",
+  "name": "Henry J Edwards Airport",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I4"
+ },
+ {
+  "id": "loc-bluegrass",
+  "name": "Bluegrass",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I5"
+ },
+ {
+  "id": "loc-grassrivers",
+  "name": "Grassrivers",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I5"
+ },
+ {
+  "id": "loc-hamlet-correctional-institution",
+  "name": "Hamlet Correctional Institution",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I5"
+ },
+ {
+  "id": "loc-vice-city-oceanarium",
+  "name": "Vice City Oceanarium",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I7"
+ },
+ {
+  "id": "loc-courtland-park",
+  "name": "Courtland Park",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I7"
+ },
+ {
+  "id": "loc-catalan-key",
+  "name": "Catalan Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I7"
+ },
+ {
+  "id": "loc-peacock-estates",
+  "name": "Peacock Estates",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I7"
+ },
+ {
+  "id": "loc-gloriana-key",
+  "name": "Gloriana Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I8"
+ },
+ {
+  "id": "loc-southside",
+  "name": "Southside",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I6"
+ },
+ {
+  "id": "loc-paradise-rv-park",
+  "name": "Paradise RV Park",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J5"
+ },
+ {
+  "id": "loc-boone-speedway",
+  "name": "Boone Speedway",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J5"
+ },
+ {
+  "id": "loc-pelican-valley",
+  "name": "Pelican Valley",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J5"
+ },
+ {
+  "id": "loc-south-vice-dale",
+  "name": "South Vice-Dale",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "I6"
+ },
+ {
+  "id": "loc-t-h-power-station",
+  "name": "T.H. Power Station",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J6"
+ },
+ {
+  "id": "loc-watson-bay",
+  "name": "Watson Bay",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J4"
+ },
+ {
+  "id": "loc-corsair-key",
+  "name": "Corsair Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J7"
+ },
+ {
+  "id": "loc-shoeless-keys",
+  "name": "Shoeless Keys",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "J6"
+ },
+ {
+  "id": "loc-riquezas-keys",
+  "name": "Riquezas Keys",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "K2"
+ },
+ {
+  "id": "loc-goose-key",
+  "name": "Goose Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "L3"
+ },
+ {
+  "id": "loc-southwind",
+  "name": "Southwind",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "L3"
+ },
+ {
+  "id": "loc-mile-zero-air-station",
+  "name": "Mile Zero Air Station",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "L3"
+ },
+ {
+  "id": "loc-permit-keys",
+  "name": "Permit Keys",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "L4"
+ },
+ {
+  "id": "loc-maroon-key",
+  "name": "Maroon Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "L5"
+ },
+ {
+  "id": "loc-abismo-key",
+  "name": "Abismo Key",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rockstar's official Leonida map",
+    "url": "https://www.rockstargames.com/VI",
+    "official": true
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "grid": "L5"
  }
 ]

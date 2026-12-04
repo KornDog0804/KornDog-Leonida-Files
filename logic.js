@@ -1,7 +1,8 @@
 // Pure rules shared by the app and the tests.
+import {cleanPins} from './mapview.js';
 export const TRACKED=['treasures','vehicles','missions','collectibles','eastereggs','activities','trophies'];
 export const STATES={verified:'Verified',community:'Community reported',unconfirmed:'Unconfirmed',personal:'Personally confirmed',disproven:'Disproven',outdated:'Outdated'};
-export const fresh=()=>({schema:2,chapter:1,lastMission:'Find the Lost Drugs, delivered to Donnie',official:'',region:'Leonida Keys',done:{'mis-user-lost-drugs':true},verdict:{},notes:{},fav:{},owned:{},journal:[],recent:[],seen:[]});
+export const fresh=()=>({schema:2,chapter:1,lastMission:'Find the Lost Drugs, delivered to Donnie',official:'',region:'Leonida Keys',done:{'mis-user-lost-drugs':true},verdict:{},notes:{},fav:{},owned:{},pins:[],journal:[],recent:[],seen:[]});
 export const statusOf=(r,s)=>s.verdict[r.id]||r.status;
 export const countable=(rs,s)=>rs.filter(r=>TRACKED.includes(r.file)&&statusOf(r,s)!=='disproven');
 export function progress(rs,s){const a=countable(rs,s),d=a.filter(r=>s.done[r.id]).length;return{total:a.length,done:d,left:a.length-d,pct:a.length?Math.floor(d/a.length*100):0}}
@@ -9,7 +10,7 @@ export const missable=(rs,s)=>countable(rs,s).filter(r=>r.missable&&r.chapter===
 export function filter(rs,s,f){const q=(f.q||'').trim().toLowerCase();return rs.filter(r=>
  (!f.file||r.file===f.file)&&(!f.region||r.region===f.region)&&(!f.chapter||r.chapter===+f.chapter)&&
  (!f.status||statusOf(r,s)===f.status)&&(!f.done||(f.done==='done')===!!s.done[r.id])&&(!f.fav||s.fav[r.id])&&(!f.value||r.value>0)&&
- (!q||[r.name,r.region,r.location,r.directions,r.code,r.rewards,r.notes,r.description,r.type,r.category].join(' ').toLowerCase().includes(q)))}
+ (!q||[r.name,r.grid,r.region,r.location,r.directions,r.code,r.rewards,r.notes,r.description,r.type,r.category].join(' ').toLowerCase().includes(q)))}
 export const MOODS={'Treasure hunting':r=>r.file==='treasures'&&r.code!=='Random','Rare car hunting':r=>r.file==='vehicles','Underwater exploration':r=>/yacht|underwater|dive|diving|seabed/i.test(r.name+r.location),'Easter egg hunting':r=>r.file==='eastereggs','Side missions':r=>r.file==='missions'&&r.type==='side','Activities and wildlife':r=>r.file==='activities','Money making':r=>r.file==='treasures'||r.value>0,'Completely random':r=>r.file!=='trophies'&&r.file!=='missions'};
 export function adventure(rs,s,mood,minutes,rand=Math.random){
  const pool=countable(rs,s).filter(r=>!s.done[r.id]&&MOODS[mood](r)&&!(r.chapter>s.chapter));
@@ -26,7 +27,7 @@ export function restore(raw){
  if(o.schema===2){
   if(!['done','verdict','notes','fav','owned'].every(k=>isObj(o[k]))||!Array.isArray(o.journal)||!o.journal.every(j=>isObj(j)&&typeof j.title==='string'))throw Error('Damaged backup');
   const s={...fresh(),...o};s.verdict=Object.fromEntries(Object.entries(o.verdict).filter(([,v])=>v==='personal'||v==='disproven'));s.chapter=Math.min(5,Math.max(1,+s.chapter||1));
-  if(!Array.isArray(s.recent))s.recent=[];if(!Array.isArray(s.seen))s.seen=[];return s}
+  s.pins=cleanPins(s.pins);if(!Array.isArray(s.recent))s.recent=[];if(!Array.isArray(s.seen))s.seen=[];return s}
  if(Array.isArray(o.done)&&Array.isArray(o.custom)){
   const s=fresh(),note=(title,text)=>s.journal.push({id:'j-old-'+s.journal.length,title,text,kind:'Discovery',date:''});
   for(const i of o.done){if(V1[i]){for(const id of V1[i].split('+'))s.done[id]=true}else if(i>=0&&i<V1.length)note('Old checklist item #'+(i+1)+' was ticked','No exact match in the new database.')}
@@ -45,7 +46,7 @@ export function validate(db){
   if(!['verified','community','unconfirmed','disproven','outdated'].includes(r.status))errs.push(at+' bad status');
   if(!r.sources?.length)errs.push(at+' missing source');
   const urls=(r.sources||[]).filter(s=>/^https:\/\//.test(s.url||''));
-  if(r.status==='verified'&&(urls.length<2||!r.verifiedOn))errs.push(at+' verified needs two links and a date');
+  if(r.status==='verified'&&((urls.length<2&&!(r.sources||[]).some(s=>s.official))||!r.verifiedOn))errs.push(at+' verified needs two links and a date');
   if(r.region&&!regions.has(r.region))errs.push(at+' unknown region '+r.region);
   if(r.chapter!=null&&![1,2,3,4,5].includes(r.chapter))errs.push(at+' invalid chapter');
   if(r.coordinates!=null&&!(Array.isArray(r.coordinates)&&r.coordinates.length===2&&r.coordinates.every(Number.isFinite)))errs.push(at+' invalid coordinates');

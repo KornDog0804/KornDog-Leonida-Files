@@ -1,7 +1,8 @@
 import * as L from './logic.js';
+import * as M from './mapview.js';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAMES={treasures:'Riches & codes',vehicles:'Garage',missions:'Missions',collectibles:'Missables',eastereggs:'Mysteries',activities:'Activities',trophies:'Trophies',radio:'Radio',tips:'Gameplay tips',locations:'Places',regions:'Regions'};
-let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='';
+let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='',mapURL='',adding=false,pinKind='',zoomer=null;
 // IndexedDB: one record holds the whole save, including compressed screenshots.
 const idb=()=>new Promise((ok,no)=>{const q=indexedDB.open('leonida',1);q.onupgradeneeded=()=>q.result.createObjectStore('save');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
 const dbRun=async(mode,fn)=>{const d=await idb();return new Promise((ok,no)=>{const t=d.transaction('save',mode),q=fn(t.objectStore('save'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})};
@@ -10,7 +11,7 @@ const log=text=>{S.recent=[{text,at:new Date().toLocaleString()},...S.recent].sl
 const opts=(list,cur,all)=>(all?`<option value="">${all}</option>`:'')+list.map(([v,t])=>`<option value="${esc(v)}" ${String(cur??'')===String(v)?'selected':''}>${esc(t)}</option>`).join('');
 function card(r){const st=L.statusOf(r,S),track=L.TRACKED.includes(r.file),row=(k,v)=>v?`<p><span class="tag">${k}</span><br>${esc(v)}</p>`:'';
  return `<details data-id="${r.id}" ${open.has(r.id)?'open':''}><summary>${S.done[r.id]?'✅ ':''}${esc(r.name)}<br><span class="tag ${st}">${L.STATES[st]}</span><span class="tag">${esc([r.region,r.chapter&&'Ch. '+r.chapter,r.grade,r.missable&&'Missable'].filter(Boolean).join(' · '))}</span></summary>
- ${r.code?`<p class="code">${esc(r.code)}</p>`:''}${row('Where',r.location)}${row('How',r.directions)}${row('Requirement',r.prerequisite||r.description)}${row('Time',r.time)}${row('Deadline',r.deadline)}${row('Rewards',r.rewards)}${row('Genre',r.genre)}${row('Tracks',r.tracks)}${row('Note',r.notes)}
+ ${r.code?`<p class="code">${esc(r.code)}</p>`:''}${row('Map grid',r.grid)}${row('Where',r.location)}${row('How',r.directions)}${row('Requirement',r.prerequisite||r.description)}${row('Time',r.time)}${row('Deadline',r.deadline)}${row('Rewards',r.rewards)}${row('Genre',r.genre)}${row('Tracks',r.tracks)}${row('Note',r.notes)}
  <p class="mute">Sources: ${r.sources.map(s=>s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)).join(' · ')}${r.verifiedOn?' · checked '+r.verifiedOn:''}</p>
  <div class="row">${track?`<button data-act="done" class="${S.done[r.id]?'on':''}">${S.done[r.id]?'Completed':'Mark complete'}</button>`:''}<button data-act="fav" class="${S.fav[r.id]?'on':''}">★ Favorite</button>${r.file==='vehicles'?`<button data-act="owned" class="${S.owned[r.id]?'on':''}">I own it</button>`:''}
  <button data-act="personal" class="${st==='personal'?'on':''}">I confirmed it</button><button data-act="disproven" class="${st==='disproven'?'on':''}">Disproven</button></div>
@@ -30,7 +31,7 @@ home(){const p=L.progress(rs,S),m=L.missable(rs,S),fresh=rs.filter(r=>S.seen.len
  <h2>Try next</h2>${list(rec)}
  ${fresh.length?`<h2>Newly added (${fresh.length})</h2>${list(fresh.slice(0,10))}<button data-act="seen">Mark as seen</button>`:''}
  <h2>Recent activity</h2><div class="card mute">${S.recent.map(r=>esc(r.text)+' · '+esc(r.at)).join('<br>')||'Nothing yet.'}</div>`},
-map(){return `<h1>Atlas</h1><p class="mute">Region directory. There is no picture map: I found no map image and coordinates that this app is clearly allowed to use. <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a></p>
+map(){return `<h1>Atlas</h1>${atlas()}
  <label>I am currently in<select data-set="region">${opts(db.regions.map(r=>[r.name,r.name]),S.region)}</select></label>
  ${db.regions.map(g=>{const here=rs.filter(r=>r.region===g.name&&L.TRACKED.includes(r.file)&&L.statusOf(r,S)!=='disproven'),d=here.filter(r=>S.done[r.id]).length,places=db.locations.filter(l=>l.region===g.name).map(l=>l.name);
  return `<div class="card"><b>${esc(g.name)}</b> ${g.name===S.region?'📍':''}<br><span class="mute">${d}/${here.length} done${places.length?' · '+esc(places.join(', ')):''}</span><progress max="${here.length||1}" value="${d}"></progress><button data-region="${esc(g.name)}">Explore</button></div>`}).join('')}`},
@@ -49,13 +50,27 @@ more(){return `<h1>More</h1>
  <div class="card"><b>Backup</b><p class="mute">Your save lives only on this device. Export often. Importing replaces the current save, and old v1 backups work.</p><div class="row"><button data-act="export">Export everything</button><label class="btn">Import backup<input id="import" type="file" accept=".json,application/json" hidden></label></div><p>${esc(note)}</p></div>
  <p class="mute">Unofficial fan companion. Not affiliated with Rockstar Games. Database ${esc(meta.version)}: ${rs.length} records. Safe code data includes the <a href="https://gta6safecode.com/" target="_blank" rel="noopener">GTA6SafeCode</a> dataset (CC BY 4.0), summarised and regrouped here.</p>`}
 };
+function atlas(){
+ if(!mapURL)return `<div class="card"><b>Add your map</b><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></div>`;
+ const shown=S.pins.filter(p=>!pinKind||p.kind===pinKind);
+ return `<div class="row"><button data-act="addpin" class="${adding?'on':''}">${adding?'Tap the map…':'+ Pin'}</button><button data-act="zin" aria-label="Zoom in">＋</button><button data-act="zout" aria-label="Zoom out">－</button><label class="btn">Change map<input id="mapfile" type="file" accept="image/*" hidden></label></div>
+ <div id="mapbox"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}</div></div>
+ <label>Show pins<select data-ui="pins">${opts(M.KINDS.map(k=>[k,k]),pinKind,'All kinds')}</select></label>
+ ${shown.map(p=>`<div class="card" id="p-${esc(p.id)}"><b>${p.done?'✅ ':''}${esc(p.title)}</b> <span class="tag">${esc(p.kind)}</span><div class="row"><button data-pindone="${esc(p.id)}">${p.done?'Not done':'Done'}</button><button data-pindel="${esc(p.id)}">Delete</button></div></div>`).join('')||'<p class="mute">No pins yet. Tap + Pin, then tap the spot.</p>'}`}
 function results(){const a=L.filter(rs,S,F);return `<p class="mute">${a.length} results</p>${list(a.slice(0,limit))}${a.length>limit?'<button data-act="more">Show more</button>':''}`}
-function render(){$('#view').innerHTML=views[tab]();$('#nav').innerHTML=[['home','Home'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
+function render(){$('#view').innerHTML=views[tab]();zoomer=null;
+ if(tab==='map'&&mapURL)zoomer=M.mount($('#mapbox'),mapURL,S.pins,(x,y)=>{if(!adding)return;$('#pinx').value=x;$('#piny').value=y;$('#pinform').reset();$('#pinx').value=x;$('#piny').value=y;$('#pindlg').showModal()});$('#nav').innerHTML=[['home','Home'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
 function go(t){tab=t;limit=30;render();scrollTo(0,0)}
 const shrink=async file=>{const b=await createImageBitmap(file),k=Math.min(1,1280/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.75)};
 document.addEventListener('click',e=>{const b=e.target.closest('button,summary');if(!b)return;
  if(b.tagName==='SUMMARY'){const d=b.parentElement;d.open?open.delete(d.dataset.id):open.add(d.dataset.id);return}
- const{tab:t,act,region,del}=b.dataset;
+ const{tab:t,act,region,del,pin,pindone,pindel}=b.dataset;
+ if(pin){document.getElementById('p-'+pin)?.scrollIntoView({block:'center'});return}
+ if(pindone){const p=S.pins.find(p=>p.id===pindone);p.done=!p.done;save();const y=scrollY;render();scrollTo(0,y);return}
+ if(pindel){if(confirm('Delete this pin?')){S.pins=S.pins.filter(p=>p.id!==pindel);save();render()}return}
+ if(act==='addpin'){adding=!adding;render();return}
+ if(act==='zin'||act==='zout'){zoomer?.zoom(act==='zin'?1.5:1/1.5);return}
+ if(act==='pincancel'){$('#pindlg').close();return}
  if(t)return go(t);
  if(region){F={region};return go('discover')}
  if(del){if(confirm('Delete this journal entry?')){S.journal=S.journal.filter(j=>j.id!==del);save();render()}return}
@@ -78,9 +93,12 @@ document.addEventListener('input',e=>{const t=e.target;
 document.addEventListener('change',async e=>{const t=e.target,{filter,set,ui}=t.dataset;
  if(filter){F[filter]=t.value;limit=30;$('#results').innerHTML=results()}
  else if(set){S[set]=set==='chapter'?+t.value:set==='official'&&t.value!==''?Math.min(100,Math.max(0,+t.value)):t.value;plan=null;save();if(set!=='lastMission')render()}
+ else if(ui==='pins'){pinKind=t.value;render()}
+ else if(t.id==='mapfile'&&t.files[0]){const f=t.files[0];try{(await createImageBitmap(f)).close();await dbRun('readwrite',o=>o.put(f,'map'));if(mapURL)URL.revokeObjectURL(mapURL);mapURL=URL.createObjectURL(f);render()}catch{alert('Could not open or store that image. Try the smaller (non-print) map.')}}
  else if(ui){if(ui==='mood')mood=t.value;else mins=+t.value;plan=null;render()}
  else if(t.id==='import'&&t.files[0]){try{const next=L.restore(JSON.parse(await t.files[0].text()));if(!confirm('Replace your current save with this backup?'))return;next.seen=S.seen;S=next;await save();note='Backup restored.'}catch(err){note='Import failed: '+err.message}render()}});
-document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,v=new FormData(f),shot=v.get('shot');let img='';
+document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,v=new FormData(f),shot=v.get('shot');
+ if(f.id==='pinform'){S.pins.push({id:'pin-'+Date.now(),x:+v.get('x'),y:+v.get('y'),title:v.get('title'),kind:v.get('kind'),done:false});log('Pin: '+v.get('title'));adding=false;pinKind='';$('#pindlg').close();await save();render();return}let img='';
  try{if(shot?.size)img=await shrink(shot)}catch{alert('That image could not be read; entry saved without it.')}
  S.journal.unshift({id:'j-'+Date.now(),title:v.get('title'),kind:v.get('kind'),text:v.get('text'),img,date:new Date().toLocaleDateString()});log('Journal: '+v.get('title'));await save();render()});
 try{
@@ -89,6 +107,8 @@ try{
  rs=meta.files.flatMap(f=>db[f].map(r=>({...r,file:f})));
  const old=await dbRun('readonly',o=>o.get('state'));S=old?{...L.fresh(),...old}:L.fresh();
  if(!old){S.seen=rs.map(r=>r.id);await save()}
+ const pic=await dbRun('readonly',o=>o.get('map'));if(pic)mapURL=URL.createObjectURL(pic);
+ $('#pinkind').innerHTML=opts(M.KINDS.map(k=>[k,k]),'Other');
  navigator.storage?.persist?.();render();
 }catch(err){$('#view').textContent='Could not load: '+err.message}
 if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').then(reg=>{const offer=w=>{$('#update').hidden=false;$('#reload').onclick=()=>w.postMessage('skip')};if(reg.waiting&&had)offer(reg.waiting);reg.onupdatefound=()=>{const w=reg.installing;w.onstatechange=()=>{if(w.state==='installed'&&had)offer(w)}}});let r=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!r){r=true;location.reload()}})}

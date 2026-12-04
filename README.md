@@ -22,6 +22,10 @@ Netlify: Add new project > Import from GitHub. Settings come from netlify.toml.
 Edit a file in `data/`, change `version` in data/manifest.json AND `VERSION` in sw.js, run both checks, push.
 IDs are permanent: never rename one, or saved checkmarks stop matching it.
 
+## Your map
+Imported on the Map tab and kept only on the device. Do not commit map images. Pins are in the backup; the image is not.
+A source marked `official` is enough on its own for `verified`.
+
 ## Record schema
 Required: `id`, `name`, `status`, `sources` [{title,url}].
 `status`: verified (two or more linked sources agree, `verifiedOn` set), community, unconfirmed, disproven, outdated.

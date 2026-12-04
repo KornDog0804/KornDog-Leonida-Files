@@ -17,3 +17,7 @@ input,select,textarea{width:100%}label{display:block;color:var(--mute);font-size
 nav{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,1fr);background:#140d22;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
 nav button{border:0;background:none;padding:8px 0}nav button.on{background:var(--lime)}
 #update{background:var(--pink);color:#150510;padding:8px;text-align:center}
+#mapbox{position:relative;height:65vh;overflow:hidden;touch-action:none;border:1px solid var(--line);border-radius:14px;margin:10px 0}
+.stage{position:relative;transform-origin:0 0}.stage img{display:block;width:100%;border-radius:0;pointer-events:none;user-select:none}
+.pin{position:absolute;width:22px;height:22px;min-height:0;padding:0;border-radius:50%;background:var(--pink);border:3px solid #fff;transform:translate(-50%,-50%) scale(var(--inv,1))}.pin.done{background:var(--lime)}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;width:min(90vw,420px)}
