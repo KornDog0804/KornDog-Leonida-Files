@@ -15,6 +15,10 @@
    {
     "title": "Your screenshots or brief (unchecked lead)",
     "url": null
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
   "verifiedOn": "2026-12-03",
@@ -26,14 +30,18 @@
  {
   "id": "eas-hell-is-real",
   "name": "Hell is real",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Not stated",
   "prerequisite": "Reach the gates of hell",
   "rewards": null
@@ -56,14 +64,18 @@
  {
   "id": "eas-elevator-clown",
   "name": "Elevator clown",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Haymarket Building, West Ocean Beach",
   "prerequisite": "10pm to 2am; ride the Out of Order elevator",
   "rewards": "Carnival ticket"
@@ -71,14 +83,18 @@
  {
   "id": "eas-serial-killer-apartment-dexter",
   "name": "Serial killer apartment (Dexter)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": null,
   "prerequisite": null,
   "rewards": null
@@ -101,14 +117,18 @@
  {
   "id": "eas-jason-s-boat-gps",
   "name": "Jason's boat GPS",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": null,
   "prerequisite": "Look closely at the GPS display",
   "rewards": null
@@ -131,14 +151,18 @@
  {
   "id": "eas-arthur-morgan-nods",
   "name": "Arthur Morgan nods",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Adventure golf course and a yard sale",
   "prerequisite": null,
   "rewards": null
@@ -146,14 +170,18 @@
  {
   "id": "eas-lighthouse-ghosts",
   "name": "Lighthouse ghosts",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "A lighthouse",
   "prerequisite": null,
   "rewards": null
@@ -161,14 +189,18 @@
  {
   "id": "eas-floating-question-block",
   "name": "Floating question block",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Lennox County",
   "prerequisite": "Hit it from below",
   "rewards": "Hats"
@@ -176,14 +208,22 @@
  {
   "id": "eas-literal-easter-egg",
   "name": "Literal Easter egg",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Top of a tall tower",
   "prerequisite": "Throw it at a passing car",
   "rewards": null
@@ -191,14 +231,22 @@
  {
   "id": "eas-jet-ski-dog",
   "name": "Jet ski dog",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "At sea",
   "prerequisite": "Float adrift long enough",
   "rewards": "Ride to shore"
@@ -206,14 +254,18 @@
  {
   "id": "eas-capri-pentagram",
   "name": "Capri pentagram",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "A Capri home",
   "prerequisite": null,
   "rewards": null
@@ -236,14 +288,18 @@
  {
   "id": "eas-capri-jailbreak",
   "name": "Capri jailbreak",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Capri",
   "prerequisite": "Let police arrest you",
   "rewards": null
@@ -251,14 +307,18 @@
  {
   "id": "eas-leviathan-skeleton",
   "name": "Leviathan skeleton",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Seabed",
   "prerequisite": null,
   "rewards": null
@@ -296,16 +356,689 @@
  {
   "id": "eas-skunk-ape",
   "name": "Skunk Ape",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "The Loadout Easter eggs",
     "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "location": "Cottonmouth Lake area",
   "prerequisite": null,
   "rewards": null
+ },
+ {
+  "id": "eas-ufo-abduction",
+  "name": "UFO abduction",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "East of Port Gellhorn",
+  "directions": "About 2 AM, follow the trail from the car"
+ },
+ {
+  "id": "eas-giant-crab-lab",
+  "name": "Giant crab lab",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Pelican Valley research outpost, Gullet Marsh",
+  "directions": "Restore power, read the journal; codes 0072 and 0212"
+ },
+ {
+  "id": "eas-talking-parrot",
+  "name": "Talking parrot",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Behind Three Sheets Liquor, Key Lento",
+  "directions": "Check the nearby generator"
+ },
+ {
+  "id": "eas-belville-simulation-house",
+  "name": "Belville simulation house",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Belville",
+  "directions": "Open the garage"
+ },
+ {
+  "id": "eas-movie-tribute-car-garage",
+  "name": "Movie tribute car garage",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Vespucci Island villa",
+  "directions": "Check back if empty"
+ },
+ {
+  "id": "eas-fountain-of-youth",
+  "name": "Fountain of Youth",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Small park, southern Capri",
+  "directions": "Drink as Jason"
+ },
+ {
+  "id": "eas-horse-monument",
+  "name": "Horse monument",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Near Manifest Canyon",
+  "directions": "Inscription and symbols; code 7304 link reported"
+ },
+ {
+  "id": "eas-tenebrae-lux-anomalies",
+  "name": "Tenebrae Lux anomalies",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "JoySystem game",
+  "directions": "Date-specific"
+ },
+ {
+  "id": "eas-alien-rescue",
+  "name": "Alien rescue",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Restricted site in the south",
+  "directions": "Follow the abduction and enter the code"
+ },
+ {
+  "id": "eas-mount-chiliad-talk",
+  "name": "Mount Chiliad talk",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Bar in an early Donnie and Brian mission",
+  "directions": "Listen outside"
+ },
+ {
+  "id": "eas-fabien-larouche-in-body-copy",
+  "name": "Fabien LaRouche in Body Copy",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Jason's house",
+  "directions": "Read the magazine in Chapter 1",
+  "chapter": 1,
+  "missable": true,
+  "deadline": "End of Chapter 1"
+ },
+ {
+  "id": "eas-love-fist-sticker",
+  "name": "Love Fist sticker",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Starlet Motel",
+  "directions": "Look at the doors"
+ },
+ {
+  "id": "eas-rx-men-comic",
+  "name": "RX-Men comic",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Shops",
+  "directions": "Check comics on sale"
+ },
+ {
+  "id": "eas-vice-city-portal",
+  "name": "Vice City portal",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "12 LPL substations",
+  "directions": "Find all twelve"
+ },
+ {
+  "id": "eas-hyde-island-hunt",
+  "name": "Hyde Island hunt",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Hyde Island",
+  "directions": "Land alone and explore"
+ },
+ {
+  "id": "eas-haunted-marbelle-hotel",
+  "name": "Haunted Marbelle Hotel",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "South Crosstown",
+  "directions": "Enter from the back; safe 955214"
+ },
+ {
+  "id": "eas-pet-cemetery",
+  "name": "Pet cemetery",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Woods south of Grayson",
+  "directions": "Find the altar, scan with WAiNK"
+ },
+ {
+  "id": "eas-mile-zero-tank-and-jet",
+  "name": "Mile Zero tank and jet",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Mile Zero Air Station",
+  "directions": "South-east stunt jump"
+ },
+ {
+  "id": "eas-the-last-of-us-joke",
+  "name": "The Last of Us joke",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Game Horde, Port Gellhorn",
+  "directions": "Check the shelves"
+ },
+ {
+  "id": "eas-undead-nightmare-painting",
+  "name": "Undead Nightmare painting",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Rialto Islands",
+  "directions": "Look in the garage"
+ },
+ {
+  "id": "eas-presidential-bunker-quest",
+  "name": "Presidential bunker quest",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Veterans memorial, Vice City",
+  "directions": "Follow the clues"
+ },
+ {
+  "id": "eas-breaking-bad-house",
+  "name": "Breaking Bad house",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Capri pest-control tent",
+  "directions": "Slip under the tent"
+ },
+ {
+  "id": "eas-assman-plate",
+  "name": "ASSMAN plate",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Impound lot, early mission",
+  "directions": "Red sports car"
+ },
+ {
+  "id": "eas-tootsie-the-cow",
+  "name": "Tootsie the cow",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Citrus grove",
+  "directions": "Calm and pet her"
+ },
+ {
+  "id": "eas-vice-city-oceanarium-orca",
+  "name": "Vice City Oceanarium orca",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Oceanarium",
+  "directions": "Talk to the activists"
+ },
+ {
+  "id": "eas-sahara-crash",
+  "name": "Sahara crash",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Vice City roads",
+  "directions": "Pull the driver out"
+ },
+ {
+  "id": "eas-ghost-ship",
+  "name": "Ghost ship",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Sea off St. Lucia Lighthouse",
+  "directions": "About 1:30 AM"
+ },
+ {
+  "id": "eas-exploding-whale",
+  "name": "Exploding whale",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Beach north of Capri",
+  "directions": "Walk up to it"
+ },
+ {
+  "id": "eas-edge-of-the-map",
+  "name": "Edge of the map",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Far out at sea",
+  "directions": "Keep sailing"
+ },
+ {
+  "id": "eas-selkie-hole",
+  "name": "Selkie Hole",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "West of Emerald Springs",
+  "directions": "Take gear, follow the yellow rope"
+ },
+ {
+  "id": "eas-three-sniper-rifles",
+  "name": "Three sniper rifles",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Northside Avenue car park, Washington Beach",
+  "directions": "Top deck at night"
+ },
+ {
+  "id": "eas-the-undaunted",
+  "name": "The Undaunted",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Pelican Valley, then west of Bobcat Key",
+  "directions": "Read the pilot's notepad"
+ },
+ {
+  "id": "eas-la-llorona",
+  "name": "La Llorona",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Road north of Killtelligence Provisions",
+  "directions": "1 to 4 AM, alone"
+ },
+ {
+  "id": "eas-immortal-man",
+  "name": "Immortal Man",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Tower near Donnie's trailer, Key Lento",
+  "directions": "Watch through a scope"
+ },
+ {
+  "id": "eas-frampton-bunker",
+  "name": "Frampton bunker",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Frampton Islands",
+  "directions": "Code 3612"
+ },
+ {
+  "id": "eas-kraken",
+  "name": "Kraken",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "South-east of Gloriana Key",
+  "directions": "Scuba dive"
+ },
+ {
+  "id": "eas-sos-island",
+  "name": "SOS Island",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Leonida Bay",
+  "directions": "Play the phone in the sand"
+ },
+ {
+  "id": "eas-backyard-wrestler",
+  "name": "Backyard wrestler",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "West Hamlet",
+  "directions": "Knock on the trailer as Jason"
+ },
+ {
+  "id": "eas-carcer-city-signpost",
+  "name": "Carcer City signpost",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Shoeless Keys",
+  "directions": "Walk into the trees behind the piano"
+ },
+ {
+  "id": "eas-domestobot",
+  "name": "Domestobot",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "NW 17th Street, Salton",
+  "directions": "Gesture at it"
+ },
+ {
+  "id": "eas-nancy-s-garage",
+  "name": "Nancy's garage",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "North-east of Grayson",
+  "directions": "Code 6156"
+ },
+ {
+  "id": "eas-scarface-motel-room",
+  "name": "Scarface motel room",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Sunlite Motel, Ocean Beach",
+  "directions": "Try door 3C about midday"
+ },
+ {
+  "id": "eas-bud-the-alien-believer",
+  "name": "Bud the alien believer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "East of Port Gellhorn",
+  "directions": "At dusk"
+ },
+ {
+  "id": "eas-gellhorn-missing-tourists",
+  "name": "Gellhorn missing tourists",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Starlet Motel, then a warehouse",
+  "directions": "Chapter 2 posters"
+ },
+ {
+  "id": "eas-man-in-fox-costume",
+  "name": "Man in fox costume",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Space4Games Easter eggs",
+    "url": "https://space4games.com/en/games-en/gta-6-easter-eggs-secrets-guide/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Crosstown",
+  "directions": "At night"
  }
 ]

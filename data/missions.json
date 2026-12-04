@@ -1782,5 +1782,962 @@
   "chapter": 1,
   "type": "reported objective",
   "notes": "You reported this done. It does not match a mission title in the lists checked."
+ },
+ {
+  "id": "mis-the-final-flush",
+  "name": "The Final Flush",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Dr. Merle"
+ },
+ {
+  "id": "mis-retest-freddie-s-defenses",
+  "name": "Retest Freddie's Defenses",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Freddie"
+ },
+ {
+  "id": "mis-bring-out-the-chimp",
+  "name": "Bring Out the Chimp",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Dodos Rising"
+ },
+ {
+  "id": "mis-sisters-of-the-sea",
+  "name": "Sisters of the Sea",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Dodos Rising"
+ },
+ {
+  "id": "mis-twin-flames",
+  "name": "Twin Flames",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Dodos Rising"
+ },
+ {
+  "id": "mis-dodo-rise",
+  "name": "Dodo Rise",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Dodos Rising"
+ },
+ {
+  "id": "mis-scarlet-sun",
+  "name": "Scarlet Sun",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Scarlet"
+ },
+ {
+  "id": "mis-search-the-dive-sites",
+  "name": "Search the Dive Sites",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kenton",
+  "chapter": 1
+ },
+ {
+  "id": "mis-check-in-with-kenton",
+  "name": "Check in with Kenton",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kenton",
+  "chapter": 1
+ },
+ {
+  "id": "mis-maritime-dispute",
+  "name": "Maritime Dispute",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kenton",
+  "chapter": 1
+ },
+ {
+  "id": "mis-catch-a-bigger-fish",
+  "name": "Catch a Bigger Fish",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Cal",
+  "chapter": 1
+ },
+ {
+  "id": "mis-search-for-the-skunk-ape",
+  "name": "Search for the Skunk Ape",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kirk",
+  "chapter": 1
+ },
+ {
+  "id": "mis-search-for-tree-effigies",
+  "name": "Search for Tree Effigies",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kirk",
+  "chapter": 1
+ },
+ {
+  "id": "mis-help-kirk-find-mr-mangrove",
+  "name": "Help Kirk Find Mr. Mangrove",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kirk",
+  "chapter": 1
+ },
+ {
+  "id": "mis-check-out-mckittrick-farm",
+  "name": "Check Out McKittrick Farm",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kyle",
+  "chapter": 2
+ },
+ {
+  "id": "mis-collect-chemicals-for-kyle",
+  "name": "Collect Chemicals for Kyle",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kyle",
+  "chapter": 2
+ },
+ {
+  "id": "mis-buddy",
+  "name": "Buddy?",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Kyle",
+  "chapter": 2
+ },
+ {
+  "id": "mis-gellhorn-s-missing-tourists",
+  "name": "Gellhorn's Missing Tourists",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Alvan",
+  "chapter": 2
+ },
+ {
+  "id": "mis-missing-person",
+  "name": "Missing Person",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Alvan",
+  "chapter": 2
+ },
+ {
+  "id": "mis-steal-vehicles-for-moses",
+  "name": "Steal Vehicles for Moses",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Moses",
+  "chapter": 2
+ },
+ {
+  "id": "mis-collect-moses-gift",
+  "name": "Collect Moses' Gift",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Moses",
+  "chapter": 2
+ },
+ {
+  "id": "mis-veteran-hunted",
+  "name": "Veteran Hunted",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Bret Vogel",
+  "chapter": 2
+ },
+ {
+  "id": "mis-bret-s-target-decks",
+  "name": "Bret's Target Decks",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Bret Vogel",
+  "chapter": 2
+ },
+ {
+  "id": "mis-thrillbillies",
+  "name": "Thrillbillies",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Billy",
+  "chapter": 2
+ },
+ {
+  "id": "mis-twist-wrist-smash-grab",
+  "name": "Twist Wrist, Smash, Grab",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Billy",
+  "chapter": 2
+ },
+ {
+  "id": "mis-mall-rats",
+  "name": "Mall Rats",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Billy",
+  "chapter": 2
+ },
+ {
+  "id": "mis-the-impaler",
+  "name": "The Impaler",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Billy",
+  "chapter": 2
+ },
+ {
+  "id": "mis-hometown-heroes",
+  "name": "Hometown Heroes",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Billy",
+  "chapter": 2
+ },
+ {
+  "id": "mis-join-a-street-race",
+  "name": "Join a Street Race",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yago",
+  "chapter": 3
+ },
+ {
+  "id": "mis-bumper-to-bumper",
+  "name": "Bumper to Bumper",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yago",
+  "chapter": 3
+ },
+ {
+  "id": "mis-race-against-yago",
+  "name": "Race Against Yago",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yago",
+  "chapter": 3,
+  "missable": true,
+  "deadline": "Do it when it appears (time-sensitive)"
+ },
+ {
+  "id": "mis-brother-to-brother",
+  "name": "Brother to Brother",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yago",
+  "chapter": 3
+ },
+ {
+  "id": "mis-climbing-the-cellerichain",
+  "name": "Climbing the Cellerichain",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Andy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-pay-the-cellerica-fee",
+  "name": "Pay the Cellerica Fee",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Andy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-peach",
+  "name": "Peach!",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Andy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-read-the-label",
+  "name": "Read the Label",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Andy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-puff-puff-pass",
+  "name": "Puff Puff Pass",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Andy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-yasmani-s-jewelry-jobs",
+  "name": "Yasmani's Jewelry Jobs",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-atm-jobs",
+  "name": "ATM Jobs",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-payday-loan-jobs",
+  "name": "Payday Loan Jobs",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-steal-the-gold-blammer",
+  "name": "Steal the Gold Blammer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-bank-jobs",
+  "name": "Bank Jobs",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-that-s-where-the-money-is",
+  "name": "That's Where the Money Is",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-tail-the-security-van",
+  "name": "Tail the Security Van",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Yasmani",
+  "chapter": 3
+ },
+ {
+  "id": "mis-randy-s-wish-list",
+  "name": "Randy's Wish List",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Randy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-steal-the-coquette-d10",
+  "name": "Steal the Coquette D10",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Randy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-dale-mamba",
+  "name": "Dale Mamba",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Randy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-mansion-thrax",
+  "name": "Mansion Thrax",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Randy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-delivery-day",
+  "name": "Delivery Day",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Randy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-collect-the-tempesta",
+  "name": "Collect the Tempesta",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Randy",
+  "chapter": 3
+ },
+ {
+  "id": "mis-take-out-kitty-litter",
+  "name": "Take Out Kitty Litter",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Tyrone",
+  "chapter": 3
+ },
+ {
+  "id": "mis-spin-on-this",
+  "name": "Spin On This",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Tyrone",
+  "chapter": 3
+ },
+ {
+  "id": "mis-the-unknown-stuntman",
+  "name": "The Unknown Stuntman",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Papa Audacity",
+  "chapter": 3
+ },
+ {
+  "id": "mis-trial-by-tire",
+  "name": "Trial by Tire",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Papa Audacity",
+  "chapter": 3
+ },
+ {
+  "id": "mis-quit-your-job-sell-your-house",
+  "name": "Quit Your Job, Sell Your House",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Papa Audacity",
+  "chapter": 3
+ },
+ {
+  "id": "mis-audacity-stunts",
+  "name": "AudaCity Stunts",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Papa Audacity",
+  "chapter": 3
+ },
+ {
+  "id": "mis-catching-a-whale",
+  "name": "Catching a Whale",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Papa Audacity",
+  "chapter": 3
+ },
+ {
+  "id": "mis-the-audacity",
+  "name": "The Audacity",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Papa Audacity",
+  "chapter": 3
+ },
+ {
+  "id": "mis-attend-eddie-acosta-s-party",
+  "name": "Attend Eddie Acosta's Party",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Eddie Acosta",
+  "chapter": 4
+ },
+ {
+  "id": "mis-passing-the-torch",
+  "name": "Passing the Torch",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Pilot Pete",
+  "chapter": 4
+ },
+ {
+  "id": "mis-backseat-pilot",
+  "name": "Backseat Pilot",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Pilot Pete",
+  "chapter": 4
+ },
+ {
+  "id": "mis-pete-s-deliveries",
+  "name": "Pete's Deliveries",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Pilot Pete",
+  "chapter": 4
+ },
+ {
+  "id": "mis-deliver-packages",
+  "name": "Deliver Packages",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Pilot Pete",
+  "chapter": 4
+ },
+ {
+  "id": "mis-this-is-a-free-call-from",
+  "name": "This is a Free Call From...",
+  "status": "community",
+  "sources": [
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "type": "side",
+  "notes": "Stranger: Shayna",
+  "chapter": 4,
+  "missable": true,
+  "deadline": "Do it when it appears (time-sensitive)"
  }
 ]

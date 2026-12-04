@@ -2,7 +2,7 @@
  {
   "id": "tre-brooks-boatworks",
   "name": "Brooks Boatworks",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -11,9 +11,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Port Gellhorn",
   "code": "6823",
@@ -22,7 +26,7 @@
  {
   "id": "tre-la-cascara-motel",
   "name": "La Cascara Motel",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -31,9 +35,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Port Gellhorn",
   "code": "6969",
@@ -42,7 +50,7 @@
  {
   "id": "tre-kingpin-bowling",
   "name": "Kingpin Bowling",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -51,9 +59,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Port Gellhorn",
   "code": "0300",
@@ -62,7 +74,7 @@
  {
   "id": "tre-delights-cabaret-frankie-s-office",
   "name": "Delights Cabaret (Frankie's office)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -71,9 +83,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Port Gellhorn",
   "code": "2008",
@@ -182,7 +198,7 @@
  {
   "id": "tre-casa-de-empe-o-pawn-shop",
   "name": "Casa de Empeño (pawn shop)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -191,9 +207,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "1680",
@@ -202,7 +222,7 @@
  {
   "id": "tre-richardson-jewelry-diamonds",
   "name": "Richardson Jewelry & Diamonds",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -211,9 +231,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "6815",
@@ -222,7 +246,7 @@
  {
   "id": "tre-donovan-banks-co",
   "name": "Donovan Banks & Co.",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -231,9 +255,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "0104",
@@ -302,7 +330,7 @@
  {
   "id": "tre-casa-guardia",
   "name": "Casa Guardia",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -311,9 +339,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "1965",
@@ -331,18 +363,22 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "1122",
-  "notes": "The dataset marks this verified. Not independently cross-checked."
+  "notes": "Guides disagree: 1122 or 1965. Try both."
  },
  {
   "id": "tre-saber-shipping-yard-office",
   "name": "Saber Shipping Yard (office)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -351,9 +387,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "8046",
@@ -402,7 +442,7 @@
  {
   "id": "tre-illegal-sneaker-trade-drip-drops",
   "name": "Illegal Sneaker Trade (Drip Drops)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -411,9 +451,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "4124",
@@ -422,7 +466,7 @@
  {
   "id": "tre-janjak-s-garage",
   "name": "Janjak's Garage",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -431,9 +475,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "4444",
@@ -442,7 +490,7 @@
  {
   "id": "tre-del-rio-boulevard-garage",
   "name": "Del Rio Boulevard Garage",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -451,9 +499,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Vice City",
   "code": "92665",
@@ -702,7 +754,7 @@
  {
   "id": "tre-marbelle-hotel-haunted-hotel",
   "name": "Marbelle Hotel (haunted hotel)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -711,9 +763,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "955214",
@@ -722,7 +778,7 @@
  {
   "id": "tre-first-impressions-loading-garage",
   "name": "First Impressions loading garage",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -731,9 +787,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Vice City",
   "code": "2404",
@@ -762,7 +822,7 @@
  {
   "id": "tre-mall-rats-jewelry-store-ocean-beach-mall",
   "name": "Mall Rats jewelry store (Ocean Beach mall)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -771,9 +831,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "4207",
@@ -902,7 +966,7 @@
  {
   "id": "tre-brian-s-lockup",
   "name": "Brian's Lockup",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -911,9 +975,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Leonida Keys",
   "code": "7700",
@@ -922,7 +990,7 @@
  {
   "id": "tre-moonstone-boutique-back-door",
   "name": "Moonstone Boutique back door",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -931,9 +999,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Leonida Keys",
   "code": "0420",
@@ -1122,7 +1194,7 @@
  {
   "id": "tre-farm-fix-meth-lab-mckittrick-farm",
   "name": "Farm Fix Meth Lab (McKittrick Farm)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1131,9 +1203,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Ambrosia",
   "code": "2121",
@@ -1222,7 +1298,7 @@
  {
   "id": "tre-sunrise-rv-park-dock-warehouse",
   "name": "Sunrise RV Park dock warehouse",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1231,9 +1307,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Grassrivers",
   "code": "6769",
@@ -1282,7 +1362,7 @@
  {
   "id": "tre-nova-auto-junkyard",
   "name": "Nova Auto Junkyard",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1291,9 +1371,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Mount Kalaga",
   "code": "7777",
@@ -1302,7 +1386,7 @@
  {
   "id": "tre-pelican-valley-research-outpost",
   "name": "Pelican Valley research outpost",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1311,9 +1395,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Mount Kalaga",
   "code": "0072",
@@ -1342,7 +1430,7 @@
  {
   "id": "tre-pelican-valley-boathouse-dock-door",
   "name": "Pelican Valley boathouse (dock door)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1351,9 +1439,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Mount Kalaga",
   "code": "0212",
@@ -1362,7 +1454,7 @@
  {
   "id": "tre-cottonmouth-lake-trailer",
   "name": "Cottonmouth Lake trailer",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1371,9 +1463,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Mount Kalaga",
   "code": "44017",
@@ -1482,7 +1578,7 @@
  {
   "id": "tre-mount-kalaga-firewatch-shed",
   "name": "Mount Kalaga firewatch shed",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1491,18 +1587,22 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Mount Kalaga",
   "code": "69185",
-  "notes": "The dataset marks this verified. Not independently cross-checked."
+  "notes": "One guide also lists 691865. Try 69185 first."
  },
  {
   "id": "tre-father-scrumpy-s-red-apple-orchard-garage",
   "name": "Father Scrumpy's Red Apple Orchard garage",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1511,9 +1611,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Mount Kalaga",
   "code": "360782",
@@ -1522,7 +1626,7 @@
  {
   "id": "tre-sundown-private-airfield-hangar",
   "name": "Sundown Private Airfield hangar",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1531,9 +1635,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Other locations",
   "code": "3718",
@@ -1582,7 +1690,7 @@
  {
   "id": "tre-rococo-rich-yasmani-s-watch-job",
   "name": "Rococo Rich (Yasmani's Watch Job)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1591,9 +1699,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Vice City",
   "code": "5853",
@@ -1642,7 +1754,7 @@
  {
   "id": "tre-74-vamos-garage",
   "name": "'74 Vamos garage",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1651,9 +1763,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Other locations",
   "code": "2727",
@@ -1662,7 +1778,7 @@
  {
   "id": "tre-president-s-bunker-door-sharktooth-island",
   "name": "President's Bunker door (Sharktooth Island)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1671,9 +1787,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Other locations",
   "code": "010317",
@@ -1682,7 +1802,7 @@
  {
   "id": "tre-president-s-bunker-safe",
   "name": "President's Bunker safe",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1691,9 +1811,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "safe",
   "region": "Other locations",
   "code": "2975",
@@ -1702,7 +1826,7 @@
  {
   "id": "tre-iaa-black-site-hatch",
   "name": "IAA Black Site hatch",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -1711,9 +1835,13 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "category": "door",
   "region": "Other locations",
   "code": "085355",
@@ -2188,6 +2316,10 @@
    {
     "title": "Your screenshots or brief (unchecked lead)",
     "url": null
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
    }
   ],
   "verifiedOn": "2026-12-03",
@@ -2199,5 +2331,84 @@
   "rewards": "Cherry Bomb Chino; $9,846 in safe, KZ-59, body armor (one source).",
   "value": 9846,
   "notes": "Gang territory: expect a fight."
+ },
+ {
+  "id": "tre-iaa-black-site-brainwashing-door",
+  "name": "IAA black site brainwashing door",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "code": "090607",
+  "category": "door",
+  "notes": "Free roam secret"
+ },
+ {
+  "id": "tre-brainwashing-program-computer",
+  "name": "Brainwashing program computer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "code": "President Russo / 0612",
+  "category": "password",
+  "notes": "Free roam secret"
+ },
+ {
+  "id": "tre-nancy-s-garage",
+  "name": "Nancy's garage",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   },
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "code": "6156",
+  "category": "door",
+  "notes": "North-east of Grayson"
+ },
+ {
+  "id": "tre-garage-west-of-ambrosia",
+  "name": "Garage west of Ambrosia",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "code": "120113",
+  "category": "door",
+  "notes": "Kelly County"
+ },
+ {
+  "id": "tre-frampton-islands-bunker",
+  "name": "Frampton Islands bunker",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "code": "3612",
+  "category": "door",
+  "notes": "Lummox County"
  }
 ]

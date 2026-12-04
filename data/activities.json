@@ -270,5 +270,135 @@
    }
   ],
   "verifiedOn": null
+ },
+ {
+  "id": "act-checklist-racing",
+  "name": "Checklist: Racing",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "40 street races, 13 race challenges, 42 drone trials at 14 locations"
+ },
+ {
+  "id": "act-checklist-stunts",
+  "name": "Checklist: Stunts",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "130 jumps, 202 bridges, 40 knife flights, 25 base jumps"
+ },
+ {
+  "id": "act-checklist-shooting-ranges",
+  "name": "Checklist: Shooting ranges",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "42 gold medals: Griffin Shooting Range and Rodgers Ranch"
+ },
+ {
+  "id": "act-checklist-mini-golf-and-golf",
+  "name": "Checklist: Mini golf and golf",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "King Gator, Frontier, Dino Golf, plus two full courses"
+ },
+ {
+  "id": "act-checklist-pool-opponents",
+  "name": "Checklist: Pool opponents",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "7 opponents at bars, taverns and cafes"
+ },
+ {
+  "id": "act-checklist-basketball-hoops",
+  "name": "Checklist: Basketball hoops",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "100 hoops"
+ },
+ {
+  "id": "act-checklist-video-games",
+  "name": "Checklist: Video games",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "Playable console and arcade titles"
+ },
+ {
+  "id": "act-checklist-cal-s-fishing-challenge",
+  "name": "Checklist: Cal's fishing challenge",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "West of Key Lento, after Feng Shui"
+ },
+ {
+  "id": "act-checklist-bret-s-target-decks",
+  "name": "Checklist: Bret's target decks",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "15 decks in Lummox County, Jason only"
+ },
+ {
+  "id": "act-checklist-meditation-spots",
+  "name": "Checklist: Meditation spots",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GameLeap side activities",
+    "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "notes": "10 spots"
  }
 ]

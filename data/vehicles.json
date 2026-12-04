@@ -42,17 +42,22 @@
  {
   "id": "veh-mitsubishi-eclipse-movie-tribute",
   "name": "Mitsubishi Eclipse movie tribute",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "KeenGamer",
     "url": "https://www.keengamer.com/articles/guides/gta-6-fast-and-furious-secret-car-location/"
+   },
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-04",
   "type": "sports",
   "region": "Vice City",
-  "location": "Mansion garage. One-source report; see link."
+  "location": "Villa garage, Vespucci Island",
+  "notes": "The Paul Walker tribute; in game a green Maibatsu '97 Penumbra FF."
  },
  {
   "id": "veh-cuban-hermes",
@@ -89,5 +94,442 @@
   "type": "supercar",
   "region": "Vice City",
   "location": "Find five 1010 murals; claim at Southside Storage garage (code 1010)."
+ },
+ {
+  "id": "veh-pfister-vanessa-s-growler",
+  "name": "Pfister Vanessa's Growler",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "GTA6Choices map secrets",
+    "url": "https://gta6choices.com/locations"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Del Rio Boulevard Garage, La Perle",
+  "type": "car",
+  "chapter": 3,
+  "notes": "Code 92665; laptop password MuffinsQueen15"
+ },
+ {
+  "id": "veh-shirley-s-maibatsu-penumbra",
+  "name": "Shirley's Maibatsu Penumbra",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Outside Shirley's house, Key Lento",
+  "type": "car",
+  "chapter": 1,
+  "notes": "Borrow only, after her two errands, before Tourist Trap"
+ },
+ {
+  "id": "veh-emperor-moses-sultan",
+  "name": "Emperor Moses' Sultan",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "GTA6Pat hidden cars",
+    "url": "https://gta6pat.com/secrets/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Watkins Auto Parts, Port Gellhorn",
+  "type": "car",
+  "notes": "After all Moses drop-offs"
+ },
+ {
+  "id": "veh-32-vapid-hustler",
+  "name": "'32 Vapid Hustler",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "GTA6Pat hidden cars",
+    "url": "https://gta6pat.com/secrets/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Halifax's storage container",
+  "type": "car",
+  "notes": "Story gift: Dubious Provenance"
+ },
+ {
+  "id": "veh-royal-ruby-emerus",
+  "name": "Royal Ruby Emerus",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "TheBestMods hidden cars",
+    "url": "https://thebestmods.com/gta-6/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Vespucci Mansion, Neptune Circle",
+  "type": "car",
+  "notes": "Nitrous; guarded"
+ },
+ {
+  "id": "veh-purple-drank-emerus",
+  "name": "Purple Drank Emerus",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "TheBestMods hidden cars",
+    "url": "https://thebestmods.com/gta-6/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Chatfield Storage and Logistics, Waxman Island",
+  "type": "car",
+  "notes": "Nitrous"
+ },
+ {
+  "id": "veh-pink-gin-tulip",
+  "name": "Pink Gin Tulip",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Janjak's Garage, La Perle",
+  "type": "car",
+  "notes": "Safe code 4444 opens the safe"
+ },
+ {
+  "id": "veh-charred-toros",
+  "name": "Charred Toros",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "TheBestMods hidden cars",
+    "url": "https://thebestmods.com/gta-6/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "La Perle trap house",
+  "type": "car",
+  "notes": "No tracker reported"
+ },
+ {
+  "id": "veh-albany-teniente-manana",
+  "name": "Albany Teniente Manana",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "M7 Nova Auto Junkyard, Hamlet",
+  "type": "car",
+  "notes": "Safe code 7777; M7 fight"
+ },
+ {
+  "id": "veh-bravado-devil-s-rope-gauntlet",
+  "name": "Bravado Devil's Rope Gauntlet",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Hog Stars Garage, Ambrosia",
+  "type": "car"
+ },
+ {
+  "id": "veh-96-pegassi-infernus",
+  "name": "'96 Pegassi Infernus",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "GTA6Pat hidden cars",
+    "url": "https://gta6pat.com/secrets/hidden-cars/"
+   },
+   {
+    "title": "GTA6Choices map secrets",
+    "url": "https://gta6choices.com/locations"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Crosstown police garage, level 7",
+  "type": "car",
+  "chapter": 3,
+  "notes": "Key Cloner; check for a tracker"
+ },
+ {
+  "id": "veh-pegassi-vitello",
+  "name": "Pegassi Vitello",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Pat hidden cars",
+    "url": "https://gta6pat.com/secrets/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Villa garage, Flamingo Parkway, Waning Sands",
+  "type": "car",
+  "notes": "On Randy's Wish List"
+ },
+ {
+  "id": "veh-bravado-gauntlet-hellfire",
+  "name": "Bravado Gauntlet Hellfire",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6Pat hidden cars",
+    "url": "https://gta6pat.com/secrets/hidden-cars/"
+   },
+   {
+    "title": "TheBestMods hidden cars",
+    "url": "https://thebestmods.com/gta-6/hidden-cars/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "M7 junkyard garage, Hamlet",
+  "type": "car",
+  "notes": "Enter through the skylight"
+ },
+ {
+  "id": "veh-pegassi-lustrous-toros-gold",
+  "name": "Pegassi Lustrous Toros (gold)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Everything Edinburgh stashes",
+    "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Mansion garage, Casanova Island",
+  "type": "car"
+ },
+ {
+  "id": "veh-gold-rush-tempesta",
+  "name": "Gold Rush Tempesta",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Everything Edinburgh stashes",
+    "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/"
+   },
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Washington Beach / Ocean Beach (sources differ)",
+  "type": "car",
+  "chapter": 3,
+  "notes": "Clone Key reported"
+ },
+ {
+  "id": "veh-gunrunner-kamacho",
+  "name": "Gunrunner Kamacho",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Leonida Carrier Warehouse garage, Balsero",
+  "type": "car"
+ },
+ {
+  "id": "veh-valiant-tempesta",
+  "name": "Valiant Tempesta",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "In front of the Vice Museum of Art",
+  "type": "car"
+ },
+ {
+  "id": "veh-tsunami-zorrusso",
+  "name": "Tsunami Zorrusso",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Timesaver free cars",
+    "url": "https://timesaver.gg/blog/gta-6-free-cars"
+   },
+   {
+    "title": "Everything Edinburgh stashes",
+    "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Mansion garage, Peacock Estates",
+  "type": "car"
+ },
+ {
+  "id": "veh-drifter-elegy",
+  "name": "Drifter Elegy",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Everything Edinburgh stashes",
+    "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Back garage, Gellhorn Raceway",
+  "type": "car"
+ },
+ {
+  "id": "veh-dom-s-charger-driveshaft-gauntlet",
+  "name": "Dom's Charger (DriveShaft Gauntlet)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   },
+   {
+    "title": "GTA6Choices map secrets",
+    "url": "https://gta6choices.com/locations"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Behind a house in Grayson",
+  "type": "car"
+ },
+ {
+  "id": "veh-74-declasse-vamos",
+  "name": "'74 Declasse Vamos",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6Choices map secrets",
+    "url": "https://gta6choices.com/locations"
+   },
+   {
+    "title": "GTAScoop safe codes",
+    "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Garage in Grayson / Capri mansion (reports differ)",
+  "type": "car",
+  "notes": "Garage code 2727 reported"
+ },
+ {
+  "id": "veh-love-fist-youga",
+  "name": "Love Fist Youga",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Choices map secrets",
+    "url": "https://gta6choices.com/locations"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "VCIA north-side hangar",
+  "type": "car"
+ },
+ {
+  "id": "veh-jurassic-park-style-explorer",
+  "name": "Jurassic Park-style Explorer",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Front lawn, Millport",
+  "type": "car",
+  "notes": "Slim Jim or window"
+ },
+ {
+  "id": "veh-ghosts-exposed-vehicle",
+  "name": "Ghosts Exposed vehicle",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Fortuna Street driveway, Capri",
+  "type": "car",
+  "notes": "Unlocked"
+ },
+ {
+  "id": "veh-christine-tribute-car",
+  "name": "Christine tribute car",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Garage, North Leonard County",
+  "type": "car"
+ },
+ {
+  "id": "veh-pixel-elegy",
+  "name": "Pixel Elegy",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTAside Easter eggs",
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+   }
+  ],
+  "verifiedOn": "2026-12-04",
+  "location": "Capri construction yard",
+  "type": "car",
+  "notes": "Needs Cut-Off Tool"
  }
 ]
