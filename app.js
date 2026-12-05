@@ -2,7 +2,7 @@ import * as L from './logic.js';
 import * as M from './mapview.js';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAMES={treasures:'Riches & codes',vehicles:'Garage',missions:'Missions',collectibles:'Missables',eastereggs:'Mysteries',activities:'Activities',trophies:'Trophies',radio:'Radio',tips:'Gameplay tips',locations:'Places',regions:'Regions'};
-let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='',mapURL='',adding=false,pinKind='',zoomer=null;
+let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='',mapURL='',adding=false,pinKind='',zoomer=null,chap=0,area='',showAreas=true,posterOK=false;
 // IndexedDB: one record holds the whole save, including compressed screenshots.
 const idb=()=>new Promise((ok,no)=>{const q=indexedDB.open('leonida',1);q.onupgradeneeded=()=>q.result.createObjectStore('save');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
 const dbRun=async(mode,fn)=>{const d=await idb();return new Promise((ok,no)=>{const t=d.transaction('save',mode),q=fn(t.objectStore('save'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})};
@@ -11,23 +11,32 @@ const log=text=>{S.recent=[{text,at:new Date().toLocaleString()},...S.recent].sl
 const opts=(list,cur,all)=>(all?`<option value="">${all}</option>`:'')+list.map(([v,t])=>`<option value="${esc(v)}" ${String(cur??'')===String(v)?'selected':''}>${esc(t)}</option>`).join('');
 function card(r){const st=L.statusOf(r,S),track=L.TRACKED.includes(r.file),row=(k,v)=>v?`<p><span class="tag">${k}</span><br>${esc(v)}</p>`:'';
  return `<details data-id="${r.id}" ${open.has(r.id)?'open':''}><summary>${S.done[r.id]?'✅ ':''}${esc(r.name)}<br><span class="tag ${st}">${L.STATES[st]}</span><span class="tag">${esc([r.region,r.chapter&&'Ch. '+r.chapter,r.grade,r.missable&&'Missable'].filter(Boolean).join(' · '))}</span></summary>
- ${r.code?`<p class="code">${esc(r.code)}</p>`:''}${row('Map grid',r.grid)}${row('Where',r.location)}${row('How',r.directions)}${row('Requirement',r.prerequisite||r.description)}${row('Time',r.time)}${row('Deadline',r.deadline)}${row('Rewards',r.rewards)}${row('Genre',r.genre)}${row('Tracks',r.tracks)}${row('Note',r.notes)}
+ ${r.code?`<p class="code">${esc(r.code)}</p>`:''}${row('Map grid',r.grid)}${row('Area',r.area)}${row('Do it during',nameOf(r.during))}${row('Do it before',nameOf(r.before))}${row('Where',r.location)}${row('How',r.directions)}${row('Requirement',r.prerequisite||r.description)}${row('Time',r.time)}${row('Deadline',r.deadline)}${row('Rewards',r.rewards)}${row('Genre',r.genre)}${row('Tracks',r.tracks)}${row('Note',r.notes)}
  <p class="mute">Sources: ${r.sources.map(s=>s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)).join(' · ')}${r.verifiedOn?' · checked '+r.verifiedOn:''}</p>
  <div class="row">${track?`<button data-act="done" class="${S.done[r.id]?'on':''}">${S.done[r.id]?'Completed':'Mark complete'}</button>`:''}<button data-act="fav" class="${S.fav[r.id]?'on':''}">★ Favorite</button>${r.file==='vehicles'?`<button data-act="owned" class="${S.owned[r.id]?'on':''}">I own it</button>`:''}
  <button data-act="personal" class="${st==='personal'?'on':''}">I confirmed it</button><button data-act="disproven" class="${st==='disproven'?'on':''}">Disproven</button></div>
  <label>My notes<textarea data-note>${esc(S.notes[r.id])}</textarea></label></details>`}
+const nameOf=id=>id&&rs.find(r=>r.id===id)?.name;
 const list=a=>a.map(card).join('')||'<p class="mute">Nothing here yet.</p>';
 const palms='<svg viewBox="0 0 400 70" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#0b0812" stroke="#0b0812"><path d="M0 70V62Q100 50 200 62T400 58V70Z"/><path d="M52 70Q60 40 54 20" fill="none" stroke-width="5"/><path d="M54 20Q30 8 18 26Q40 16 54 20Q42 0 22 4Q46 4 54 20Q62 0 84 6Q64 8 54 20Q78 12 90 30Q72 18 54 20Z"/><path d="M340 70Q330 48 338 34" fill="none" stroke-width="4"/><path d="M338 34Q320 24 310 38Q326 30 338 34Q332 18 316 20Q334 20 338 34Q348 18 364 24Q348 24 338 34Q356 28 366 42Q352 32 338 34Z"/></g></svg>';
 const stat=(n,t)=>`<div class="stat"><b>${n}</b>${t}</div>`;
+const group=(title,a,cls='')=>a.length?`<h2 class="${cls}">${title} (${a.length})</h2>${list(a)}`:'';
 const views={
+follow(){const c=chap||S.chapter,q=L.follow(rs,S,c),p=L.PNR[c],n=q.next;
+ return `<h1>Follow</h1><label>Chapter<select data-ui="chap">${opts([1,2,3,4,5].map(x=>[x,'Chapter '+x]),c)}</select></label>
+ <div class="card warn"><b>⚠ Point of no return: ${esc(p.mission)}</b><p class="mute">${esc(p.note)} Make a manual save first.</p></div>
+ ${n?`<div class="card next"><span class="tag">Next mission · ${n.order} of ${q.story.length}</span><br><b>${esc(n.name)}</b>${n.name===p.mission?'<p>This is the point of no return. Clear everything below first.</p>':''}<div class="row"><button class="on" data-mdone="${n.id}">Done, next</button></div></div>`:'<div class="card">Every story mission here is ticked.</div>'}
+ ${group('Grab during this mission',q.during)}${group('Do before you finish or pass this mission',q.before)}${group('Check: may already be gone',q.passed)}${group('Still open later in the chapter',q.later)}${group('Side missions',q.side)}
+ <h2>Story missions</h2><p class="mute">Already further along? Find your current mission and tap "I'm on this one".</p><ol class="card">${q.story.map(m=>`<li><button class="mrow ${S.done[m.id]?'done':''}" data-mdone="${m.id}">${S.done[m.id]?'✅':'⬜'} ${esc(m.name)}</button>${m!==n&&!S.done[m.id]?`<button class="here" data-upto="${m.id}">I'm on this one</button>`:''}</li>`).join('')}</ol>
+ <p class="mute">Missable details come from fan guides, not Rockstar, and some conflict. Check each item's note and sources.</p>`},
 home(){const p=L.progress(rs,S),m=L.missable(rs,S),fresh=rs.filter(r=>S.seen.length&&!S.seen.includes(r.id));
  const rec=L.adventure(rs,S,'Completely random',60,()=>.5);
  return `<div class="hero"><h1>The Leonida Files</h1><p>KornDog · Explore everything. Leave nothing behind.</p>${palms}</div>
  <div class="card"><b>Chapter ${S.chapter}</b> · PS5<br><span class="mute">Last: ${esc(S.lastMission)}<br>Official game completion: ${S.official===''?'not entered':esc(S.official)+'%'}</span>
  <p>Leonida Files progress: <b>${p.pct}%</b></p><progress max="${p.total}" value="${p.done}"></progress><span class="mute">This app's own count, not Rockstar's 100%.</span></div>
- ${m.length?`<div class="card warn"><b>⚠ ${m.length} missable item(s) open in Chapter ${S.chapter}</b>${S.chapter===1?'<p>Do not start <b>Tourist Trap</b> until you have checked these. It is the point of no return.</p>':''}<button data-act="missables">Show them</button></div>`:''}
+ ${m.length?`<div class="card warn"><b>⚠ ${m.length} missable item(s) open in Chapter ${S.chapter}</b><p>Check these before <b>${L.PNR[S.chapter].mission}</b>, the point of no return.</p><button data-act="missables">Show them</button></div>`:''}
  <div class="grid">${stat(p.done,'completed')}${stat(p.left,'remaining')}${stat(m.length,'missable now')}${stat(rs.filter(r=>r.file==='treasures'&&S.done[r.id]).length,'treasures collected')}${stat(rs.filter(r=>r.file==='vehicles'&&S.done[r.id]).length,'rare vehicles found')}${stat(Object.keys(S.owned).filter(k=>S.owned[k]).length,'vehicles owned')}</div>
- <p class="row"><button class="on" data-act="explore">Continue exploring</button><button data-act="tonight">What are we doing tonight?</button></p>
+ <p class="row"><button class="on" data-tab="follow">Follow my missions</button><button data-act="explore">Continue exploring</button><button data-act="tonight">What are we doing tonight?</button></p>
  <h2>Try next</h2>${list(rec)}
  ${fresh.length?`<h2>Newly added (${fresh.length})</h2>${list(fresh.slice(0,10))}<button data-act="seen">Mark as seen</button>`:''}
  <h2>Recent activity</h2><div class="card mute">${S.recent.map(r=>esc(r.text)+' · '+esc(r.at)).join('<br>')||'Nothing yet.'}</div>`},
@@ -53,18 +62,28 @@ more(){return `<h1>More</h1>
 function atlas(){
  if(!mapURL)return `<div class="card"><b>Add your map</b><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></div>`;
  const shown=S.pins.filter(p=>!pinKind||p.kind===pinKind);
- return `<div class="row"><button data-act="addpin" class="${adding?'on':''}">${adding?'Tap the map…':'+ Pin'}</button><button data-act="zin" aria-label="Zoom in">＋</button><button data-act="zout" aria-label="Zoom out">－</button><label class="btn">Change map<input id="mapfile" type="file" accept="image/*" hidden></label></div>
- <div id="mapbox"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}</div></div>
+ const marks=showAreas&&posterOK?Object.entries(M.AREAS).map(([n,[x,y]])=>[n,x,y,L.inArea(rs,S,n).length]).filter(a=>a[3]):[];
+ return `<div class="row"><button data-act="areas" class="${showAreas?'on':''}">Area markers</button><button data-act="addpin" class="${adding?'on':''}">${adding?'Tap the map…':'+ Pin'}</button><button data-act="zin" aria-label="Zoom in">＋</button><button data-act="zout" aria-label="Zoom out">－</button><label class="btn">Change map<input id="mapfile" type="file" accept="image/*" hidden></label></div>
+ <div id="mapbox"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}${marks.map(([n,x,y,k])=>`<button class="area" style="left:${x*100}%;top:${y*100}%" data-area="${esc(n)}" aria-label="${esc(n)}: ${k} open">${k}</button>`).join('')}</div></div>
+ ${showAreas&&!posterOK?'<p class="mute">Area markers need the full Leonida poster map; this image has a different shape.</p>':''}
+ ${marks.length?'<p class="mute">Blue numbers are open items in an area, not exact spots. Tap one.</p>':''}
+ <div id="arealist">${area?`<h2>${esc(area)}</h2>${list(L.inArea(rs,S,area))}`:''}</div>
  <label>Show pins<select data-ui="pins">${opts(M.KINDS.map(k=>[k,k]),pinKind,'All kinds')}</select></label>
  ${shown.map(p=>`<div class="card" id="p-${esc(p.id)}"><b>${p.done?'✅ ':''}${esc(p.title)}</b> <span class="tag">${esc(p.kind)}</span><div class="row"><button data-pindone="${esc(p.id)}">${p.done?'Not done':'Done'}</button><button data-pindel="${esc(p.id)}">Delete</button></div></div>`).join('')||'<p class="mute">No pins yet. Tap + Pin, then tap the spot.</p>'}`}
 function results(){const a=L.filter(rs,S,F);return `<p class="mute">${a.length} results</p>${list(a.slice(0,limit))}${a.length>limit?'<button data-act="more">Show more</button>':''}`}
 function render(){$('#view').innerHTML=views[tab]();zoomer=null;
- if(tab==='map'&&mapURL)zoomer=M.mount($('#mapbox'),mapURL,S.pins,(x,y)=>{if(!adding)return;$('#pinx').value=x;$('#piny').value=y;$('#pinform').reset();$('#pinx').value=x;$('#piny').value=y;$('#pindlg').showModal()});$('#nav').innerHTML=[['home','Home'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
+ if(tab==='map'&&mapURL)zoomer=M.mount($('#mapbox'),mapURL,S.pins,(x,y)=>{if(!adding)return;$('#pinx').value=x;$('#piny').value=y;$('#pinform').reset();$('#pinx').value=x;$('#piny').value=y;$('#pindlg').showModal()});$('#nav').innerHTML=[['home','Home'],['follow','Follow'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
 function go(t){tab=t;limit=30;render();scrollTo(0,0)}
+const shape=async f=>{const b=await createImageBitmap(f);posterOK=Math.abs(b.width/b.height-M.POSTER)<.015;b.close()};
 const shrink=async file=>{const b=await createImageBitmap(file),k=Math.min(1,1280/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.75)};
 document.addEventListener('click',e=>{const b=e.target.closest('button,summary');if(!b)return;
  if(b.tagName==='SUMMARY'){const d=b.parentElement;d.open?open.delete(d.dataset.id):open.add(d.dataset.id);return}
- const{tab:t,act,region,del,pin,pindone,pindel}=b.dataset;
+ const{tab:t,act,region,del,pin,pindone,pindel,mdone,upto,area:spot}=b.dataset;
+ const redraw=()=>{const y=scrollY;render();scrollTo(0,y)};
+ if(mdone){S.done[mdone]=!S.done[mdone];const m=rs.find(x=>x.id===mdone);if(S.done[mdone]){S.lastMission=m.name;S.chapter=Math.max(S.chapter,m.chapter)}log(`${m.name}: ${S.done[mdone]?'done':'not done'}`);save();redraw();return}
+ if(upto){const m=rs.find(x=>x.id===upto),a=L.follow(rs,S,m.chapter).story.filter(x=>x.order<m.order&&!S.done[x.id]);if(a.length&&confirm(`Tick ${a.length} earlier story mission(s) as done?`)){a.forEach(x=>S.done[x.id]=true);S.lastMission=a.at(-1).name;log('Caught up to '+m.name);save();redraw()}return}
+ if(spot){area=spot;redraw();document.getElementById('arealist').scrollIntoView();return}
+ if(act==='areas'){showAreas=!showAreas;area='';redraw();return}
  if(pin){document.getElementById('p-'+pin)?.scrollIntoView({block:'center'});return}
  if(pindone){const p=S.pins.find(p=>p.id===pindone);p.done=!p.done;save();const y=scrollY;render();scrollTo(0,y);return}
  if(pindel){if(confirm('Delete this pin?')){S.pins=S.pins.filter(p=>p.id!==pindel);save();render()}return}
@@ -93,8 +112,9 @@ document.addEventListener('input',e=>{const t=e.target;
 document.addEventListener('change',async e=>{const t=e.target,{filter,set,ui}=t.dataset;
  if(filter){F[filter]=t.value;limit=30;$('#results').innerHTML=results()}
  else if(set){S[set]=set==='chapter'?+t.value:set==='official'&&t.value!==''?Math.min(100,Math.max(0,+t.value)):t.value;plan=null;save();if(set!=='lastMission')render()}
+ else if(ui==='chap'){chap=+t.value;render()}
  else if(ui==='pins'){pinKind=t.value;render()}
- else if(t.id==='mapfile'&&t.files[0]){const f=t.files[0];try{(await createImageBitmap(f)).close();await dbRun('readwrite',o=>o.put(f,'map'));if(mapURL)URL.revokeObjectURL(mapURL);mapURL=URL.createObjectURL(f);render()}catch{alert('Could not open or store that image. Try the smaller (non-print) map.')}}
+ else if(t.id==='mapfile'&&t.files[0]){const f=t.files[0];try{(await createImageBitmap(f)).close();await dbRun('readwrite',o=>o.put(f,'map'));if(mapURL)URL.revokeObjectURL(mapURL);mapURL=URL.createObjectURL(f);await shape(f);render()}catch{alert('Could not open or store that image. Try the smaller (non-print) map.')}}
  else if(ui){if(ui==='mood')mood=t.value;else mins=+t.value;plan=null;render()}
  else if(t.id==='import'&&t.files[0]){try{const next=L.restore(JSON.parse(await t.files[0].text()));if(!confirm('Replace your current save with this backup?'))return;next.seen=S.seen;S=next;await save();note='Backup restored.'}catch(err){note='Import failed: '+err.message}render()}});
 document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,v=new FormData(f),shot=v.get('shot');
@@ -106,8 +126,11 @@ try{
  db=Object.fromEntries(await Promise.all(meta.files.map(async f=>[f,await get(f)])));
  rs=meta.files.flatMap(f=>db[f].map(r=>({...r,file:f})));
  const old=await dbRun('readonly',o=>o.get('state'));S=old?{...L.fresh(),...old}:L.fresh();
- if(!old){S.seen=rs.map(r=>r.id);await save()}
- const pic=await dbRun('readonly',o=>o.get('map'));if(pic)mapURL=URL.createObjectURL(pic);
+ if(!old)S.seen=rs.map(r=>r.id);
+ // The lost-drugs run already ticked in this save is the same task as the new missable entry.
+ if(S.done['mis-user-lost-drugs']&&S.done['col-lostdrugs']===undefined)S.done['col-lostdrugs']=true;
+ await save();
+ const pic=await dbRun('readonly',o=>o.get('map'));if(pic){mapURL=URL.createObjectURL(pic);await shape(pic).catch(()=>{})}
  $('#pinkind').innerHTML=opts(M.KINDS.map(k=>[k,k]),'Other');
  navigator.storage?.persist?.();render();
 }catch(err){$('#view').textContent='Could not load: '+err.message}

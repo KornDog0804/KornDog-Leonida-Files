@@ -22,7 +22,8 @@
   "missable": true,
   "deadline": "End of Chapter 1",
   "directions": "During Don Gone, after the fight, open Donnie's car trunk. Take it before the car is wrecked.",
-  "notes": "This is the \"Hall 38\" in your screenshot."
+  "notes": "This is the \"Hall 38\" in your screenshot.",
+  "during": "mis-1-don-gone"
  },
  {
   "id": "col-donnie-glasses",
@@ -46,7 +47,8 @@
   "chapter": 1,
   "missable": true,
   "deadline": "End of Chapter 1",
-  "directions": "During Don Gone, in the bathroom of Donnie's trailer."
+  "directions": "During Don Gone, in the bathroom of Donnie's trailer.",
+  "during": "mis-1-don-gone"
  },
  {
   "id": "col-lucia-glasses",
@@ -70,7 +72,8 @@
   "chapter": 1,
   "missable": true,
   "deadline": "End of Chapter 1",
-  "directions": "During Day Release, talk to the couple at the middle-deck railing on the yacht."
+  "directions": "During Day Release, talk to the couple at the middle-deck railing on the yacht.",
+  "during": "mis-1-day-release"
  },
  {
   "id": "col-jacket",
@@ -90,7 +93,9 @@
   "chapter": 1,
   "missable": true,
   "deadline": "End of Chapter 1",
-  "directions": "During Home Sweet Home, call Andy for pickup, then reach her unseen."
+  "directions": "During Home Sweet Home, call Andy for pickup, then reach her unseen.",
+  "before": "mis-1-tourist-trap",
+  "notes": "Conflict: Game Checklists (23 Nov update) says the jacket is not missable."
  },
  {
   "id": "col-ringbell",
@@ -110,7 +115,9 @@
   "chapter": 1,
   "missable": true,
   "deadline": "Swamped",
-  "directions": "Cal texts after Day Release; meet at The Rusty Anchor."
+  "directions": "Cal texts after Day Release; meet at The Rusty Anchor.",
+  "before": "mis-1-tourist-trap",
+  "notes": "Game Checklists has a player report that it can still start after Swamped."
  },
  {
   "id": "col-readables",
@@ -126,7 +133,10 @@
   "chapter": 1,
   "missable": true,
   "deadline": "End of Chapter 1",
-  "directions": "Use Examine on each. One source counts 27."
+  "directions": "Use Examine on each. One source counts 27.",
+  "before": "mis-1-recalibration",
+  "area": "Key Lento",
+  "notes": "GTA Hub Map says the house is lost after Recalibration, so sweep it before then."
  },
  {
   "id": "col-meditate",
@@ -147,7 +157,9 @@
   "missable": true,
   "deadline": "Tourist Trap",
   "directions": "After Down to Earth, talk to Lucia in the house until she plans to meditate, follow her to the balcony. Hold L2, then press X when timed.",
-  "notes": "Reported as needed for the Positive Mental Attitude trophy."
+  "notes": "Reported as needed for the Positive Mental Attitude trophy. Trophy impact is disputed: Game Checklists and GTA Hub Map say it is not needed for the trophy.",
+  "before": "mis-1-tourist-trap",
+  "area": "Key Lento"
  },
  {
   "id": "col-fence",
@@ -163,7 +175,9 @@
   "chapter": 1,
   "missable": true,
   "deadline": "Swamped",
-  "directions": "Sell the four packages to Donnie before this cutoff. Another source says before Clear Skies, so do it early."
+  "directions": "Sell the four packages to Donnie before this cutoff. Another source says before Clear Skies, so do it early.",
+  "before": "mis-1-clear-skies",
+  "notes": "Game Checklists reports the fence stops buying after Clear Skies."
  },
  {
   "id": "col-money",
@@ -183,7 +197,8 @@
   "chapter": 1,
   "missable": true,
   "deadline": "Tourist Trap",
-  "directions": "Reported: wallet cash, floor stash and the Ganado are lost. Checking account and up to $5,000 in Family Savings carry over. Deposit or spend first."
+  "directions": "Reported: wallet cash, floor stash and the Ganado are lost. Checking account and up to $5,000 in Family Savings carry over. Deposit or spend first.",
+  "before": "mis-1-recalibration"
  },
  {
   "id": "col-save",
@@ -203,7 +218,8 @@
   "chapter": 1,
   "missable": true,
   "deadline": "Tourist Trap",
-  "directions": "Missions cannot be replayed, so keep a save from before Tourist Trap."
+  "directions": "Missions cannot be replayed, so keep a save from before Tourist Trap.",
+  "before": "mis-1-recalibration"
  },
  {
   "id": "col-publication-lunatic-gt-glory",
@@ -312,5 +328,736 @@
   "verifiedOn": null,
   "chapter": 1,
   "notes": "No matching source found."
+ },
+ {
+  "id": "col-jetski",
+  "name": "Lucia's hidden jet ski dialogue",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "FandomWire missables",
+    "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "During the opening store robbery, escape by water on a jet ski instead of by road.",
+  "verifiedOn": "2026-12-04",
+  "during": "mis-1-prologue"
+ },
+ {
+  "id": "col-shirley",
+  "name": "Shirley's two jobs (Rum, then Scooter)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "Shirley calls Jason (one source: near her house on the way to Pipework). The scooter job follows about a day later.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-1-tourist-trap",
+  "rewards": "Game Checklists lists a Penumbra reward car"
+ },
+ {
+  "id": "col-clockout",
+  "name": "Clock Out phone pickup",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "FinalBoss missables",
+    "url": "https://finalboss.io/gta-6-missables"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "When Lucia calls, accept and reach the Key Lento Community Center before 4 p.m.",
+  "verifiedOn": "2026-12-04",
+  "area": "Key Lento",
+  "deadline": "4 p.m. the same day"
+ },
+ {
+  "id": "col-necklace",
+  "name": "Buy Lucia's necklace",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "Jewelry shop after Feng Shui, reported price $475.",
+  "before": "mis-1-tourist-trap"
+ },
+ {
+  "id": "col-penumbra",
+  "name": "Maibatsu '97 Penumbra FF tribute car",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "In a mansion garage on Vespucci Island. If it is destroyed before Moses registers it in Chapter 2, reload a save.",
+  "area": "Vespucci Island"
+ },
+ {
+  "id": "col-photo",
+  "name": "Tomás' photo",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "During Home Sweet Home, take it from the small shelf left of the front door.",
+  "during": "mis-1-home-sweet-home"
+ },
+ {
+  "id": "col-savings",
+  "name": "Move $5,000 into Family Savings",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "In BuckMe, move at least $5,000 into savings. Pocket cash is wiped but savings carry over.",
+  "before": "mis-1-recalibration",
+  "rewards": "Reported $2,000 interest at Coffee Break"
+ },
+ {
+  "id": "col-lostdrugs",
+  "name": "Find the Lost Drugs",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "ConquestCapped missables",
+    "url": "https://conquestcapped.com/guides/gta-6/missables/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "Optional, opens after Buck Me. Clear the swamp zones around Cottonmouth Lake and southwest of Hamlet, then sell.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-1-clear-skies",
+  "area": "Cottonmouth Lake",
+  "notes": "Guides differ on the buyer and payout."
+ },
+ {
+  "id": "col-homejobs",
+  "name": "House repairs and homecoming errands",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "Fix the steps, roof, railing and wall; flowers, groceries and haircut. Hourglass jobs, done before the prison pickup.",
+  "during": "mis-1-coming-home",
+  "area": "Key Lento",
+  "rewards": "Raises Lucia's relationship"
+ },
+ {
+  "id": "col-dlc1",
+  "name": "Ultimate Edition Dinka Enduro and Crest Kayak",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "Output Lag missables",
+    "url": "https://outputlag.com/guides/gta-6-missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "Outside and under Jason's house. Chapter 1 only. Needs the Ultimate Edition.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-1-tourist-trap",
+  "area": "Key Lento"
+ },
+ {
+  "id": "col-cigars",
+  "name": "Macizo cigar box",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 1,
+  "missable": true,
+  "directions": "At Mandy's, take it before leaving after Pipework.",
+  "during": "mis-1-pipework"
+ },
+ {
+  "id": "col-card-vicki",
+  "name": "Trading card: Vicki",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Starlet Motel office; HM says bathroom floor by the toilet.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn",
+  "notes": "Disputed whether it can still be collected later."
+ },
+ {
+  "id": "col-card-victor",
+  "name": "Trading card: Victor Maravilla",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   },
+   {
+    "title": "FinalBoss missables",
+    "url": "https://finalboss.io/gta-6-missables"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Top of the Starlet Motel kitchen fridge. Some players find it later at the ball field dugout west of Ambrosia.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn",
+  "notes": "Game Checklists says it is not missable. Grab it now to be safe."
+ },
+ {
+  "id": "col-mag-help",
+  "name": "Magazine: Help Me Help You Help Me",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Starlet Motel reception room table.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-book-wang",
+  "name": "Book: Wizard Wang",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Starlet Motel cafeteria table.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-linda",
+  "name": "Pay Linda's rent, get the necklace back",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "Output Lag missables",
+    "url": "https://outputlag.com/guides/gta-6-missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Pay Linda the overdue motel rent. Reported $900, or $1,080 if Lucia shops first.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-vickidance",
+  "name": "Vicki's private dance",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "FandomWire missables",
+    "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Go straight back to Delights right after Girls' Trip, before any other job.",
+  "verifiedOn": "2026-12-04",
+  "during": "mis-2-girls-trip"
+ },
+ {
+  "id": "col-gutterball",
+  "name": "Gutterball Moreland 850 and luxury watch",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Kingpin Bowling job: shotgun by the pool table (northeast), watch in the southeast room.",
+  "notes": "Soft-missable: the job reportedly returns in Chapter 3."
+ },
+ {
+  "id": "col-impound",
+  "name": "Collect your impounded Port Gellhorn cars",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Output Lag missables",
+    "url": "https://outputlag.com/guides/gta-6-missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Collect them before leaving; the town becomes a police search area.",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-missing",
+  "name": "Missing persons case (Alvan)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Output Lag missables",
+    "url": "https://outputlag.com/guides/gta-6-missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Finish the whole chain while still in Chapter 2.",
+  "before": "mis-2-checking-out",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-ambulance",
+  "name": "Ambulance Chaser timing",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Starts when you first leave the motel room. Do it before Slam Dunk.",
+  "before": "mis-2-slam-dunk"
+ },
+ {
+  "id": "col-poacher",
+  "name": "Island Poacher FF-50 rifle",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "In the Manhunt job on Hyde Island, take the rifle from the body before leaving by the boathouse.",
+  "area": "Hyde Island"
+ },
+ {
+  "id": "col-drbill",
+  "name": "Dr. Bill's extra cash",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 2,
+  "missable": true,
+  "directions": "Check before leaving the airstrip in Slam Dunk.",
+  "during": "mis-2-slam-dunk"
+ },
+ {
+  "id": "col-yago",
+  "name": "Race Against Yago",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Timed (hourglass). Start it as soon as Yago offers it and wait for the result.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-3-the-cartel-heist"
+ },
+ {
+  "id": "col-halifax",
+  "name": "Halifax follow-up jobs",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "From Dubious Provenance. If you declined to hand over the statue, call him back before the chapter ends.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-3-the-cartel-heist"
+ },
+ {
+  "id": "col-murals",
+  "name": "Photograph the five 1010 murals",
+  "status": "community",
+  "sources": [
+   {
+    "title": "FandomWire missables",
+    "url": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Photograph all five before the bank job.",
+  "before": "mis-3-sinfrontera-national-bank",
+  "rewards": "Reported 1010 Cheetah"
+ },
+ {
+  "id": "col-growler",
+  "name": "Free garage and Pfister Growler",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Use the apartment laptop; garage near Aunt Zola's Soul Food on Del Rio Boulevard.",
+  "before": "mis-3-the-cartel-heist"
+ },
+ {
+  "id": "col-monty",
+  "name": "Monty's pistol",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "In The Missing Link, go back into the photo room.",
+  "verifiedOn": "2026-12-04",
+  "during": "mis-3-the-missing-link"
+ },
+ {
+  "id": "col-kalinga",
+  "name": "Gil's Kalinga .50 and $1,500",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Open the practice safe before you quit practice.",
+  "during": "mis-3-safe-word"
+ },
+ {
+  "id": "col-scoop",
+  "name": "SCOOP container loot",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "A second container at the dockyard holds a cigar and $600.",
+  "during": "mis-3-meet-the-heders"
+ },
+ {
+  "id": "col-bricks",
+  "name": "Red drug bag ($3,500)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Grab it before leaving the first room.",
+  "verifiedOn": "2026-12-04",
+  "during": "mis-3-bricked-up"
+ },
+ {
+  "id": "col-cargo",
+  "name": "Protect the truck crates",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Each lost crate means less in Hidden Charges and The Cartel Heist.",
+  "during": "mis-3-company-property"
+ },
+ {
+  "id": "col-mag-passion",
+  "name": "Magazine: Passion B.C.",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   },
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Bayside apartment, beside the bathtub.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-3-the-cartel-heist"
+ },
+ {
+  "id": "col-mag-pricks",
+  "name": "Magazine: Two Pricks in the Bush",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 3,
+  "missable": true,
+  "directions": "Bayside apartment, table in front of the TV.",
+  "before": "mis-3-the-cartel-heist",
+  "notes": "Game Checklists says another copy exists in Capri."
+ },
+ {
+  "id": "col-baddriver",
+  "name": "Bad Driver! (Felipe)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 4,
+  "missable": true,
+  "directions": "Andrea's tip leads to Felipe in Millport.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-4-power-play",
+  "area": "Millport"
+ },
+ {
+  "id": "col-shayna",
+  "name": "Pick up Shayna (This Is a Free Call From...)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 4,
+  "missable": true,
+  "directions": "Lucia only. Timed call or text; HM says it arrives when you drive near Hamlet.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-4-sunset",
+  "area": "Hamlet"
+ },
+ {
+  "id": "col-lmg",
+  "name": "Francisco's LMG-6",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 4,
+  "missable": true,
+  "directions": "As Jason in the final fight, pick it up before getting in the van.",
+  "during": "mis-4-vcia-takedown"
+ },
+ {
+  "id": "col-squalo",
+  "name": "Ultimate Edition Shitzu Squalo crate",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 4,
+  "missable": true,
+  "directions": "Boat docked at Washington Beach.",
+  "before": "mis-4-sunset",
+  "area": "Washington Beach"
+ },
+ {
+  "id": "col-gainz",
+  "name": "Choice: Nate's steroids",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 4,
+  "directions": "Declining is the default. Accepting changes Lucia's physique for the rest of the game.",
+  "during": "mis-4-making-gainz"
+ },
+ {
+  "id": "col-savings2m",
+  "name": "Have $2 million saved before choosing Proceed",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   }
+  ],
+  "chapter": 5,
+  "missable": true,
+  "directions": "Postpone the Meet Abe prompt until BuckMe savings holds $2 million, for the savings ending.",
+  "before": "mis-5-protective-custody"
+ },
+ {
+  "id": "col-save5",
+  "name": "Manual save before the ending",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Game Checklists missables",
+    "url": "https://game-checklists.com/gta6/guides/missables/"
+   },
+   {
+    "title": "GTA Hub Map missables",
+    "url": "https://gtahubmap.com/en/guides/missables/"
+   }
+  ],
+  "chapter": 5,
+  "missable": true,
+  "directions": "Save before paying Abe's fee or choosing Proceed.",
+  "verifiedOn": "2026-12-04",
+  "before": "mis-5-protective-custody"
  }
 ]

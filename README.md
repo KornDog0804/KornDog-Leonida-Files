@@ -38,3 +38,6 @@ Leave unknown fields out.
 ## Credits
 Safe code data: GTA6SafeCode (https://gta6safecode.com/), CC BY 4.0, https://github.com/mossepoch/gta6-safe-codes (summarised and regrouped).
 Other facts are written in original words with a source link on each record.
+
+## Follow mode
+Chapter-by-chapter next mission, linked missables (`during` / `before` mission ids in `data/collectibles.json`), points of no return, and area markers (poster label positions, not exact spots).

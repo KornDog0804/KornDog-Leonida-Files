@@ -53,3 +53,19 @@ export function validate(db){
  }
  return errs;
 }
+// Follow mode. Reported points of no return; guides disagree on some details, so each says what to watch.
+export const PNR={1:{mission:'Tourist Trap',note:'Jason\'s house and carried cash are lost. One source says the house goes at Recalibration, so clear it before then.'},2:{mission:'Checking Out',note:'The Starlet Motel is lost. Reported to need $15,000 and the other main jobs.'},3:{mission:'The Cartel Heist',note:'The Bayside apartment is lost.'},4:{mission:'Sunset',note:'Reported to close free roam for most of Chapter 5.'},5:{mission:'Protective Custody',note:'Choosing Proceed leads into the ending.'}};
+export function follow(rs,s,chapter){
+ const story=rs.filter(r=>r.file==='missions'&&r.type==='story'&&r.chapter===chapter).sort((a,b)=>a.order-b.order);
+ const next=story.find(r=>!s.done[r.id])||null,pos=Object.fromEntries(story.map(r=>[r.id,r.order]));
+ const open=countable(rs,s).filter(r=>r.file==='collectibles'&&r.chapter===chapter&&!s.done[r.id]);
+ const during=next?open.filter(r=>r.during===next.id):[];
+ const before=next?open.filter(r=>r.before===next.id):[];
+ // A mission already ticked off means its window has probably closed.
+ const passed=open.filter(r=>(pos[r.during]&&s.done[r.during])||(pos[r.before]&&s.done[r.before]));
+ const later=open.filter(r=>![...during,...before,...passed].includes(r)).sort((a,b)=>(pos[a.during||a.before]??99)-(pos[b.during||b.before]??99));
+ const side=rs.filter(r=>r.file==='missions'&&r.type==='side'&&r.chapter===chapter&&!s.done[r.id]&&statusOf(r,s)!=='disproven');
+ return{story,next,during,before,passed,later,side};
+}
+// Items that name a place with a marker position.
+export const inArea=(rs,s,name)=>countable(rs,s).filter(r=>!s.done[r.id]&&!(r.chapter>s.chapter)&&(r.area===name||(!r.area&&typeof r.location==='string'&&r.location.toLowerCase().includes(name.toLowerCase()))));
