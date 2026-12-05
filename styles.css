@@ -24,3 +24,6 @@ dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);bo
 .area{position:absolute;min-width:26px;height:26px;min-height:0;padding:0 5px;border-radius:13px;background:var(--cyan);color:#06121a;border:2px solid #fff;font-size:12px;font-weight:900;transform:translate(-50%,-50%) scale(var(--inv,1))}
 .next{border-color:var(--lime)}.next b{font-size:22px}ol.card{padding-left:36px}.mrow{width:100%;text-align:left;border:0;background:none}.mrow.done{color:var(--mute)}
 .mrow{width:auto}.here{font-size:12px;padding:4px 8px;min-height:36px;margin-left:4px}
+/* Netlify's free-plan badge sits bottom-right. Leave it visible and lift the app above it. */
+html:has(#nl-badge-frame) nav{bottom:calc(60px + env(safe-area-inset-bottom));box-shadow:0 100px 0 #140d22}
+html:has(#nl-badge-frame) main{padding-bottom:164px}
