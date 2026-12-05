@@ -531,5 +531,19 @@
   "location": "Capri construction yard",
   "type": "car",
   "notes": "Needs Cut-Off Tool"
+ },
+ {
+  "id": "veh-kl-riata",
+  "name": "Wyman's '70 Riata",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Driveway behind the Key Lento police station"
  }
 ]

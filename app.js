@@ -1,7 +1,7 @@
 import * as L from './logic.js';
 import * as M from './mapview.js';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const NAMES={treasures:'Riches & codes',vehicles:'Garage',missions:'Missions',collectibles:'Missables',eastereggs:'Mysteries',activities:'Activities',trophies:'Trophies',radio:'Radio',tips:'Gameplay tips',locations:'Places',regions:'Regions'};
+const NAMES={treasures:'Riches & codes',vehicles:'Garage',missions:'Missions',collectibles:'Collectibles & missables',eastereggs:'Mysteries',activities:'Activities',trophies:'Trophies',radio:'Radio',tips:'Gameplay tips',locations:'Places',regions:'Regions'};
 let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='',mapURL='',adding=false,pinKind='',zoomer=null,chap=0,area='',showAreas=true,posterOK=false;
 // IndexedDB: one record holds the whole save, including compressed screenshots.
 const idb=()=>new Promise((ok,no)=>{const q=indexedDB.open('leonida',1);q.onupgradeneeded=()=>q.result.createObjectStore('save');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});

@@ -1040,5 +1040,47 @@
   "verifiedOn": "2026-12-04",
   "location": "Crosstown",
   "directions": "At night"
+ },
+ {
+  "id": "eas-kl-christmas",
+  "name": "Christmas House and festive dog",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Waterfront house on the west side of Key Lento"
+ },
+ {
+  "id": "eas-kl-dogski",
+  "name": "Dog on a jet ski",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Open water near Dog Island, off Key Lento"
+ },
+ {
+  "id": "eas-kl-boat",
+  "name": "Michael's boat from GTA V",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "At Jason's house"
  }
 ]

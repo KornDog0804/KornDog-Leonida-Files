@@ -1059,5 +1059,180 @@
   "directions": "Save before paying Abe's fee or choosing Proceed.",
   "verifiedOn": "2026-12-04",
   "before": "mis-5-protective-custody"
+ },
+ {
+  "id": "col-kl-card-taber",
+  "name": "Card: Lionel Taber",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6 Play Guide collectibles",
+    "url": "https://gta6playguide.com/gta-6-collectibles/"
+   },
+   {
+    "title": "The Big Lead collectibles",
+    "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Toilet of the party house on Dolphin Drive",
+  "verifiedOn": "2026-12-04"
+ },
+ {
+  "id": "col-kl-mag-peche",
+  "name": "Magazine: Peche",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6 Play Guide collectibles",
+    "url": "https://gta6playguide.com/gta-6-collectibles/"
+   },
+   {
+    "title": "The Big Lead collectibles",
+    "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Upstairs bedroom of the Dolphin Drive party house",
+  "verifiedOn": "2026-12-04"
+ },
+ {
+  "id": "col-kl-card-thelma",
+  "name": "Card: Thelma (Delights dancers)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6 Play Guide collectibles",
+    "url": "https://gta6playguide.com/gta-6-collectibles/"
+   },
+   {
+    "title": "GM Treks Key Lento guide",
+    "url": "https://gmtreks.com/gta6/page/01M871CN59BP2S4FG6R0S6X3M8"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Top of the Badger R&D Tower off Sunset Drive",
+  "verifiedOn": "2026-12-04"
+ },
+ {
+  "id": "col-kl-card-aimie",
+  "name": "Card: NINE1NINE dancer Aimie",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GM Treks Key Lento guide",
+    "url": "https://gmtreks.com/gta6/page/01M871CN59BP2S4FG6R0S6X3M8"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Captain's Log toilet stall at The Rusty Anchor"
+ },
+ {
+  "id": "col-kl-flamingo",
+  "name": "Cocaine flamingo",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "The Big Lead collectibles",
+    "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+   },
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Garden of the eccentric house in the middle of Key Lento",
+  "verifiedOn": "2026-12-04"
+ },
+ {
+  "id": "col-kl-hoops",
+  "name": "Key Lento basketball hoops (9 reported)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "East beach court, houses on Peach Palm Dr and Sunset Dr, a grey house, a brown house with a fish over the door, Ocean Sound Rd condos, The Red Lotus courtyard, behind the Crastenburg resort, and Jason's house"
+ },
+ {
+  "id": "col-kl-scans",
+  "name": "Key Lento WAiNK scans (5 reported)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Badger R&D Tower, Christmas House, Fatal Incursion plaque, Plunge Masters chalet mural, Wonder Whale statue"
+ },
+ {
+  "id": "col-kl-jumps",
+  "name": "Key Lento stunt jumps (3 reported)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Two Key Lento Bridge jumps and a dumpster ramp at the unfinished apartment block"
+ },
+ {
+  "id": "col-kl-underwater",
+  "name": "Key Lento underwater discoveries (3 reported)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Wrecks around the island, off the southeast, and south near Abismo Key"
+ },
+ {
+  "id": "col-kl-shotgun",
+  "name": "Unique shotgun variant",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "A house on the northwest coast of Key Lento"
+ },
+ {
+  "id": "col-kl-sniper",
+  "name": "SMS 1 sniper rifle",
+  "status": "community",
+  "sources": [
+   {
+    "title": "The Big Lead collectibles",
+    "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Break into a house in the south of Key Lento",
+  "notes": "Another guide places an SM-69 sniper on the radio tower near Brian's lockup."
  }
 ]

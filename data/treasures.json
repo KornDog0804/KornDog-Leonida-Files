@@ -2410,5 +2410,51 @@
   "code": "3612",
   "category": "door",
   "notes": "Lummox County"
+ },
+ {
+  "id": "tre-kl-canoes",
+  "name": "Canoes & Kayaks office safe",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Office of the canoe and kayak rental, Key Lento",
+  "code": "8953",
+  "notes": "A Facebook post you saw gives 9853, possibly for a different place. If 8953 fails here, try that."
+ },
+ {
+  "id": "tre-kl-fbpost",
+  "name": "House with a code (Facebook post)",
+  "status": "unconfirmed",
+  "sources": [
+   {
+    "title": "Facebook post by MicahMillion (your screenshot)",
+    "url": null
+   }
+  ],
+  "location": "A circled house on an in-game map. The post does not name the area.",
+  "code": "9853",
+  "notes": "Nobody else found reporting 9853. Compare with 8953 at Canoes & Kayaks."
+ },
+ {
+  "id": "tre-kl-painters",
+  "name": "Keyline Painters safe",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA6Bugs Key Lento map",
+    "url": "https://gta6bugs.com/map/key-lento"
+   }
+  ],
+  "region": "Leonida Keys",
+  "area": "Key Lento",
+  "location": "Keyline Painters, Key Lento",
+  "code": "5035",
+  "notes": "Conflict: MetaForge reports 9946 for the paint shop office, and another guide says this code changes between saves."
  }
 ]
