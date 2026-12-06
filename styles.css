@@ -27,3 +27,4 @@ dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);bo
 /* Netlify's free-plan badge sits bottom-right. Leave it visible and lift the app above it. */
 html:has(#nl-badge-frame) nav{bottom:calc(60px + env(safe-area-inset-bottom));box-shadow:0 100px 0 #140d22}
 html:has(#nl-badge-frame) main{padding-bottom:164px}
+.guide{background:#150f26;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}.guide summary{font-weight:700}.guide ol{padding-left:22px}

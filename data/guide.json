@@ -1,0 +1,478 @@
+{
+ "mis-1-prologue": {
+  "where": "Prison, as Lucia.",
+  "steps": [
+   "Talk to your cellmates.",
+   "Follow the guard to the office and the flashback starts.",
+   "Rob the counter and shake off the bystander.",
+   "Run from the police."
+  ],
+  "watch": "The arrest cannot be avoided, so skip the clean getaway.",
+  "prize": "Nothing. It teaches the controls.",
+  "also": "Opening robbery: choose the water escape for a hidden jet ski dialogue (reported by one guide).",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-gone-fishing": {
+  "where": "Follow Donnie's plane by boat.",
+  "steps": [
+   "Ease off near each package so Cal can hook it.",
+   "Watch the deal through binoculars.",
+   "Sneak into the gang camp and fight the big Kingfisher in the shack.",
+   "Fly the seaplane to Brian's Marina."
+  ],
+  "watch": "Stealth is easier than a firefight in the camp. Use Focus to find the turbine.",
+  "prize": "Up to $220 (sources differ).",
+  "also": "A cash stash sits in a red-and-white trailer on the way out. Jason's Keys house becomes your base.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-gear-up": {
+  "where": "Mailbox outside Jason's house, then the Ammu-Nation (Chuck's).",
+  "steps": [
+   "Collect the cash from the mailbox.",
+   "Buy a long gun.",
+   "Survive the three-Kingfisher ambush outside."
+  ],
+  "watch": "Fight with fists. Shooting brings the police.",
+  "prize": "A long gun, and Ammu-Nation shops open.",
+  "also": "House repairs (railing, steps, roof, bedroom wall) help your relationship with Lucia.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-just-a-scratch": {
+  "where": "Drive Jason's pickup to Coastal Auto Care.",
+  "steps": [
+   "Go into the garage.",
+   "Repair the engine.",
+   "Pick a free respray."
+  ],
+  "watch": "None. It is a tutorial.",
+  "prize": "Coastal Auto Care opens, and Joey can repair or tow by phone.",
+  "also": "",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-lab-fees": {
+  "where": "Call Brian, then go to the Key Lento boutique he names.",
+  "steps": [
+   "Get the rent from the clerk (threaten him or let him swing a bat, then take it).",
+   "Take the cash from the back room. Door code: 0420.",
+   "Deliver it to Brian's Lockup. Door code: 7700."
+  ],
+  "watch": "Two sources give the amounts differently.",
+  "prize": "Brian's Lockup, your first fence. Pay arrives in the mailbox ($600 per two sources).",
+  "also": "",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-unwanted-attention": {
+  "where": "Drive Cal's truck to Hamlet.",
+  "steps": [
+   "Climb in quietly and break into the police impound.",
+   "Take the red Phoenix.",
+   "Lose the police.",
+   "Respray it at a Pay 'n' Spray.",
+   "Deliver it to Brian's garage."
+  ],
+  "watch": "Staying quiet makes the escape easier. A car that cannot be driven fails the mission.",
+  "prize": "Police scanner app, Pay 'n' Spray. Cash is disputed ($150 or $350).",
+  "also": "Change outfits at the gun store next door to clear Heat.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-pipework": {
+  "where": "Mandy's house.",
+  "steps": [
+   "Take the plunger from the bathroom.",
+   "Plunge with R3.",
+   "Work the pipe under the sink with R2."
+  ],
+  "watch": "No combat and your dialogue choices change nothing.",
+  "prize": "Nothing new.",
+  "also": "Take the Macizo cigar box at Mandy's before you leave (one guide).",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-hey-arnold": {
+  "where": "Meet Brian at a Key Lento bar.",
+  "steps": [
+   "Drive Brian's truck and pick up Cal at the liquor store.",
+   "Chase Arnold to the radar station on Maroon Key.",
+   "Stay on him through the stunt jump over the broken bridge.",
+   "Finish on foot at the docks and choose: kill or spare him."
+  ],
+  "watch": "Use slow motion (L3 and R3) and stay in the middle of the road.",
+  "prize": "Pay is disputed ($1,200, $1,400 or nothing). Sparing Arnold reportedly pays $10,000 in Chapter 4.",
+  "also": "The $10,000 is missable if you kill him.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-island-dreams": {
+  "where": "Kenton's Island Dreams shop, Key Lento. Your map shows this as \"Work for Kenton\".",
+  "steps": [
+   "Take the boat out with the bachelor party.",
+   "Dive the trench to the shipwreck.",
+   "Find three treasures with the metal detector.",
+   "Free the diver stuck under the grate.",
+   "Deal with the shark."
+  ],
+  "watch": "Hold R1/RB to dive, X/A to surface. The detector goes red to green as you get close. The shark has no lasting effect.",
+  "prize": "$400, plus Kenton's boat, scuba gear and treasure diving.",
+  "also": "More treasure to return for later.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-feng-shui": {
+  "where": "Jason's house, with Cal.",
+  "steps": [
+   "Grab a beer.",
+   "Help Cal move the TV, table, couch and chair.",
+   "Play Tenebrae Lux and Street Trash 3."
+  ],
+  "watch": "You do not need to win either game.",
+  "prize": "Home console games (these go away most of Chapter 2). Next morning you get the call that Lucia is out.",
+  "also": "Opens the pre-release errands: clothes, flowers, necklace, haircut and groceries.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-coming-home": {
+  "where": "Lucia's call, then the prison in Hamlet.",
+  "steps": [
+   "Pick Lucia up.",
+   "Go to The Rusty Anchor.",
+   "Play pool with Mattia.",
+   "Win the fight outside and leave before the police come."
+  ],
+  "watch": "Dance when Lucia asks. Block with X/A, then counter. Decline Donnie's bathroom offer.",
+  "prize": "Lucia moves in.",
+  "also": "Do the five errands first: Lucia's clothes from Andy, a bouquet, the necklace ($475), Jason's haircut, groceries.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-buck-me": {
+  "where": "Fleeca bank, with Lucia.",
+  "steps": [
+   "Get turned down for an account.",
+   "Set up BuckMe at home.",
+   "Move your $100 into Family Savings."
+  ],
+  "watch": "Short tutorial.",
+  "prize": "BuckMe and Family Savings.",
+  "also": "Savings carry into Chapter 2, so fill them before Tourist Trap (up to $5,000).",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-clean-up-after-donnie": {
+  "where": "A fishing spot near Hamlet.",
+  "steps": [
+   "Check the tracker.",
+   "Follow the trail by boat to the shack.",
+   "Take the package from the Kingfishers.",
+   "Drop it at Donnie's trailer."
+  ],
+  "watch": "They turn hostile and more arrive by boat. Shoot early.",
+  "prize": "Cash is disputed ($600 per two sources). Donnie's trailer becomes a fence.",
+  "also": "",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-down-to-earth": {
+  "where": "Brian's office at the marina.",
+  "steps": [
+   "Pressure-wash his boat.",
+   "Fly the seaplane with Lucia to Bobcat Bay and pick up the package.",
+   "Make the drops.",
+   "Hide the leftovers in the storage room under the house before the parole officer arrives."
+  ],
+  "watch": "Land gently with L2/LT. How lethal you are at Bobcat Bay counts toward your Criminal Profile.",
+  "prize": "$500, plus up to $800 for the leftovers.",
+  "also": "The balcony meditation spot is only available in Chapter 1.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-clear-skies": {
+  "where": "Meet Donnie in Southwind, then Brian at a bar.",
+  "steps": [
+   "Take off from the water.",
+   "Fly directly above Pilot Pete's plane to hide it from radar.",
+   "Fly Donnie to the second airstrip.",
+   "Fight through the hangars against the Final Chapter gang.",
+   "Finish with a bike chase."
+  ],
+  "watch": "If Donnie dies you restart from the checkpoint. Use cover and Focus.",
+  "prize": "$1,400.",
+  "also": "",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-day-release": {
+  "where": "The Rusty Anchor, with Lucia, Mattia and Kat.",
+  "steps": [
+   "Take a speedboat to the yacht off Vice City.",
+   "Shoot champagne bottles in slow motion.",
+   "Race Mattia on jet skis.",
+   "Drive a fast car through Vice City after him."
+  ],
+  "watch": "The jet ski result does not matter. Brake into corners, or a wreck sends you back.",
+  "prize": "Relationship points. Control switches to Lucia early.",
+  "also": "Take Jason on the jet ski and hold hands for more points.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-swamped": {
+  "where": "Brian, at the Kingfishers' camp.",
+  "steps": [
+   "Fight out of the camp.",
+   "Chase the kidnapped person by helicopter, then by boat.",
+   "Pull alongside the other boat and hold the jump button to board."
+  ],
+  "watch": "Focus highlights red explosives. You must be right alongside to board.",
+  "prize": "$1,000. Afterward, tell Lucia about Brian's plans for a relationship boost.",
+  "also": "Find the Lost Drugs opens after this and is best done before Tourist Trap.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-don-gone": {
+  "where": "Donnie's trailer.",
+  "steps": [
+   "Pack his photo, clothes, fridge map and ID.",
+   "Deal with three Aviators outside.",
+   "Put the bag in his car and drive out of Key Lento.",
+   "Destroy the car."
+  ],
+  "watch": "Knock the Aviators out rather than killing them. Open the trunk before destroying the car, then burn or sink it.",
+  "prize": "$200.",
+  "also": "Take Donnie's H&L .38 from the trunk and his Aviator sunglasses from the trailer shelf. Both are gone afterward.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-recalibration": {
+  "where": "Buy a six-pack at the liquor store, then go to Cal's.",
+  "steps": [
+   "Take Cal's boat fishing.",
+   "Catch fish and grill them on his dock.",
+   "Follow Lucia when she leaves."
+  ],
+  "watch": "Fishing: L2/LT holds the rod, R2/RT casts, rotate the right stick to draw a bite. Flip the fish so it does not burn.",
+  "prize": "The fishing controls.",
+  "also": "This is your last free roam in Chapter 1. Make a manual save and fill Family Savings first.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-tourist-trap": {
+  "where": "Talk to Lucia to accept Mattia's job.",
+  "steps": [
+   "Take the bag from the Visitor Center locker.",
+   "Fight out of the building and down to the docks.",
+   "Finish as Lucia and take the boat out."
+  ],
+  "watch": "POINT OF NO RETURN. Grab weapons from the people you drop. Focus shows the dock explosives.",
+  "prize": "None listed.",
+  "also": "Do everything else in Chapter 1 first.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-home-sweet-home": {
+  "where": "Jason's house, as Lucia.",
+  "steps": [
+   "Win the fight.",
+   "Get out fast. You cannot reach the stash.",
+   "Crouch through the dark to dodge the police search.",
+   "Call Andy and sneak to her car."
+  ],
+  "watch": "Move carefully through the search.",
+  "prize": "None listed.",
+  "also": "Reach Andy's car unseen for her jacket, and take the photo by the front door on your way out.",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ },
+ "mis-1-discharge-time": {
+  "where": "Chapter 1 finale.",
+  "steps": [
+   "Defend the building, switching between Lucia and Jason.",
+   "Chase the pursuers while shooting from a vehicle."
+  ],
+  "watch": "Use Focus in the shootout.",
+  "prize": "None listed. Chapter 2 starts next.",
+  "also": "",
+  "sources": [
+   {
+    "title": "Gamertag Mythras Chapter 1 walkthrough",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-prologue-chapter-1-walkthrough"
+   },
+   {
+    "title": "RankedBoost Chapter 1 walkthrough",
+    "url": "https://rankedboost.com/gta/missions/chapter-1/"
+   }
+  ]
+ }
+}

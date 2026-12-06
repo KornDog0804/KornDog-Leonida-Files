@@ -20,6 +20,8 @@ const nameOf=id=>id&&rs.find(r=>r.id===id)?.name;
 const list=a=>a.map(card).join('')||'<p class="mute">Nothing here yet.</p>';
 const palms='<svg viewBox="0 0 400 70" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#0b0812" stroke="#0b0812"><path d="M0 70V62Q100 50 200 62T400 58V70Z"/><path d="M52 70Q60 40 54 20" fill="none" stroke-width="5"/><path d="M54 20Q30 8 18 26Q40 16 54 20Q42 0 22 4Q46 4 54 20Q62 0 84 6Q64 8 54 20Q78 12 90 30Q72 18 54 20Z"/><path d="M340 70Q330 48 338 34" fill="none" stroke-width="4"/><path d="M338 34Q320 24 310 38Q326 30 338 34Q332 18 316 20Q334 20 338 34Q348 18 364 24Q348 24 338 34Q356 28 366 42Q352 32 338 34Z"/></g></svg>';
 const stat=(n,t)=>`<div class="stat"><b>${n}</b>${t}</div>`;
+let GD={};
+const guide=(m,open)=>{const g=GD[m.id];if(!g)return '';const L=(t,v)=>v?`<p><b>${t}</b> ${esc(v)}</p>`:'';return `<details class="guide"${open?' open':''}><summary>📖 Guide: ${esc(m.name)}</summary>${L('Start:',g.where)}<ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${L('Watch out:',g.watch)}${L('Prize:',g.prize)}${L('Also:',g.also)}<p class="mute">Original summary of fan guides: ${g.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(', ')}</p></details>`};
 const group=(title,a,cls='')=>a.length?`<h2 class="${cls}">${title} (${a.length})</h2>${list(a)}`:'';
 const views={
 follow(){const c=chap||S.chapter,q=L.follow(rs,S,c),p=L.PNR[c],n=q.next;
@@ -27,9 +29,9 @@ const all=rs.filter(r=>r.file==='missions'&&r.type==='story').sort((a,b)=>a.chap
  const where=`<form id="whereform" class="card"><b>Where am I?</b><p class="mute">In the game, open <b>Brief</b> and find your current mission. Pick it here and the app ticks everything before it. Add a screenshot to save a check-in to your journal.</p><label>My current mission<select name="mission">${all.map(r=>`<option value="${r.id}"${r===cur?' selected':''}>Ch ${r.chapter}: ${esc(r.name)}${S.done[r.id]?' (done)':''}</option>`).join('')}</select></label><label>Screenshot (optional)<input type="file" name="shot" accept="image/*"></label><p><button class="on">Set my place</button></p></form>`;
  return `<h1>Follow</h1>${where}<label>Chapter<select data-ui="chap">${opts([1,2,3,4,5].map(x=>[x,'Chapter '+x]),c)}</select></label>
  <div class="card warn"><b>⚠ Point of no return: ${esc(p.mission)}</b><p class="mute">${esc(p.note)} Make a manual save first.</p></div>
- ${n?`<div class="card next"><span class="tag">Next mission · ${n.order} of ${q.story.length}</span><br><b>${esc(n.name)}</b>${n.name===p.mission?'<p>This is the point of no return. Clear everything below first.</p>':''}<div class="row"><button class="on" data-mdone="${n.id}">Done, next</button></div></div>`:'<div class="card">Every story mission here is ticked.</div>'}
+ ${n?`<div class="card next"><span class="tag">Next mission · ${n.order} of ${q.story.length}</span><br><b>${esc(n.name)}</b>${n.name===p.mission?'<p>This is the point of no return. Clear everything below first.</p>':''}${guide(n,true)}${q.story[q.story.indexOf(n)+1]?`<p class="mute">Then: ${esc(q.story[q.story.indexOf(n)+1].name)}</p>`:''}<div class="row"><button class="on" data-mdone="${n.id}">Done, next</button></div></div>`:'<div class="card">Every story mission here is ticked.</div>'}
  ${group('Grab during this mission',q.during)}${group('Do before you finish or pass this mission',q.before)}${group('Check: may already be gone',q.passed)}${group('Still open later in the chapter',q.later)}${group('Side missions',q.side)}
- <h2>Story missions</h2><p class="mute">Already further along? Find your current mission and tap "I'm on this one".</p><ol class="card">${q.story.map(m=>`<li><button class="mrow ${S.done[m.id]?'done':''}" data-mdone="${m.id}">${S.done[m.id]?'✅':'⬜'} ${esc(m.name)}</button>${m!==n&&!S.done[m.id]?`<button class="here" data-upto="${m.id}">I'm on this one</button>`:''}</li>`).join('')}</ol>
+ <h2>Story missions</h2><p class="mute">Already further along? Find your current mission and tap "I'm on this one".</p><ol class="card">${q.story.map(m=>`<li><button class="mrow ${S.done[m.id]?'done':''}" data-mdone="${m.id}">${S.done[m.id]?'✅':'⬜'} ${esc(m.name)}</button>${guide(m)}${m!==n&&!S.done[m.id]?`<button class="here" data-upto="${m.id}">I'm on this one</button>`:''}</li>`).join('')}</ol>
  <p class="mute">Missable details come from fan guides, not Rockstar, and some conflict. Check each item's note and sources.</p>`},
 home(){const p=L.progress(rs,S),m=L.missable(rs,S),fresh=rs.filter(r=>S.seen.length&&!S.seen.includes(r.id));
  const rec=L.adventure(rs,S,'Completely random',60,()=>.5);
@@ -131,7 +133,7 @@ document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target
  try{if(shot?.size)img=await shrink(shot)}catch{alert('That image could not be read; entry saved without it.')}
  S.journal.unshift({id:'j-'+Date.now(),title:v.get('title'),kind:v.get('kind'),text:v.get('text'),img,date:new Date().toLocaleDateString()});log('Journal: '+v.get('title'));await save();render()});
 try{
- const get=async n=>(await fetch(`data/${n}.json`)).json();meta=await get('manifest');
+ const get=async n=>(await fetch(`data/${n}.json`)).json();meta=await get('manifest');GD=await get('guide').catch(()=>({}));
  db=Object.fromEntries(await Promise.all(meta.files.map(async f=>[f,await get(f)])));
  rs=meta.files.flatMap(f=>db[f].map(r=>({...r,file:f})));
  const old=await dbRun('readonly',o=>o.get('state'));S=old?{...L.fresh(),...old}:L.fresh();
