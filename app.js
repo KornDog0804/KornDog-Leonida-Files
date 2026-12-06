@@ -23,7 +23,9 @@ const stat=(n,t)=>`<div class="stat"><b>${n}</b>${t}</div>`;
 const group=(title,a,cls='')=>a.length?`<h2 class="${cls}">${title} (${a.length})</h2>${list(a)}`:'';
 const views={
 follow(){const c=chap||S.chapter,q=L.follow(rs,S,c),p=L.PNR[c],n=q.next;
- return `<h1>Follow</h1><label>Chapter<select data-ui="chap">${opts([1,2,3,4,5].map(x=>[x,'Chapter '+x]),c)}</select></label>
+const all=rs.filter(r=>r.file==='missions'&&r.type==='story').sort((a,b)=>a.chapter-b.chapter||a.order-b.order),cur=all.find(r=>!S.done[r.id]);
+ const where=`<form id="whereform" class="card"><b>Where am I?</b><p class="mute">In the game, open <b>Brief</b> and find your current mission. Pick it here and the app ticks everything before it. Add a screenshot to save a check-in to your journal.</p><label>My current mission<select name="mission">${all.map(r=>`<option value="${r.id}"${r===cur?' selected':''}>Ch ${r.chapter}: ${esc(r.name)}${S.done[r.id]?' (done)':''}</option>`).join('')}</select></label><label>Screenshot (optional)<input type="file" name="shot" accept="image/*"></label><p><button class="on">Set my place</button></p></form>`;
+ return `<h1>Follow</h1>${where}<label>Chapter<select data-ui="chap">${opts([1,2,3,4,5].map(x=>[x,'Chapter '+x]),c)}</select></label>
  <div class="card warn"><b>⚠ Point of no return: ${esc(p.mission)}</b><p class="mute">${esc(p.note)} Make a manual save first.</p></div>
  ${n?`<div class="card next"><span class="tag">Next mission · ${n.order} of ${q.story.length}</span><br><b>${esc(n.name)}</b>${n.name===p.mission?'<p>This is the point of no return. Clear everything below first.</p>':''}<div class="row"><button class="on" data-mdone="${n.id}">Done, next</button></div></div>`:'<div class="card">Every story mission here is ticked.</div>'}
  ${group('Grab during this mission',q.during)}${group('Do before you finish or pass this mission',q.before)}${group('Check: may already be gone',q.passed)}${group('Still open later in the chapter',q.later)}${group('Side missions',q.side)}
@@ -118,6 +120,13 @@ document.addEventListener('change',async e=>{const t=e.target,{filter,set,ui}=t.
  else if(ui){if(ui==='mood')mood=t.value;else mins=+t.value;plan=null;render()}
  else if(t.id==='import'&&t.files[0]){try{const next=L.restore(JSON.parse(await t.files[0].text()));if(!confirm('Replace your current save with this backup?'))return;next.seen=S.seen;S=next;await save();note='Backup restored.'}catch(err){note='Import failed: '+err.message}render()}});
 document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,v=new FormData(f),shot=v.get('shot');
+ if(f.id==='whereform'){const m=rs.find(x=>x.id===v.get('mission')),early=rs.filter(x=>x.file==='missions'&&x.type==='story'&&(x.chapter<m.chapter||(x.chapter===m.chapter&&x.order<m.order)));
+  const fresh=early.filter(x=>!S.done[x.id]).length,undo=early.filter(x=>S.done[x.id]).length;
+  if(!confirm(`Set your place to "${m.name}"? This ticks ${fresh} story mission(s) before it as done.`))return;
+  early.forEach(x=>S.done[x.id]=true);S.chapter=m.chapter;S.lastMission=early.length?early.at(-1).name:S.lastMission;chap=m.chapter;
+  let img='';try{if(shot?.size)img=await shrink(shot)}catch{}
+  if(img)S.journal.unshift({id:'j-'+Date.now(),title:'Check-in: '+m.name,kind:'Discovery',text:'Current mission set to '+m.name+'.',img,date:new Date().toLocaleDateString()});
+  log('Place set: '+m.name);await save();render();scrollTo(0,0);return}
  if(f.id==='pinform'){S.pins.push({id:'pin-'+Date.now(),x:+v.get('x'),y:+v.get('y'),title:v.get('title'),kind:v.get('kind'),done:false});log('Pin: '+v.get('title'));adding=false;pinKind='';$('#pindlg').close();await save();render();return}let img='';
  try{if(shot?.size)img=await shrink(shot)}catch{alert('That image could not be read; entry saved without it.')}
  S.journal.unshift({id:'j-'+Date.now(),title:v.get('title'),kind:v.get('kind'),text:v.get('text'),img,date:new Date().toLocaleDateString()});log('Journal: '+v.get('title'));await save();render()});
