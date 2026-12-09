@@ -926,7 +926,7 @@
  {
   "id": "tre-southside-storage-garage-1010-murals",
   "name": "Southside Storage garage (1010 murals)",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6SafeCode open dataset (CC BY 4.0)",
@@ -935,13 +935,26 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "KeenGamer 1010 murals",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/"
+   },
+   {
+    "title": "Beatcop 1010 murals",
+    "url": "https://beatcopgame.com/?p=78763"
+   },
+   {
+    "title": "MeowDB 1010 murals",
+    "url": "https://meowdb.com/gta6/collectibles/1010-murals"
    }
   ],
-  "verifiedOn": "2026-12-03",
+  "verifiedOn": "2026-12-09",
   "category": "door",
   "region": "Vice City",
   "code": "1010",
-  "notes": "The dataset marks this verified. Not independently cross-checked."
+  "notes": "Missable: start the Chapter 3 Snapmatic challenge early, photograph all five 1010 murals, then use code 1010 for the Grotti 1010 Cheetah. The Cheetah is not yours until you register it.",
+  "location": "Southside Storage, SW 6th Street, southern tip of Salton, north of Slator Towing"
  },
  {
   "id": "tre-slator-towing-inc",

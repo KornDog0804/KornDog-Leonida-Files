@@ -1234,5 +1234,190 @@
   "area": "Key Lento",
   "location": "Break into a house in the south of Key Lento",
   "notes": "Another guide places an SM-69 sniper on the radio tower near Brian's lockup."
+ },
+ {
+  "id": "col-garage-pg",
+  "name": "Free garage: Port Gellhorn Station (1 spot)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Beebom garage locations",
+    "url": "https://beebom.com/gta-6-garage-locations/"
+   },
+   {
+    "title": "GTABase how to unlock garages",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6"
+   },
+   {
+    "title": "KeenGamer garage locations",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+   },
+   {
+    "title": "PowerPyx garage locations",
+    "url": "https://powerpyx.com/gta-6-all-garage-locations"
+   },
+   {
+    "title": "FinalBoss safehouses and garages",
+    "url": "https://finalboss.io/gta-6-safehouses-garages"
+   }
+  ],
+  "chapter": 2,
+  "area": "Port Gellhorn",
+  "directions": "Finish Daily Driver. It sits north of Moses' shop and west of Delights. It also opens the Vice City Real Estate app.",
+  "verifiedOn": "2026-12-09",
+  "during": "mis-2-daily-driver"
+ },
+ {
+  "id": "col-garage-tc",
+  "name": "Free garage: Thompson Court (2 spots)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Beebom garage locations",
+    "url": "https://beebom.com/gta-6-garage-locations/"
+   },
+   {
+    "title": "GTABase how to unlock garages",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6"
+   },
+   {
+    "title": "KeenGamer garage locations",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+   },
+   {
+    "title": "PowerPyx garage locations",
+    "url": "https://powerpyx.com/gta-6-all-garage-locations"
+   },
+   {
+    "title": "FinalBoss safehouses and garages",
+    "url": "https://finalboss.io/gta-6-safehouses-garages"
+   }
+  ],
+  "chapter": 4,
+  "area": "Ocean Beach",
+  "directions": "Finish Company Cars. Ocean Beach, south Vice Beach.",
+  "verifiedOn": "2026-12-09",
+  "during": "mis-4-company-cars"
+ },
+ {
+  "id": "col-garage-dt",
+  "name": "Free garage: Domestic Timbers (1 spot, Pegassi Tempesta)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "KeenGamer garage locations",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+   },
+   {
+    "title": "Gamertag Mythras secret garages",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-secret-garages-locations"
+   },
+   {
+    "title": "Alcast garages",
+    "url": "https://alcasthq.com/gta-6-garages/"
+   }
+  ],
+  "chapter": 4,
+  "area": "Balsero",
+  "directions": "Finish Randy's jobs through Delivery Day and collect the Tempesta, then follow his message to Balsero.",
+  "verifiedOn": "2026-12-09",
+  "notes": "The Chapter 4 timing comes from the post you saw; one guide calls the questline Chapter 3."
+ },
+ {
+  "id": "col-garage-ne15",
+  "name": "Free garage: NE 15th Street (2 spots)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Beebom garage locations",
+    "url": "https://beebom.com/gta-6-garage-locations/"
+   },
+   {
+    "title": "GTABase how to unlock garages",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6"
+   },
+   {
+    "title": "KeenGamer garage locations",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+   },
+   {
+    "title": "PowerPyx garage locations",
+    "url": "https://powerpyx.com/gta-6-all-garage-locations"
+   },
+   {
+    "title": "FinalBoss safehouses and garages",
+    "url": "https://finalboss.io/gta-6-safehouses-garages"
+   }
+  ],
+  "chapter": 5,
+  "area": "Stockyard",
+  "directions": "Finish Operation Savage Glory. South of the Vice Decor District.",
+  "verifiedOn": "2026-12-09",
+  "during": "mis-5-operation-savage-glory"
+ },
+ {
+  "id": "col-garage-peg",
+  "name": "Free garage: Pegassi Residences (3 spots)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Beebom garage locations",
+    "url": "https://beebom.com/gta-6-garage-locations/"
+   },
+   {
+    "title": "GTABase how to unlock garages",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6"
+   },
+   {
+    "title": "KeenGamer garage locations",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+   },
+   {
+    "title": "PowerPyx garage locations",
+    "url": "https://powerpyx.com/gta-6-all-garage-locations"
+   },
+   {
+    "title": "FinalBoss safehouses and garages",
+    "url": "https://finalboss.io/gta-6-safehouses-garages"
+   }
+  ],
+  "chapter": 5,
+  "area": "Tequesta",
+  "directions": "Finish Operation Savage Glory. Tequesta Retreat, the biggest free garage.",
+  "verifiedOn": "2026-12-09",
+  "during": "mis-5-operation-savage-glory"
+ },
+ {
+  "id": "col-garage-mcclane",
+  "name": "Free garage: McClane Garage (1 spot, post-story)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "Gamertag Mythras secret garages",
+    "url": "https://gamertagmythras.com/blog/gta-6/gta-6-secret-garages-locations"
+   },
+   {
+    "title": "Social media post screenshot (unnamed guide)",
+    "url": null
+   }
+  ],
+  "chapter": 5,
+  "area": "Hamlet",
+  "directions": "After the story, open the garage through the Big Shots job. East Hamlet.",
+  "notes": "Reported to hold Jason's '70 Ganado. Only one guide plus the post you saw; not confirmed."
+ },
+ {
+  "id": "col-garage-note",
+  "name": "Garage count and the Little Boxes trophy",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTABase how to unlock garages",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6"
+   }
+  ],
+  "chapter": 1,
+  "directions": "Guides list 4 or more free story garages. GTABase says the free ones do not count toward the Little Boxes trophy.",
+  "notes": "Counts differ: the post says 8 free garages and 12 spots; guides disagree on how to count them."
  }
 ]
