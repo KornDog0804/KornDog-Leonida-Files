@@ -41,3 +41,10 @@ Other facts are written in original words with a source link on each record.
 
 ## Follow mode
 Chapter-by-chapter next mission, linked missables (`during` / `before` mission ids in `data/collectibles.json`), points of no return, and area markers (poster label positions, not exact spots).
+
+## Google Play (Trusted Web Activity)
+1. Deploy this branch to Netlify and confirm https://korndog-leonida-files.netlify.app/manifest.webmanifest loads.
+2. Package it at https://www.pwabuilder.com (enter the site URL, choose Android, Google Play). Keep the signing key it gives you; every update needs it.
+3. In Play Console, copy the app signing SHA-256 (Setup > App signing). Create `.well-known/assetlinks.json` with your package name and that fingerprint. netlify.toml already serves it as JSON.
+4. Privacy policy URL for the store listing: https://korndog-leonida-files.netlify.app/privacy.html
+5. Data safety form: no data collected, no data shared.

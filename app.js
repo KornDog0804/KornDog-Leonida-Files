@@ -61,10 +61,20 @@ more(){return `<h1>More</h1>
  <div class="card"><b>Field journal</b><form id="jform"><label>Title<input name="title" required></label><label>Type<select name="kind">${opts(['Discovery','Safe code','Custom location','NPC encounter','Scenic spot','Unusual event','Mystery to solve','Song heard'].map(x=>[x,x]),'Discovery')}</select></label><label>Notes<textarea name="text"></textarea></label><label>Screenshot (optional)<input type="file" name="shot" accept="image/*"></label><p><button class="on">Add entry</button></p></form>
  ${S.journal.map(j=>`<div class="card"><span class="tag">${esc(j.kind)} ${esc(j.date)}</span><br><b>${esc(j.title)}</b><p>${esc(j.text)}</p>${/^data:image\//.test(j.img||'')?`<img src="${esc(j.img)}" alt="">`:''}<br><button data-del="${esc(j.id)}">Delete</button></div>`).join('')}</div>
  <div class="card"><b>Backup</b><p class="mute">Your save lives only on this device. Export often. Importing replaces the current save, and old v1 backups work.</p><div class="row"><button data-act="export">Export everything</button><label class="btn">Import backup<input id="import" type="file" accept=".json,application/json" hidden></label></div><p>${esc(note)}</p></div>
- <p class="mute">Unofficial fan companion. Not affiliated with Rockstar Games. Database ${esc(meta.version)}: ${rs.length} records. Safe code data includes the <a href="https://gta6safecode.com/" target="_blank" rel="noopener">GTA6SafeCode</a> dataset (CC BY 4.0), summarised and regrouped here.</p>`}
+ <p class="mute"><a href="privacy.html">Privacy policy</a></p><p class="mute">Unofficial fan companion. Not affiliated with Rockstar Games. Database ${esc(meta.version)}: ${rs.length} records. Safe code data includes the <a href="https://gta6safecode.com/" target="_blank" rel="noopener">GTA6SafeCode</a> dataset (CC BY 4.0), summarised and regrouped here.</p>`}
 };
+// Built-in schematic: an original diagram, not Rockstar artwork. Dots sit at the area-label positions in M.AREAS.
+function schematic(){
+ const marks=Object.entries(M.AREAS).map(([n,[x,y]])=>[n,x,y,L.inArea(rs,S,n).length]);
+ const names=new Map(db.locations.map(l=>[l.name,l.region])),sums={};
+ for(const [n,x,y] of marks){const g=names.get(n);if(!g)continue;const a=sums[g]||(sums[g]=[0,0,0]);a[0]+=x;a[1]+=y;a[2]++}
+ const labels=Object.entries(sums).map(([g,[x,y,k]])=>`<span class="rlabel" style="left:${x/k*100}%;top:${y/k*100}%">${esc(g)}</span>`).join('');
+ return `<p class="mute">Tap a marker to list what is still open there. Numbers are open items in that area, not exact spots.</p>
+ <div id="schem" style="aspect-ratio:${M.POSTER}" role="group" aria-label="Schematic map of Leonida"><svg class="land" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter></defs><g filter="url(#soft)" fill="#5be3b0" fill-opacity=".16">${marks.map(([,x,y])=>`<ellipse cx="${(x*100).toFixed(1)}" cy="${(y*100).toFixed(1)}" rx="5.2" ry="${(5.2/M.POSTER).toFixed(1)}"/>`).join('')}</g></svg>${labels}${marks.map(([n,x,y,k])=>`<button class="area ${k?'':'dot'} ${n===area?'sel':''}" style="left:${x*100}%;top:${y*100}%" data-area="${esc(n)}" title="${esc(n)}" aria-label="${esc(n)}: ${k} open">${k||''}</button>`).join('')}</div>
+ <div id="arealist">${area?`<h2>${esc(area)}</h2>${list(L.inArea(rs,S,area))}`:''}</div>
+ <details class="card"><summary>Want exact pins? Add your own map</summary><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone and is never uploaded.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></details>`}
 function atlas(){
- if(!mapURL)return `<div class="card"><b>Add your map</b><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></div>`;
+ if(!mapURL)return schematic();
  const shown=S.pins.filter(p=>!pinKind||p.kind===pinKind);
  const marks=showAreas&&posterOK?Object.entries(M.AREAS).map(([n,[x,y]])=>[n,x,y,L.inArea(rs,S,n).length]).filter(a=>a[3]):[];
  return `<div class="row"><button data-act="areas" class="${showAreas?'on':''}">Area markers</button><button data-act="addpin" class="${adding?'on':''}">${adding?'Tap the map…':'+ Pin'}</button><button data-act="zin" aria-label="Zoom in">＋</button><button data-act="zout" aria-label="Zoom out">－</button><label class="btn">Change map<input id="mapfile" type="file" accept="image/*" hidden></label></div>
@@ -143,6 +153,6 @@ try{
  await save();
  const pic=await dbRun('readonly',o=>o.get('map'));if(pic){mapURL=URL.createObjectURL(pic);await shape(pic).catch(()=>{})}
  $('#pinkind').innerHTML=opts(M.KINDS.map(k=>[k,k]),'Other');
- navigator.storage?.persist?.();render();
+ navigator.storage?.persist?.();{const q=new URLSearchParams(location.search).get('tab');if(q&&Object.hasOwn(views,q))tab=q}render();
 }catch(err){$('#view').textContent='Could not load: '+err.message}
 if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').then(reg=>{const offer=w=>{$('#update').hidden=false;$('#reload').onclick=()=>w.postMessage('skip')};if(reg.waiting&&had)offer(reg.waiting);reg.onupdatefound=()=>{const w=reg.installing;w.onstatechange=()=>{if(w.state==='installed'&&had)offer(w)}}});let r=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!r){r=true;location.reload()}})}
