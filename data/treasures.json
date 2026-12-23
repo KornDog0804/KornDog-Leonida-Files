@@ -2072,13 +2072,17 @@
    {
     "title": "GTA6SafeCode",
     "url": "https://gta6safecode.com/"
+   },
+   {
+    "title": "Your screenshots or brief (unchecked lead)",
+    "url": null
    }
   ],
   "verifiedOn": "2026-12-03",
   "category": "safe",
   "region": "Vice City",
   "code": "Random",
-  "notes": "Dataset marks this reported only."
+  "notes": "Dataset marks this reported only. Unverified, from a video screenshot of the in-game map: large bank with marked bills, a robbery target once you have a dye pack jammer."
  },
  {
   "id": "tre-lombank-downtown",
