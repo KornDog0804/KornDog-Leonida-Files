@@ -545,5 +545,25 @@
   "region": "Leonida Keys",
   "area": "Key Lento",
   "location": "Driveway behind the Key Lento police station"
+ },
+ {
+  "id": "veh-emancipator-stallion",
+  "name": "Classique Emancipator Stallion",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Rare Thief bulletproof cars",
+    "url": "https://rarethief.com/gta-vi-bulletproof-cars-guide/"
+   },
+   {
+    "title": "KeenGamer bulletproof cars",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-bulletproof-car-locations-and-how-to-get-them/"
+   }
+  ],
+  "verifiedOn": "2026-12-22",
+  "type": "muscle",
+  "location": "Wooden garage just west of Ambrosia, toward Frogswater (code 120113)",
+  "rewards": "Bulletproof windows and tires; registration $10,650",
+  "notes": "No tracker. Not indestructible. You get the car, not the garage. A social post says it has nitrous installed (unconfirmed)."
  }
 ]

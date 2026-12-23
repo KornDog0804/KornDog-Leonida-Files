@@ -2397,17 +2397,27 @@
  {
   "id": "tre-garage-west-of-ambrosia",
   "name": "Garage west of Ambrosia",
-  "status": "community",
+  "status": "verified",
   "sources": [
    {
     "title": "GTAScoop safe codes",
     "url": "https://gtascoop.com/guides/gta-6-safe-codes/"
+   },
+   {
+    "title": "Rare Thief garage codes",
+    "url": "https://rarethief.com/gta-vi-garage-codes-guide/"
+   },
+   {
+    "title": "KeenGamer bulletproof cars",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-bulletproof-car-locations-and-how-to-get-them/"
    }
   ],
-  "verifiedOn": "2026-12-04",
+  "verifiedOn": "2026-12-22",
   "code": "120113",
   "category": "door",
-  "notes": "Kelly County"
+  "notes": "Kelly County",
+  "directions": "Keypad on the wooden garage between Ambrosia and Frogswater. You can skip the prison escape tunnel clue and enter the code directly.",
+  "rewards": "Classique Emancipator Stallion"
  },
  {
   "id": "tre-frampton-islands-bunker",
@@ -2469,5 +2479,27 @@
   "location": "Keyline Painters, Key Lento",
   "code": "5035",
   "notes": "Conflict: MetaForge reports 9946 for the paint shop office, and another guide says this code changes between saves."
+ },
+ {
+  "id": "tre-kamar-devon-community-center",
+  "name": "Kamar Devon Community Center (PTT Youngin$ stash)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA6 House community center robbery",
+    "url": "https://gta6.house/guides/gta-6-kamar-devon-community-center-robbery"
+   },
+   {
+    "title": "Nerds Chalk community center",
+    "url": "https://nerdschalk.com/clear-community-center-gta-6"
+   }
+  ],
+  "verifiedOn": "2026-12-22",
+  "category": "stash",
+  "region": "Vice City",
+  "location": "Southside, south of the airport (VCIA)",
+  "directions": "Shows as a Robbery Opportunity from Boobie's tip. Quiet way: gap in the low south wall, then the side door. K17 is in a gun case on the kitchen counter; the watch is by the monitors.",
+  "rewards": "PTT Youngin$ K17 pistol, Novak Laurent Argonaut watch, cash and sellable goods",
+  "notes": "Armed gang members on site."
  }
 ]
