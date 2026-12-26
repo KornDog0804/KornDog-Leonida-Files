@@ -18,3 +18,8 @@ test('guide covers chapter 1 and points at real missions',()=>{const G=JSON.pars
 test('story missions sort into one run',()=>{const a=rs.filter(r=>r.file==='missions'&&r.type==='story');assert.ok(a.every(r=>r.chapter>=1&&r.chapter<=5&&Number.isFinite(r.order)))});
 test('follow mode: next mission and its items',()=>{const s=L.fresh();let q=L.follow(rs,s,1);assert.equal(q.next.name,'Prologue');assert.ok(q.during.some(r=>r.id==='col-jetski'));s.done[q.next.id]=true;q=L.follow(rs,s,1);assert.equal(q.next.name,'Gone Fishing');assert.ok(q.passed.some(r=>r.id==='col-jetski'));for(const c of[1,2,3,4,5])assert.ok(L.follow(rs,s,c).story.some(m=>m.name===L.PNR[c].mission))});
 test('mission links and areas point at real things',async()=>{const M=await import('../mapview.js');for(const r of db.collectibles){for(const k of['during','before'])if(r[k])assert.ok(db.missions.some(m=>m.id===r[k]&&m.chapter===r.chapter),r.id);if(r.area)assert.ok(M.AREAS[r.area],r.id+' '+r.area)}});
+test('photo guide lists open areas closest first with a direction',()=>{
+ const items=[{id:'a',file:'collectibles',area:'East',status:'verified'},{id:'b',file:'collectibles',area:'North',status:'verified'}];
+ const n=L.nearest(items,L.fresh(),{East:[.9,.5],North:[.5,.4],Empty:[.5,.5]},[.5,.5],1);
+ assert.deepEqual(n.map(a=>[a.name,a.dir]),[['North','north'],['East','east']]);
+});

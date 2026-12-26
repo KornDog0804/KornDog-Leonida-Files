@@ -53,6 +53,13 @@ export function validate(db){
  }
  return errs;
 }
+// Photo guide: areas with open items, closest first. Points are fractions of the poster map.
+export function nearest(rs,s,areas,from,aspect,count=4){
+ const dirs=['east','southeast','south','southwest','west','northwest','north','northeast'];
+ return Object.entries(areas).map(([name,[x,y]])=>{const dx=(x-from[0])*aspect,dy=y-from[1],d=Math.hypot(dx,dy);
+  return{name,d,dir:d<.02?'right here':dirs[(Math.round(Math.atan2(dy,dx)/(Math.PI/4))+8)%8],items:inArea(rs,s,name)}})
+ .filter(a=>a.items.length).sort((a,b)=>a.d-b.d).slice(0,count);
+}
 // Follow mode. Reported points of no return; guides disagree on some details, so each says what to watch.
 export const PNR={1:{mission:'Tourist Trap',note:'Jason\'s house and carried cash are lost. One source says the house goes at Recalibration, so clear it before then.'},2:{mission:'Checking Out',note:'The Starlet Motel is lost. Reported to need $15,000 and the other main jobs.'},3:{mission:'The Cartel Heist',note:'The Bayside apartment is lost.'},4:{mission:'Sunset',note:'Reported to close free roam for most of Chapter 5.'},5:{mission:'Protective Custody',note:'Choosing Proceed leads into the ending.'}};
 export function follow(rs,s,chapter){

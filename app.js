@@ -2,7 +2,7 @@ import * as L from './logic.js';
 import * as M from './mapview.js';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAMES={treasures:'Riches & codes',vehicles:'Garage',missions:'Missions',collectibles:'Collectibles & missables',eastereggs:'Mysteries',activities:'Activities',trophies:'Trophies',radio:'Radio',tips:'Gameplay tips',locations:'Places',regions:'Regions'};
-let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='',mapURL='',adding=false,pinKind='',zoomer=null,chap=0,area='',showAreas=true,posterOK=false;
+let rs=[],S,db,meta,tab='home',F={},limit=30,plan=null,mood='Treasure hunting',mins=60,open=new Set(),note='',mapURL='',adding=false,pinKind='',zoomer=null,chap=0,area='',showAreas=true,posterOK=false,shot='',here=null,locating=false;
 // IndexedDB: one record holds the whole save, including compressed screenshots.
 const idb=()=>new Promise((ok,no)=>{const q=indexedDB.open('leonida',1);q.onupgradeneeded=()=>q.result.createObjectStore('save');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
 const dbRun=async(mode,fn)=>{const d=await idb();return new Promise((ok,no)=>{const t=d.transaction('save',mode),q=fn(t.objectStore('save'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)})};
@@ -44,7 +44,7 @@ home(){const p=L.progress(rs,S),m=L.missable(rs,S),fresh=rs.filter(r=>S.seen.len
  <h2>Try next</h2>${list(rec)}
  ${fresh.length?`<h2>Newly added (${fresh.length})</h2>${list(fresh.slice(0,10))}<button data-act="seen">Mark as seen</button>`:''}
  <h2>Recent activity</h2><div class="card mute">${S.recent.map(r=>esc(r.text)+' · '+esc(r.at)).join('<br>')||'Nothing yet.'}</div>`},
-map(){return `<h1>Atlas</h1>${atlas()}
+map(){return `<h1>Atlas</h1>${finder()}${atlas()}
  <label>I am currently in<select data-set="region">${opts(db.regions.map(r=>[r.name,r.name]),S.region)}</select></label>
  ${db.regions.map(g=>{const here=rs.filter(r=>r.region===g.name&&L.TRACKED.includes(r.file)&&L.statusOf(r,S)!=='disproven'),d=here.filter(r=>S.done[r.id]).length,places=db.locations.filter(l=>l.region===g.name).map(l=>l.name);
  return `<div class="card"><b>${esc(g.name)}</b> ${g.name===S.region?'📍':''}<br><span class="mute">${d}/${here.length} done${places.length?' · '+esc(places.join(', ')):''}</span><progress max="${here.length||1}" value="${d}"></progress><button data-region="${esc(g.name)}">Explore</button></div>`}).join('')}`},
@@ -63,12 +63,20 @@ more(){return `<h1>More</h1>
  <div class="card"><b>Backup</b><p class="mute">Your save lives only on this device. Export often. Importing replaces the current save, and old v1 backups work.</p><div class="row"><button data-act="export">Export everything</button><label class="btn">Import backup<input id="import" type="file" accept=".json,application/json" hidden></label></div><p>${esc(note)}</p></div>
  <p class="mute">Unofficial fan companion. Not affiliated with Rockstar Games. Database ${esc(meta.version)}: ${rs.length} records. Safe code data includes the <a href="https://gta6safecode.com/" target="_blank" rel="noopener">GTA6SafeCode</a> dataset (CC BY 4.0), summarised and regrouped here.</p>`}
 };
+// Photo guide. The photo stays in memory only; nothing is uploaded or saved.
+function finder(){
+ const near=here?L.nearest(rs,S,M.AREAS,here,M.POSTER):[];
+ return `<div class="card" id="finder"><b>Find me on the map</b><p class="mute">Take a photo of your PS5 map, then show the app the same spot.</p>
+ <div class="row"><label class="btn">${shot?'New photo':'Take or choose photo'}<input id="shotfile" type="file" accept="image/*" hidden></label>${mapURL&&posterOK?`<button data-act="locate" class="${locating?'on':''}">${locating?'Now tap your spot on the map below':'Tap my spot on the map'}</button>`:''}</div>
+ ${shot?`<img src="${shot}" alt="Your photo of the PS5 map">`:''}
+ <label>Or pick the area name you see<select data-ui="here">${opts(Object.keys(M.AREAS).sort().map(n=>[n,n]),'','Choose an area')}</select></label>
+ ${here?`<h2>Closest to you</h2>${near.map(a=>`<p><b>${esc(a.name)}</b> <span class="tag">${a.dir}</span><br><span class="mute">${esc(a.items.slice(0,3).map(r=>r.name).join(', '))}${a.items.length>3?' +'+(a.items.length-3)+' more':''}</span><br><button data-area="${esc(a.name)}">Show these</button></p>`).join('')||'<p class="mute">Nothing open nearby.</p>'}<p class="mute">Directions are approximate, to the area and not the exact spot.</p>`:''}</div>`}
 function atlas(){
- if(!mapURL)return `<div class="card"><b>Add your map</b><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></div>`;
+ if(!mapURL)return `<div class="card"><b>Add your map</b><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></div><div id="arealist">${area?`<h2>${esc(area)}</h2>${list(L.inArea(rs,S,area))}`:''}</div>`;
  const shown=S.pins.filter(p=>!pinKind||p.kind===pinKind);
  const marks=showAreas&&posterOK?Object.entries(M.AREAS).map(([n,[x,y]])=>[n,x,y,L.inArea(rs,S,n).length]).filter(a=>a[3]):[];
  return `<div class="row"><button data-act="areas" class="${showAreas?'on':''}">Area markers</button><button data-act="addpin" class="${adding?'on':''}">${adding?'Tap the map…':'+ Pin'}</button><button data-act="zin" aria-label="Zoom in">＋</button><button data-act="zout" aria-label="Zoom out">－</button><label class="btn">Change map<input id="mapfile" type="file" accept="image/*" hidden></label></div>
- <div id="mapbox"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}${marks.map(([n,x,y,k])=>`<button class="area" style="left:${x*100}%;top:${y*100}%" data-area="${esc(n)}" aria-label="${esc(n)}: ${k} open">${k}</button>`).join('')}</div></div>
+ <div id="mapbox" class="${locating?'locating':''}"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}${marks.map(([n,x,y,k])=>`<button class="area" style="left:${x*100}%;top:${y*100}%" data-area="${esc(n)}" aria-label="${esc(n)}: ${k} open">${k}</button>`).join('')}</div></div>
  ${showAreas&&!posterOK?'<p class="mute">Area markers need the full Leonida poster map; this image has a different shape.</p>':''}
  ${marks.length?'<p class="mute">Blue numbers are open items in an area, not exact spots. Tap one.</p>':''}
  <div id="arealist">${area?`<h2>${esc(area)}</h2>${list(L.inArea(rs,S,area))}`:''}</div>
@@ -76,7 +84,7 @@ function atlas(){
  ${shown.map(p=>`<div class="card" id="p-${esc(p.id)}"><b>${p.done?'✅ ':''}${esc(p.title)}</b> <span class="tag">${esc(p.kind)}</span><div class="row"><button data-pindone="${esc(p.id)}">${p.done?'Not done':'Done'}</button><button data-pindel="${esc(p.id)}">Delete</button></div></div>`).join('')||'<p class="mute">No pins yet. Tap + Pin, then tap the spot.</p>'}`}
 function results(){const a=L.filter(rs,S,F);return `<p class="mute">${a.length} results</p>${list(a.slice(0,limit))}${a.length>limit?'<button data-act="more">Show more</button>':''}`}
 function render(){$('#view').innerHTML=views[tab]();zoomer=null;
- if(tab==='map'&&mapURL)zoomer=M.mount($('#mapbox'),mapURL,S.pins,(x,y)=>{if(!adding)return;$('#pinx').value=x;$('#piny').value=y;$('#pinform').reset();$('#pinx').value=x;$('#piny').value=y;$('#pindlg').showModal()});$('#nav').innerHTML=[['home','Home'],['follow','Follow'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
+ if(tab==='map'&&mapURL)zoomer=M.mount($('#mapbox'),mapURL,S.pins,(x,y)=>{if(locating){locating=false;here=[x,y];const k=scrollY;render();scrollTo(0,k);$('#finder').scrollIntoView();return}if(!adding)return;$('#pinx').value=x;$('#piny').value=y;$('#pinform').reset();$('#pinx').value=x;$('#piny').value=y;$('#pindlg').showModal()});$('#nav').innerHTML=[['home','Home'],['follow','Follow'],['map','Map'],['discover','Discover'],['progress','Progress'],['more','More']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${t}</button>`).join('')}
 function go(t){tab=t;limit=30;render();scrollTo(0,0)}
 const shape=async f=>{const b=await createImageBitmap(f);posterOK=Math.abs(b.width/b.height-M.POSTER)<.015;b.close()};
 const shrink=async file=>{const b=await createImageBitmap(file),k=Math.min(1,1280/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.75)};
@@ -91,7 +99,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,summary')
  if(pin){document.getElementById('p-'+pin)?.scrollIntoView({block:'center'});return}
  if(pindone){const p=S.pins.find(p=>p.id===pindone);p.done=!p.done;save();const y=scrollY;render();scrollTo(0,y);return}
  if(pindel){if(confirm('Delete this pin?')){S.pins=S.pins.filter(p=>p.id!==pindel);save();render()}return}
- if(act==='addpin'){adding=!adding;render();return}
+ if(act==='locate'){locating=!locating;adding=false;redraw();if(locating)$('#mapbox').scrollIntoView();return}
+ if(act==='addpin'){adding=!adding;locating=false;render();return}
  if(act==='zin'||act==='zout'){zoomer?.zoom(act==='zin'?1.5:1/1.5);return}
  if(act==='pincancel'){$('#pindlg').close();return}
  if(t)return go(t);
@@ -118,6 +127,8 @@ document.addEventListener('change',async e=>{const t=e.target,{filter,set,ui}=t.
  else if(set){S[set]=set==='chapter'?+t.value:set==='official'&&t.value!==''?Math.min(100,Math.max(0,+t.value)):t.value;plan=null;save();if(set!=='lastMission')render()}
  else if(ui==='chap'){chap=+t.value;render()}
  else if(ui==='pins'){pinKind=t.value;render()}
+ else if(ui==='here'&&t.value){here=M.AREAS[t.value];locating=false;render();$('#finder').scrollIntoView()}
+ else if(t.id==='shotfile'&&t.files[0]){if(shot)URL.revokeObjectURL(shot);shot=URL.createObjectURL(t.files[0]);here=null;render()}
  else if(t.id==='mapfile'&&t.files[0]){const f=t.files[0];try{(await createImageBitmap(f)).close();await dbRun('readwrite',o=>o.put(f,'map'));if(mapURL)URL.revokeObjectURL(mapURL);mapURL=URL.createObjectURL(f);await shape(f);render()}catch{alert('Could not open or store that image. Try the smaller (non-print) map.')}}
  else if(ui){if(ui==='mood')mood=t.value;else mins=+t.value;plan=null;render()}
  else if(t.id==='import'&&t.files[0]){try{const next=L.restore(JSON.parse(await t.files[0].text()));if(!confirm('Replace your current save with this backup?'))return;next.seen=S.seen;S=next;await save();note='Backup restored.'}catch(err){note='Import failed: '+err.message}render()}});
