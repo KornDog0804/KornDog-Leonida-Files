@@ -1208,32 +1208,50 @@
  },
  {
   "id": "col-kl-shotgun",
-  "name": "Unique shotgun variant",
-  "status": "community",
+  "name": "Unpacked Comshot 12 shotgun (unique)",
+  "status": "verified",
   "sources": [
    {
     "title": "GTA6Bugs Key Lento map",
     "url": "https://gta6bugs.com/map/key-lento"
+   },
+   {
+    "title": "HeistAtlas legendary weapons",
+    "url": "https://heistatlas.com/en/guide/weapons/legendary/"
+   },
+   {
+    "title": "Space4Games unique weapons",
+    "url": "https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/"
    }
   ],
   "region": "Leonida Keys",
   "area": "Key Lento",
-  "location": "A house on the northwest coast of Key Lento"
+  "location": "Stilt house on the northwest coast of Key Lento, behind the upstairs en-suite door",
+  "verifiedOn": "2026-12-26"
  },
  {
   "id": "col-kl-sniper",
-  "name": "SMS 1 sniper rifle",
-  "status": "community",
+  "name": "Gun Nut SMS-01 sniper rifle (unique)",
+  "status": "verified",
   "sources": [
    {
     "title": "The Big Lead collectibles",
     "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+   },
+   {
+    "title": "HeistAtlas legendary weapons",
+    "url": "https://heistatlas.com/en/guide/weapons/legendary/"
+   },
+   {
+    "title": "GTA BOOM Chapter 1 weapons",
+    "url": "https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1"
    }
   ],
   "region": "Leonida Keys",
   "area": "Key Lento",
-  "location": "Break into a house in the south of Key Lento",
-  "notes": "Another guide places an SM-69 sniper on the radio tower near Brian's lockup."
+  "location": "Kitchen counter of a stilted beach house on Surfside Dr, south Key Lento. Owner is home and armed.",
+  "notes": "Another guide places an SM-69 sniper on the radio tower near Brian's lockup.",
+  "verifiedOn": "2026-12-26"
  },
  {
   "id": "col-garage-pg",
@@ -1419,5 +1437,267 @@
   "chapter": 1,
   "directions": "Guides list 4 or more free story garages. GTABase says the free ones do not count toward the Little Boxes trophy.",
   "notes": "Counts differ: the post says 8 free garages and 12 spots; guides disagree on how to count them."
+ },
+ {
+  "id": "col-boost-ufo",
+  "name": "Permanent boost: UFO abduction (Health, Stamina, Focus)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Late at night, go alone to the flashing abandoned car near the Starlet Motel, follow the trail, sleep for the dream, then free the alien at the lab south of Hamlet.",
+  "chapter": 2,
+  "notes": "Guides disagree on whether both characters get it.",
+  "area": "Hamlet"
+ },
+ {
+  "id": "col-boost-satan",
+  "name": "Permanent boost: Circles of Hell (Health)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Red-lit garage in north Port Gellhorn at night. Ride with the metalheads and beat Satan.",
+  "chapter": 2,
+  "rewards": "Hellspawn Comshot 12, Circles of Hell top, tattoo",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-boost-drug",
+  "name": "Permanent boost: Experimental drug (Health)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Mill Station Radar Base lab in Grassrivers. Use the drug by the exam chair.",
+  "notes": "Guarded. One source says there is only one dose, so pick your character first.",
+  "area": "Grassrivers"
+ },
+ {
+  "id": "col-boost-flush",
+  "name": "Permanent boost: The Final Flush (Stamina)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Scan a #NOFLUSHERS poster with WAiNK, reply TRUTH, meet Dr. Merle at Frank's Waffles in Tequesta. After flushing him, step into the chamber yourself.",
+  "missable": true,
+  "notes": "Guides disagree on whether both characters can get it.",
+  "area": "Corsair Key"
+ },
+ {
+  "id": "col-boost-strawberry",
+  "name": "Permanent boost: Kyle's mutated strawberry (Stamina)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Pilot wanted flyer at the Starlet Motel, finish Collect Chemicals for Kyle, then choose Eat.",
+  "chapter": 2,
+  "missable": true,
+  "notes": "MetaForge says Lucia only."
+ },
+ {
+  "id": "col-boost-mushroom",
+  "name": "Permanent boost: Mushroom trip (Stamina)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Open shipping container at the camp on Lake Tallaloko, north of Millport. Use the ??? item and finish the course. Giving up gets nothing.",
+  "rewards": "Mind Maze tattoo",
+  "area": "Lake Tallaloko"
+ },
+ {
+  "id": "col-boost-rumba",
+  "name": "Permanent boost: Project Rumba (Focus)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Finish President Russo's Bunkers, then sit through the program at the IAA Black Site. Save before the puzzle.",
+  "chapter": 3,
+  "rewards": "Brainwasher 1922, Brainwash tattoo"
+ },
+ {
+  "id": "col-boost-iguana",
+  "name": "Permanent boost: Iguana shooting contest (Focus)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Random encounter in the woods east of Port Gellhorn. Take the ecologists' wager.",
+  "chapter": 2,
+  "notes": "Guides disagree on the stake ($250 or $1,000) and whether you must win.",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "col-boost-shirley",
+  "name": "Permanent boost: Shirley's rum (Focus)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "MetaForge permanent upgrades",
+    "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "directions": "Jason: take a bottle from Three Sheets Liquor in Key Lento to Shirley.",
+  "chapter": 1,
+  "missable": true,
+  "before": "mis-1-tourist-trap",
+  "notes": "Guides disagree on whether this boost is permanent.",
+  "area": "Key Lento"
+ },
+ {
+  "id": "col-boost-merman",
+  "name": "Permanent boost: The Merman (Focus)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "Magic Game World merman",
+    "url": "https://www.magicgameworld.com/gta-6-merman-location-guide-find-the-island-and-get-the-focus-boost/"
+   },
+   {
+    "title": "GTA6 House merman",
+    "url": "https://gta6.house/library/characters/merman"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Small island in the Shoeless Keys west of Key Lento, by boat or jet ski. Spray his tail when he asks.",
+  "notes": "Mostly reported as +3% Focus; one report says there is no reward.",
+  "area": "Shoeless Keys"
+ },
+ {
+  "id": "col-boost-bret",
+  "name": "Permanent boost: Bret's last target deck (Focus)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Playbook stat boosts",
+    "url": "https://gtaplaybook.com/gta6/answers/permanent-stat-boosts/"
+   }
+  ],
+  "directions": "Jason only. Sell Bret his last deck: cottontail rabbit, silver coyote, albino caiman.",
+  "notes": "One checked source. Deck numbering differs between lists."
+ },
+ {
+  "id": "col-boost-meditation",
+  "name": "Permanent boost: All meditation spots (Focus)",
+  "status": "community",
+  "sources": [
+   {
+    "title": "GTA Playbook stat boosts",
+    "url": "https://gtaplaybook.com/gta6/answers/permanent-stat-boosts/"
+   },
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   }
+  ],
+  "directions": "Finish the full set with both characters, ending together on Mount Kalaga.",
+  "notes": "Newer claim, and guides count the spots differently.",
+  "area": "Mount Kalaga"
+ },
+ {
+  "id": "col-boost-rodgers",
+  "name": "Permanent boost: Rodgers Ranch golds (Focus)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   },
+   {
+    "title": "GTA Playbook stat boosts",
+    "url": "https://gtaplaybook.com/gta6/answers/permanent-stat-boosts/"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Gold on every course at Rodgers Ranch."
+ },
+ {
+  "id": "col-boost-griffin",
+  "name": "Permanent boost: Griffin Range golds (Focus)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "GTA Culture stat upgrades",
+    "url": "https://gtaculture.com/guides/gta-6-permanent-stat-upgrades"
+   },
+   {
+    "title": "GTA Playbook stat boosts",
+    "url": "https://gtaplaybook.com/gta6/answers/permanent-stat-boosts/"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "directions": "Gold on every course at Griffin Shooting Range."
  }
 ]

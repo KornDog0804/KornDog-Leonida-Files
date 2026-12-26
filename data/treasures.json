@@ -2417,7 +2417,8 @@
   "category": "door",
   "notes": "Kelly County",
   "directions": "Keypad on the wooden garage between Ambrosia and Frogswater. You can skip the prison escape tunnel clue and enter the code directly.",
-  "rewards": "Classique Emancipator Stallion"
+  "rewards": "Classique Emancipator Stallion",
+  "area": "Frogswater"
  },
  {
   "id": "tre-frampton-islands-bunker",
@@ -2500,6 +2501,7 @@
   "location": "Southside, south of the airport (VCIA)",
   "directions": "Shows as a Robbery Opportunity from Boobie's tip. Quiet way: gap in the low south wall, then the side door. K17 is in a gun case on the kitchen counter; the watch is by the monitors.",
   "rewards": "PTT Youngin$ K17 pistol, Novak Laurent Argonaut watch, cash and sellable goods",
-  "notes": "Armed gang members on site."
+  "notes": "Armed gang members on site.",
+  "area": "Southside"
  }
 ]

@@ -564,6 +564,28 @@
   "type": "muscle",
   "location": "Wooden garage just west of Ambrosia, toward Frogswater (code 120113)",
   "rewards": "Bulletproof windows and tires; registration $10,650",
-  "notes": "No tracker. Not indestructible. You get the car, not the garage. A social post says it has nitrous installed (unconfirmed)."
+  "notes": "No tracker. Not indestructible. You get the car, not the garage. A social post says it has nitrous installed (unconfirmed).",
+  "area": "Frogswater"
+ },
+ {
+  "id": "veh-benefactor-gilded-dubsta",
+  "name": "Benefactor Gilded Dubsta (gold G-Wagon)",
+  "status": "verified",
+  "sources": [
+   {
+    "title": "KeenGamer golden cars",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/"
+   },
+   {
+    "title": "MetaForge gold cars",
+    "url": "https://metaforge.app/gta-6/gta-6-gold-cars-locations"
+   }
+  ],
+  "verifiedOn": "2026-12-26",
+  "type": "suv",
+  "location": "Mansion garage, western side of Starfish Island",
+  "rewards": "Registration $20,750 (one source)",
+  "notes": "Needs the Key Cloner. Has a standard tracker and guards are reported. A social post claiming no security and a $2M value is wrong or unsupported.",
+  "area": "Waxman Island"
  }
 ]
