@@ -70,13 +70,13 @@ function finder(){
  <div class="row"><label class="btn">${shot?'New photo':'Take or choose photo'}<input id="shotfile" type="file" accept="image/*" hidden></label>${mapURL&&posterOK?`<button data-act="locate" class="${locating?'on':''}">${locating?'Now tap your spot on the map below':'Tap my spot on the map'}</button>`:''}</div>
  ${shot?`<img src="${shot}" alt="Your photo of the PS5 map">`:''}
  <label>Or pick the area name you see<select data-ui="here">${opts(Object.keys(M.AREAS).sort().map(n=>[n,n]),'','Choose an area')}</select></label>
- ${here?`<h2>Closest to you</h2>${near.map(a=>`<p><b>${esc(a.name)}</b> <span class="tag">${a.dir}</span><br><span class="mute">${esc(a.items.slice(0,3).map(r=>r.name).join(', '))}${a.items.length>3?' +'+(a.items.length-3)+' more':''}</span><br><button data-area="${esc(a.name)}">Show these</button></p>`).join('')||'<p class="mute">Nothing open nearby.</p>'}<p class="mute">Directions are approximate, to the area and not the exact spot.</p>`:''}</div>`}
+ ${here?`<h2>Closest to you</h2>${mapURL&&posterOK?'<button data-act="pinhere">📍 Save this spot as a pin</button>':''}${near.map(a=>`<p><b>${esc(a.name)}</b> <span class="tag">${a.dir}</span><br><span class="mute">${esc(a.items.slice(0,3).map(r=>r.name).join(', '))}${a.items.length>3?' +'+(a.items.length-3)+' more':''}</span><br><button data-area="${esc(a.name)}">Show these</button></p>`).join('')||'<p class="mute">Nothing open nearby.</p>'}<p class="mute">Directions are approximate, to the area and not the exact spot.</p>`:''}</div>`}
 function atlas(){
  if(!mapURL)return `<div class="card"><b>Add your map</b><p class="mute">Download the Leonida map from <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar's GTA VI site</a>, then pick it here. It stays on this phone.</p><label class="btn">Import my map<input id="mapfile" type="file" accept="image/*" hidden></label></div><div id="arealist">${area?`<h2>${esc(area)}</h2>${list(L.inArea(rs,S,area))}`:''}</div>`;
  const shown=S.pins.filter(p=>!pinKind||p.kind===pinKind);
  const marks=showAreas&&posterOK?Object.entries(M.AREAS).map(([n,[x,y]])=>[n,x,y,L.inArea(rs,S,n).length]).filter(a=>a[3]):[];
  return `<div class="row"><button data-act="areas" class="${showAreas?'on':''}">Area markers</button><button data-act="addpin" class="${adding?'on':''}">${adding?'Tap the map…':'+ Pin'}</button><button data-act="zin" aria-label="Zoom in">＋</button><button data-act="zout" aria-label="Zoom out">－</button><label class="btn">Change map<input id="mapfile" type="file" accept="image/*" hidden></label></div>
- <div id="mapbox" class="${locating?'locating':''}"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}${marks.map(([n,x,y,k])=>`<button class="area" style="left:${x*100}%;top:${y*100}%" data-area="${esc(n)}" aria-label="${esc(n)}: ${k} open">${k}</button>`).join('')}</div></div>
+ <div id="mapbox" class="${locating?'locating':''}"><div class="stage"><img alt="Your Leonida map" draggable="false">${shown.map(p=>`<button class="pin ${p.done?'done':''}" style="left:${p.x*100}%;top:${p.y*100}%" data-pin="${esc(p.id)}" aria-label="${esc(p.title)}"></button>`).join('')}${marks.map(([n,x,y,k])=>`<button class="area" style="left:${x*100}%;top:${y*100}%" data-area="${esc(n)}" aria-label="${esc(n)}: ${k} open">${k}</button>`).join('')}${here&&posterOK?`<span class="here" style="left:${here[0]*100}%;top:${here[1]*100}%" role="img" aria-label="You are here"></span>`:''}</div></div>
  ${showAreas&&!posterOK?'<p class="mute">Area markers need the full Leonida poster map; this image has a different shape.</p>':''}
  ${marks.length?'<p class="mute">Blue numbers are open items in an area, not exact spots. Tap one.</p>':''}
  <div id="arealist">${area?`<h2>${esc(area)}</h2>${list(L.inArea(rs,S,area))}`:''}</div>
@@ -100,6 +100,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,summary')
  if(pindone){const p=S.pins.find(p=>p.id===pindone);p.done=!p.done;save();const y=scrollY;render();scrollTo(0,y);return}
  if(pindel){if(confirm('Delete this pin?')){S.pins=S.pins.filter(p=>p.id!==pindel);save();render()}return}
  if(act==='locate'){locating=!locating;adding=false;redraw();if(locating)$('#mapbox').scrollIntoView();return}
+ if(act==='pinhere'){$('#pinform').reset();$('#pinx').value=here[0];$('#piny').value=here[1];$('#pindlg').showModal();return}
  if(act==='addpin'){adding=!adding;locating=false;render();return}
  if(act==='zin'||act==='zout'){zoomer?.zoom(act==='zin'?1.5:1/1.5);return}
  if(act==='pincancel'){$('#pindlg').close();return}
