@@ -41,3 +41,10 @@ Other facts are written in original words with a source link on each record.
 
 ## Follow mode
 Chapter-by-chapter next mission, linked missables (`during` / `before` mission ids in `data/collectibles.json`), points of no return, and area markers (poster label positions, not exact spots).
+
+## Studio release 1.1.0
+- Responsive desktop workspace and sticky top navigation on phones (Netlify's badge remains visible).
+- New original waterfront artwork, mission dashboard, progress summary and source-status cards.
+- Open-missables filter stays active through search and record updates.
+- Existing database, stable IDs, IndexedDB save schema, map coordinates, and backup format remain unchanged.
+- Change the service-worker cache version for every UI release. The data manifest version identifies database content, and is not changed for a UI-only release.
